@@ -515,7 +515,7 @@ def add_cover(doc: Document) -> None:
     p.paragraph_format.space_after = Pt(0)
     p.paragraph_format.line_spacing = 1.0
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    run = p.add_run("大连理工大学本科毕业设计（论文）")
+    run = p.add_run("开源软件基础课程大作业")
     set_run_font(run, east="宋体", latin="Times New Roman", size=24, bold=True)
 
     for _ in range(2):
@@ -939,7 +939,7 @@ def add_abstract_front(doc: Document, pages: dict[str, str], citation_order: dic
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pages", help="JSON mapping TOC entry text to printed page number")
-    parser.add_argument("--output", default=str(HERE / "DepTrace_毕业论文.docx"))
+    parser.add_argument("--output", default=str(HERE / "DepTrace_开源软件基础课程大作业.docx"))
     args = parser.parse_args()
     pages = json.loads(Path(args.pages).read_text(encoding="utf-8")) if args.pages else {}
     blocks = load_blocks()
@@ -1001,7 +1001,7 @@ def main() -> int:
             raise ValueError(f"unsupported block kind: {kind}")
 
     document.core_properties.title = assets.TITLE_ZH
-    document.core_properties.subject = "大连理工大学本科毕业设计（论文）"
+    document.core_properties.subject = "开源软件基础课程大作业"
     document.core_properties.author = "陈子杨"
     document.core_properties.keywords = "开源软件演化；Python AST；Git；依赖分析；风险传播"
     document.core_properties.comments = "DepTrace course project, individual work."

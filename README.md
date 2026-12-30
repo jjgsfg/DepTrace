@@ -4,7 +4,7 @@
 
 DepTrace 是一个面向 Python 开源库的静态分析与软件演化分析工具。它不执行目标项目代码，而是从 Git 仓库的指定版本中恢复模块级导入关系，将提交历史聚合到模块粒度，比较相邻稳定版本的依赖边与模块级导出符号，并把局部变更风险沿“被依赖模块 → 导入者”方向传播。最终输出可复核的 JSON、Markdown 摘要和完全离线的交互式 HTML 报告。
 
-> 本仓库是“2026 年开源软件基础课程”个人大作业的实现与实验归档，组员 1 人。成稿论文：[DepTrace_毕业论文.docx](docs/DepTrace_毕业论文.docx) / [PDF](docs/DepTrace_毕业论文.pdf)；排版与复现说明见 [docs/README.md](docs/README.md)。
+> 本仓库是“2026 年开源软件基础课程”个人大作业的实现与实验归档，组员 1 人。成稿文档：[DepTrace_开源软件基础课程大作业.docx](docs/DepTrace_开源软件基础课程大作业.docx) / [PDF](docs/DepTrace_开源软件基础课程大作业.pdf)；排版与复现说明见 [docs/README.md](docs/README.md)。
 
 ## 1. 选题与区别
 
