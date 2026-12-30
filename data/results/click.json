@@ -1,0 +1,5383 @@
+{
+  "schema_version": 1,
+  "tool": {
+    "name": "DepTrace",
+    "version": "1.0.0"
+  },
+  "generated_at": "2026-12-30T05:45:47+00:00",
+  "repository": {
+    "name": "click",
+    "path": "D:\\DeepSeek\\work\\corpus\\click",
+    "ref": "8.3.1",
+    "commit": "1d038f270701498433cb432f54db89f95f07a845",
+    "commit_date": "2025-11-15T12:41:36-08:00",
+    "subject": "release version 8.3.1",
+    "source_url": "https://github.com/pallets/click.git",
+    "url": "https://github.com/pallets/click",
+    "domain": "命令行接口框架",
+    "license": "BSD-3-Clause"
+  },
+  "settings": {
+    "since": "2022-11-16T12:41:36-08:00",
+    "until": "2025-11-15T12:41:36-08:00",
+    "history_days": 1095,
+    "max_tags": 8,
+    "damping": 0.35,
+    "risk_config": {
+      "defect_weight": 0.45,
+      "churn_weight": 0.3,
+      "activity_weight": 0.25,
+      "damping": 0.35,
+      "max_iterations": 200,
+      "tolerance": 1e-10
+    }
+  },
+  "snapshot": {
+    "modules": {
+      "click": {
+        "name": "click",
+        "path": "src/click/__init__.py",
+        "loc": 110,
+        "exports": [],
+        "functions": 1,
+        "classes": 0,
+        "imports": [
+          {
+            "target": "click.core",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 10
+          },
+          {
+            "target": "click.decorators",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 17
+          },
+          {
+            "target": "click.exceptions",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 28
+          },
+          {
+            "target": "click.formatting",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 37
+          },
+          {
+            "target": "click.globals",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 39
+          },
+          {
+            "target": "click.parser",
+            "kind": "deferred",
+            "weight": 0.7,
+            "line": 100
+          },
+          {
+            "target": "click.termui",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 40
+          },
+          {
+            "target": "click.types",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 52
+          },
+          {
+            "target": "click.utils",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 66
+          }
+        ],
+        "parse_error": null
+      },
+      "click._compat": {
+        "name": "click._compat",
+        "path": "src/click/_compat.py",
+        "loc": 495,
+        "exports": [
+          "CYGWIN",
+          "WIN",
+          "get_best_encoding",
+          "get_binary_stderr",
+          "get_binary_stdin",
+          "get_binary_stdout",
+          "get_text_stderr",
+          "get_text_stdin",
+          "get_text_stdout",
+          "is_ascii_encoding",
+          "isatty",
+          "open_stream",
+          "should_strip_ansi",
+          "strip_ansi",
+          "term_len"
+        ],
+        "functions": 27,
+        "classes": 3,
+        "imports": [
+          {
+            "target": "click._winconsole",
+            "kind": "conditional",
+            "weight": 0.85,
+            "line": 513
+          }
+        ],
+        "parse_error": null
+      },
+      "click._termui_impl": {
+        "name": "click._termui_impl",
+        "path": "src/click/_termui_impl.py",
+        "loc": 711,
+        "exports": [
+          "Editor",
+          "ProgressBar",
+          "V",
+          "open_url",
+          "pager"
+        ],
+        "functions": 6,
+        "classes": 2,
+        "imports": [
+          {
+            "target": "click._compat",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 22
+          },
+          {
+            "target": "click.exceptions",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 30
+          },
+          {
+            "target": "click.utils",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 31
+          }
+        ],
+        "parse_error": null
+      },
+      "click._textwrap": {
+        "name": "click._textwrap",
+        "path": "src/click/_textwrap.py",
+        "loc": 40,
+        "exports": [
+          "TextWrapper"
+        ],
+        "functions": 0,
+        "classes": 1,
+        "imports": [],
+        "parse_error": null
+      },
+      "click._utils": {
+        "name": "click._utils",
+        "path": "src/click/_utils.py",
+        "loc": 23,
+        "exports": [
+          "FLAG_NEEDS_VALUE",
+          "Sentinel",
+          "T_FLAG_NEEDS_VALUE",
+          "T_UNSET",
+          "UNSET"
+        ],
+        "functions": 0,
+        "classes": 1,
+        "imports": [],
+        "parse_error": null
+      },
+      "click._winconsole": {
+        "name": "click._winconsole",
+        "path": "src/click/_winconsole.py",
+        "loc": 239,
+        "exports": [
+          "ConsoleStream",
+          "EOF",
+          "ERROR_NOT_ENOUGH_MEMORY",
+          "ERROR_OPERATION_ABORTED",
+          "ERROR_SUCCESS",
+          "MAX_BYTES_WRITTEN",
+          "STDERR_FILENO",
+          "STDERR_HANDLE",
+          "STDIN_FILENO",
+          "STDIN_HANDLE",
+          "STDOUT_FILENO",
+          "STDOUT_HANDLE"
+        ],
+        "functions": 5,
+        "classes": 4,
+        "imports": [
+          {
+            "target": "click._compat",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 32
+          }
+        ],
+        "parse_error": null
+      },
+      "click.core": {
+        "name": "click.core",
+        "path": "src/click/core.py",
+        "loc": 2808,
+        "exports": [
+          "Argument",
+          "Command",
+          "CommandCollection",
+          "Context",
+          "F",
+          "Group",
+          "Option",
+          "Parameter",
+          "ParameterSource",
+          "V",
+          "augment_usage_errors",
+          "batch",
+          "iter_params_for_processing"
+        ],
+        "functions": 7,
+        "classes": 11,
+        "imports": [
+          {
+            "target": "click._utils",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 22
+          },
+          {
+            "target": "click.decorators",
+            "kind": "deferred",
+            "weight": 0.7,
+            "line": 1657
+          },
+          {
+            "target": "click.exceptions",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 24
+          },
+          {
+            "target": "click.formatting",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 31
+          },
+          {
+            "target": "click.globals",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 33
+          },
+          {
+            "target": "click.parser",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 35
+          },
+          {
+            "target": "click.shell_completion",
+            "kind": "conditional",
+            "weight": 0.85,
+            "line": 48
+          },
+          {
+            "target": "click.termui",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 37
+          },
+          {
+            "target": "click.types",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 21
+          },
+          {
+            "target": "click.utils",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 40
+          }
+        ],
+        "parse_error": null
+      },
+      "click.decorators": {
+        "name": "click.decorators",
+        "path": "src/click/decorators.py",
+        "loc": 419,
+        "exports": [
+          "FC",
+          "R",
+          "T",
+          "argument",
+          "command",
+          "confirmation_option",
+          "group",
+          "help_option",
+          "make_pass_decorator",
+          "option",
+          "pass_context",
+          "pass_meta_key",
+          "pass_obj",
+          "password_option",
+          "version_option"
+        ],
+        "functions": 21,
+        "classes": 0,
+        "imports": [
+          {
+            "target": "click.core",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 8
+          },
+          {
+            "target": "click.globals",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 14
+          },
+          {
+            "target": "click.utils",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 15
+          }
+        ],
+        "parse_error": null
+      },
+      "click.exceptions": {
+        "name": "click.exceptions",
+        "path": "src/click/exceptions.py",
+        "loc": 238,
+        "exports": [
+          "Abort",
+          "BadArgumentUsage",
+          "BadOptionUsage",
+          "BadParameter",
+          "ClickException",
+          "Exit",
+          "FileError",
+          "MissingParameter",
+          "NoArgsIsHelpError",
+          "NoSuchOption",
+          "UsageError"
+        ],
+        "functions": 1,
+        "classes": 11,
+        "imports": [
+          {
+            "target": "click._compat",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 8
+          },
+          {
+            "target": "click.core",
+            "kind": "conditional",
+            "weight": 0.85,
+            "line": 14
+          },
+          {
+            "target": "click.globals",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 9
+          },
+          {
+            "target": "click.utils",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 10
+          }
+        ],
+        "parse_error": null
+      },
+      "click.formatting": {
+        "name": "click.formatting",
+        "path": "src/click/formatting.py",
+        "loc": 248,
+        "exports": [
+          "HelpFormatter",
+          "iter_rows",
+          "join_options",
+          "measure_table",
+          "wrap_text"
+        ],
+        "functions": 4,
+        "classes": 1,
+        "imports": [
+          {
+            "target": "click._compat",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 7
+          },
+          {
+            "target": "click._textwrap",
+            "kind": "deferred",
+            "weight": 0.7,
+            "line": 56
+          },
+          {
+            "target": "click.parser",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 8
+          }
+        ],
+        "parse_error": null
+      },
+      "click.globals": {
+        "name": "click.globals",
+        "path": "src/click/globals.py",
+        "loc": 45,
+        "exports": [
+          "get_current_context",
+          "pop_context",
+          "push_context",
+          "resolve_color_default"
+        ],
+        "functions": 6,
+        "classes": 0,
+        "imports": [
+          {
+            "target": "click.core",
+            "kind": "conditional",
+            "weight": 0.85,
+            "line": 7
+          }
+        ],
+        "parse_error": null
+      },
+      "click.parser": {
+        "name": "click.parser",
+        "path": "src/click/parser.py",
+        "loc": 444,
+        "exports": [
+          "V"
+        ],
+        "functions": 4,
+        "classes": 4,
+        "imports": [
+          {
+            "target": "click._utils",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 33
+          },
+          {
+            "target": "click.core",
+            "kind": "conditional",
+            "weight": 0.85,
+            "line": 43
+          },
+          {
+            "target": "click.exceptions",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 35
+          },
+          {
+            "target": "click.shell_completion",
+            "kind": "deferred",
+            "weight": 0.7,
+            "line": 522
+          }
+        ],
+        "parse_error": null
+      },
+      "click.shell_completion": {
+        "name": "click.shell_completion",
+        "path": "src/click/shell_completion.py",
+        "loc": 528,
+        "exports": [
+          "BashComplete",
+          "CompletionItem",
+          "FishComplete",
+          "ShellComplete",
+          "ZshComplete",
+          "_SOURCE_BASH",
+          "_SOURCE_FISH",
+          "_SOURCE_ZSH",
+          "add_completion_class",
+          "get_completion_class",
+          "shell_complete",
+          "split_arg_string"
+        ],
+        "functions": 9,
+        "classes": 5,
+        "imports": [
+          {
+            "target": "click.core",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 9
+          },
+          {
+            "target": "click.utils",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 16
+          }
+        ],
+        "parse_error": null
+      },
+      "click.termui": {
+        "name": "click.termui",
+        "path": "src/click/termui.py",
+        "loc": 729,
+        "exports": [
+          "V",
+          "clear",
+          "confirm",
+          "echo_via_pager",
+          "edit",
+          "getchar",
+          "hidden_prompt_func",
+          "launch",
+          "pause",
+          "progressbar",
+          "prompt",
+          "raw_terminal",
+          "secho",
+          "style",
+          "unstyle"
+        ],
+        "functions": 22,
+        "classes": 0,
+        "imports": [
+          {
+            "target": "click._compat",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 12
+          },
+          {
+            "target": "click._termui_impl",
+            "kind": "conditional",
+            "weight": 0.85,
+            "line": 24
+          },
+          {
+            "target": "click.exceptions",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 14
+          },
+          {
+            "target": "click.globals",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 16
+          },
+          {
+            "target": "click.types",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 17
+          },
+          {
+            "target": "click.utils",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 20
+          }
+        ],
+        "parse_error": null
+      },
+      "click.testing": {
+        "name": "click.testing",
+        "path": "src/click/testing.py",
+        "loc": 468,
+        "exports": [
+          "BytesIOCopy",
+          "CliRunner",
+          "EchoingStdin",
+          "Result",
+          "StreamMixer",
+          "make_input_stream"
+        ],
+        "functions": 2,
+        "classes": 6,
+        "imports": [
+          {
+            "target": "click._compat",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 13
+          },
+          {
+            "target": "click.core",
+            "kind": "conditional",
+            "weight": 0.85,
+            "line": 22
+          },
+          {
+            "target": "click.formatting",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 14
+          },
+          {
+            "target": "click.termui",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 15
+          },
+          {
+            "target": "click.utils",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 16
+          }
+        ],
+        "parse_error": null
+      },
+      "click.types": {
+        "name": "click.types",
+        "path": "src/click/types.py",
+        "loc": 961,
+        "exports": [
+          "BOOL",
+          "BoolParamType",
+          "Choice",
+          "CompositeParamType",
+          "DateTime",
+          "FLOAT",
+          "File",
+          "FloatParamType",
+          "FloatRange",
+          "FuncParamType",
+          "INT",
+          "IntParamType",
+          "IntRange",
+          "OptionHelpExtra",
+          "ParamType",
+          "Path",
+          "STRING",
+          "StringParamType",
+          "Tuple",
+          "UNPROCESSED",
+          "UUID",
+          "UUIDParameterType",
+          "UnprocessedParamType",
+          "convert_type"
+        ],
+        "functions": 2,
+        "classes": 19,
+        "imports": [
+          {
+            "target": "click._compat",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 13
+          },
+          {
+            "target": "click.core",
+            "kind": "conditional",
+            "weight": 0.85,
+            "line": 23
+          },
+          {
+            "target": "click.exceptions",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 15
+          },
+          {
+            "target": "click.shell_completion",
+            "kind": "conditional",
+            "weight": 0.85,
+            "line": 25
+          },
+          {
+            "target": "click.utils",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 16
+          }
+        ],
+        "parse_error": null
+      },
+      "click.utils": {
+        "name": "click.utils",
+        "path": "src/click/utils.py",
+        "loc": 499,
+        "exports": [
+          "KeepOpenFile",
+          "LazyFile",
+          "PacifyFlushWrapper",
+          "R",
+          "echo",
+          "format_filename",
+          "get_app_dir",
+          "get_binary_stream",
+          "get_text_stream",
+          "make_default_short_help",
+          "make_str",
+          "open_file",
+          "safecall"
+        ],
+        "functions": 12,
+        "classes": 3,
+        "imports": [
+          {
+            "target": "click._compat",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 12
+          },
+          {
+            "target": "click.exceptions",
+            "kind": "deferred",
+            "weight": 0.7,
+            "line": 163
+          },
+          {
+            "target": "click.globals",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 22
+          }
+        ],
+        "parse_error": null
+      }
+    },
+    "edges": [
+      {
+        "source": "click",
+        "target": "click.core",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click",
+        "target": "click.decorators",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click",
+        "target": "click.exceptions",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click",
+        "target": "click.formatting",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click",
+        "target": "click.globals",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click",
+        "target": "click.parser",
+        "kind": "deferred",
+        "weight": 0.7
+      },
+      {
+        "source": "click",
+        "target": "click.termui",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click",
+        "target": "click.types",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click",
+        "target": "click.utils",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click._compat",
+        "target": "click._winconsole",
+        "kind": "conditional",
+        "weight": 0.85
+      },
+      {
+        "source": "click._termui_impl",
+        "target": "click._compat",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click._termui_impl",
+        "target": "click.exceptions",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click._termui_impl",
+        "target": "click.utils",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click._winconsole",
+        "target": "click._compat",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.core",
+        "target": "click._utils",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.core",
+        "target": "click.decorators",
+        "kind": "deferred",
+        "weight": 0.7
+      },
+      {
+        "source": "click.core",
+        "target": "click.exceptions",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.core",
+        "target": "click.formatting",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.core",
+        "target": "click.globals",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.core",
+        "target": "click.parser",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.core",
+        "target": "click.shell_completion",
+        "kind": "conditional",
+        "weight": 0.85
+      },
+      {
+        "source": "click.core",
+        "target": "click.termui",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.core",
+        "target": "click.types",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.core",
+        "target": "click.utils",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.decorators",
+        "target": "click.core",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.decorators",
+        "target": "click.globals",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.decorators",
+        "target": "click.utils",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.exceptions",
+        "target": "click._compat",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.exceptions",
+        "target": "click.core",
+        "kind": "conditional",
+        "weight": 0.85
+      },
+      {
+        "source": "click.exceptions",
+        "target": "click.globals",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.exceptions",
+        "target": "click.utils",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.formatting",
+        "target": "click._compat",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.formatting",
+        "target": "click._textwrap",
+        "kind": "deferred",
+        "weight": 0.7
+      },
+      {
+        "source": "click.formatting",
+        "target": "click.parser",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.globals",
+        "target": "click.core",
+        "kind": "conditional",
+        "weight": 0.85
+      },
+      {
+        "source": "click.parser",
+        "target": "click._utils",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.parser",
+        "target": "click.core",
+        "kind": "conditional",
+        "weight": 0.85
+      },
+      {
+        "source": "click.parser",
+        "target": "click.exceptions",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.parser",
+        "target": "click.shell_completion",
+        "kind": "deferred",
+        "weight": 0.7
+      },
+      {
+        "source": "click.shell_completion",
+        "target": "click.core",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.shell_completion",
+        "target": "click.utils",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.termui",
+        "target": "click._compat",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.termui",
+        "target": "click._termui_impl",
+        "kind": "conditional",
+        "weight": 0.85
+      },
+      {
+        "source": "click.termui",
+        "target": "click.exceptions",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.termui",
+        "target": "click.globals",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.termui",
+        "target": "click.types",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.termui",
+        "target": "click.utils",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.testing",
+        "target": "click._compat",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.testing",
+        "target": "click.core",
+        "kind": "conditional",
+        "weight": 0.85
+      },
+      {
+        "source": "click.testing",
+        "target": "click.formatting",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.testing",
+        "target": "click.termui",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.testing",
+        "target": "click.utils",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.types",
+        "target": "click._compat",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.types",
+        "target": "click.core",
+        "kind": "conditional",
+        "weight": 0.85
+      },
+      {
+        "source": "click.types",
+        "target": "click.exceptions",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.types",
+        "target": "click.shell_completion",
+        "kind": "conditional",
+        "weight": 0.85
+      },
+      {
+        "source": "click.types",
+        "target": "click.utils",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.utils",
+        "target": "click._compat",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "click.utils",
+        "target": "click.exceptions",
+        "kind": "deferred",
+        "weight": 0.7
+      },
+      {
+        "source": "click.utils",
+        "target": "click.globals",
+        "kind": "top_level",
+        "weight": 1.0
+      }
+    ],
+    "diagnostics": {
+      "files_scanned": 17,
+      "parse_errors": 0,
+      "internal_imports": 60,
+      "external_imports": 148,
+      "unresolved_dynamic": 0,
+      "source_roots": [
+        "src"
+      ],
+      "packages": [
+        "click"
+      ]
+    },
+    "ref": "8.3.1",
+    "commit": "1d038f270701498433cb432f54db89f95f07a845",
+    "commit_date": "2025-11-15T12:41:36-08:00",
+    "subject": "release version 8.3.1",
+    "repository": "click",
+    "source_url": "https://github.com/pallets/click.git"
+  },
+  "history": {
+    "modules": {
+      "click": {
+        "commits": 18,
+        "bugfix_commits": 0,
+        "additions": 66,
+        "deletions": 15,
+        "churn": 81,
+        "authors": [
+          "Andreas Backx",
+          "Brian Grohe",
+          "David Lord",
+          "Kevin Deldycke"
+        ],
+        "first_commit": "2022-05-02T15:38:10-04:00",
+        "last_commit": "2025-01-09T11:58:35-08:00"
+      },
+      "click._compat": {
+        "commits": 14,
+        "bugfix_commits": 3,
+        "additions": 90,
+        "deletions": 94,
+        "churn": 184,
+        "authors": [
+          "Andreas Backx",
+          "Brian Grohe",
+          "David Lord",
+          "Frazer McLean",
+          "Martijn Pieters",
+          "dzcode"
+        ],
+        "first_commit": "2022-05-02T14:09:49-06:00",
+        "last_commit": "2024-12-22T20:37:43Z"
+      },
+      "click._termui_impl": {
+        "commits": 23,
+        "bugfix_commits": 4,
+        "additions": 349,
+        "deletions": 165,
+        "churn": 514,
+        "authors": [
+          "Andreas Backx",
+          "Brian Grohe",
+          "David Lord",
+          "Jean-Louis Fuchs",
+          "John T. Wodder II",
+          "Kevin Deldycke",
+          "Martijn Pieters",
+          "Ofek Lev",
+          "Roland Walker",
+          "Steffen Neubauer",
+          "Yash Rathi",
+          "bhuffman-usgs",
+          "dzcode",
+          "pre-commit-ci-lite[bot]"
+        ],
+        "first_commit": "2022-05-02T14:09:49-06:00",
+        "last_commit": "2025-09-04T07:53:40-04:00"
+      },
+      "click._textwrap": {
+        "commits": 2,
+        "bugfix_commits": 0,
+        "additions": 6,
+        "deletions": 4,
+        "churn": 10,
+        "authors": [
+          "Brian Grohe",
+          "David Lord"
+        ],
+        "first_commit": "2022-05-02T15:38:10-04:00",
+        "last_commit": "2023-08-20T09:55:46-07:00"
+      },
+      "click._utils": {
+        "commits": 2,
+        "bugfix_commits": 0,
+        "additions": 37,
+        "deletions": 1,
+        "churn": 38,
+        "authors": [
+          "Kevin Deldycke"
+        ],
+        "first_commit": "2025-08-06T12:26:04+04:00",
+        "last_commit": "2025-08-24T00:02:19-07:00"
+      },
+      "click._winconsole": {
+        "commits": 6,
+        "bugfix_commits": 1,
+        "additions": 46,
+        "deletions": 29,
+        "churn": 75,
+        "authors": [
+          "Adam Dangoor",
+          "Andreas Backx",
+          "Brian Grohe",
+          "David Lord"
+        ],
+        "first_commit": "2022-05-02T15:38:10-04:00",
+        "last_commit": "2025-05-10T14:38:12-07:00"
+      },
+      "click.core": {
+        "commits": 89,
+        "bugfix_commits": 14,
+        "additions": 1988,
+        "deletions": 1570,
+        "churn": 3558,
+        "authors": [
+          "Adam Dangoor",
+          "Albert Tugushev",
+          "Alexander Seiler",
+          "Andreas Backx",
+          "Blazej Michalik",
+          "Brian Grohe",
+          "Chris Pappalardo",
+          "David Lord",
+          "Ed Rogers",
+          "Edward G",
+          "Eric Williamson",
+          "Kevin Deldycke",
+          "KotlinIsland",
+          "Krzysztof Kotlenga",
+          "Kurt McKee",
+          "Kyle Altendorf",
+          "Leo Singer",
+          "Martijn Pieters",
+          "Michele Bianchi",
+          "Nick Muoh",
+          "Patrick Hayes",
+          "Patrick Lannigan",
+          "Peacock",
+          "Rowlando13",
+          "Régis Behmo",
+          "Stefanie Molin",
+          "Stephen Rosen",
+          "chips-wq",
+          "dzcode",
+          "fdavis",
+          "jaseg",
+          "kyu243",
+          "pre-commit-ci-lite[bot]"
+        ],
+        "first_commit": "2022-05-02T14:09:49-06:00",
+        "last_commit": "2025-11-11T11:58:09+04:00"
+      },
+      "click.decorators": {
+        "commits": 21,
+        "bugfix_commits": 5,
+        "additions": 281,
+        "deletions": 235,
+        "churn": 516,
+        "authors": [
+          "Blazej Michalik",
+          "Brian Grohe",
+          "David Lord",
+          "Gianluca Gippetto",
+          "Kevin Deldycke",
+          "Martijn Pieters",
+          "Tin Tvrtković",
+          "layday",
+          "unknown"
+        ],
+        "first_commit": "2022-05-02T15:38:10-04:00",
+        "last_commit": "2025-01-09T11:58:35-08:00"
+      },
+      "click.exceptions": {
+        "commits": 16,
+        "bugfix_commits": 4,
+        "additions": 73,
+        "deletions": 52,
+        "churn": 125,
+        "authors": [
+          "Andreas Backx",
+          "Brian Grohe",
+          "Dan Ziring",
+          "David Lord",
+          "Edward G",
+          "Firelight Flagboy",
+          "Frazer McLean",
+          "Martijn Pieters",
+          "Rowlando13",
+          "dzcode",
+          "fdavis",
+          "unknown"
+        ],
+        "first_commit": "2022-05-02T14:09:49-06:00",
+        "last_commit": "2025-07-22T03:20:02-07:00"
+      },
+      "click.formatting": {
+        "commits": 5,
+        "bugfix_commits": 0,
+        "additions": 23,
+        "deletions": 23,
+        "churn": 46,
+        "authors": [
+          "Brian Grohe",
+          "David Lord",
+          "Ofek Lev"
+        ],
+        "first_commit": "2022-05-02T15:38:10-04:00",
+        "last_commit": "2025-07-31T14:14:53-04:00"
+      },
+      "click.globals": {
+        "commits": 4,
+        "bugfix_commits": 0,
+        "additions": 15,
+        "deletions": 17,
+        "churn": 32,
+        "authors": [
+          "Brian Grohe",
+          "David Lord"
+        ],
+        "first_commit": "2022-05-02T15:38:10-04:00",
+        "last_commit": "2024-04-24T11:17:44-07:00"
+      },
+      "click.parser": {
+        "commits": 11,
+        "bugfix_commits": 1,
+        "additions": 139,
+        "deletions": 134,
+        "churn": 273,
+        "authors": [
+          "Alexander Seiler",
+          "Brian Grohe",
+          "David Lord",
+          "Kevin Deldycke",
+          "dzcode"
+        ],
+        "first_commit": "2022-05-02T14:09:49-06:00",
+        "last_commit": "2025-08-24T00:02:19-07:00"
+      },
+      "click.shell_completion": {
+        "commits": 23,
+        "bugfix_commits": 6,
+        "additions": 232,
+        "deletions": 145,
+        "churn": 377,
+        "authors": [
+          "Alexander Regueiro",
+          "Andreas Backx",
+          "Brian Grohe",
+          "David Lord",
+          "Edward G",
+          "Hans Lehnert",
+          "Kyle Altendorf",
+          "Liu Xiteng",
+          "Marco Ricci",
+          "Nils Hjelte",
+          "Olivia Kinnear",
+          "Peter Dragun",
+          "Rowlando13",
+          "Saipraneeth",
+          "Shantanu",
+          "Simon Gerber",
+          "dzcode",
+          "exploide"
+        ],
+        "first_commit": "2022-05-02T14:09:49-06:00",
+        "last_commit": "2025-08-09T06:43:46-07:00"
+      },
+      "click.termui": {
+        "commits": 15,
+        "bugfix_commits": 1,
+        "additions": 177,
+        "deletions": 81,
+        "churn": 258,
+        "authors": [
+          "Andreas Backx",
+          "Anthony Sottile",
+          "Brian Grohe",
+          "David Lord",
+          "Gene Wood",
+          "Kevin Deldycke",
+          "Riccardo Belli",
+          "Yash Rathi",
+          "bhuffman-usgs"
+        ],
+        "first_commit": "2022-05-02T15:38:10-04:00",
+        "last_commit": "2025-09-25T11:11:19-07:00"
+      },
+      "click.testing": {
+        "commits": 19,
+        "bugfix_commits": 4,
+        "additions": 219,
+        "deletions": 121,
+        "churn": 340,
+        "authors": [
+          "Antoine Lambert",
+          "Brian Grohe",
+          "Clément Robert",
+          "David Lord",
+          "Edward G",
+          "Kevin Deldycke",
+          "Martijn Pieters",
+          "Ofek Lev",
+          "Rowlando13",
+          "Stephen Rosen",
+          "dzcode",
+          "kyu243",
+          "trl75",
+          "Éloi Rivard"
+        ],
+        "first_commit": "2022-05-02T14:09:49-06:00",
+        "last_commit": "2025-07-31T14:29:13-04:00"
+      },
+      "click.types": {
+        "commits": 17,
+        "bugfix_commits": 3,
+        "additions": 366,
+        "deletions": 229,
+        "churn": 595,
+        "authors": [
+          "Andreas Backx",
+          "Brian Grohe",
+          "David Lord",
+          "Frazer McLean",
+          "Kevin Deldycke",
+          "Martijn Pieters",
+          "Taylor Payne",
+          "antazoey",
+          "dzcode",
+          "mrmups",
+          "unknown"
+        ],
+        "first_commit": "2022-05-02T14:09:49-06:00",
+        "last_commit": "2025-05-28T19:47:01+04:00"
+      },
+      "click.utils": {
+        "commits": 16,
+        "bugfix_commits": 2,
+        "additions": 124,
+        "deletions": 77,
+        "churn": 201,
+        "authors": [
+          "Brian Grohe",
+          "David Lord",
+          "Frazer McLean",
+          "Fredrik Mellström",
+          "Krisztián Löki",
+          "Martijn Pieters",
+          "akettmann-e24",
+          "danwusbu",
+          "dzcode",
+          "naglis"
+        ],
+        "first_commit": "2022-05-02T14:09:49-06:00",
+        "last_commit": "2025-06-08T11:14:49-07:00"
+      }
+    },
+    "totals": {
+      "commits": 480,
+      "bugfix_commits": 79,
+      "churn": 7223
+    },
+    "window": {
+      "since": "2022-11-16T12:41:36-08:00",
+      "until": "2025-11-15T12:41:36-08:00"
+    }
+  },
+  "graph": {
+    "nodes": 17,
+    "edges": 60,
+    "fan_in": {
+      "click": 0,
+      "click._compat": 8,
+      "click._termui_impl": 1,
+      "click._textwrap": 1,
+      "click._utils": 2,
+      "click._winconsole": 1,
+      "click.core": 8,
+      "click.decorators": 2,
+      "click.exceptions": 7,
+      "click.formatting": 3,
+      "click.globals": 6,
+      "click.parser": 3,
+      "click.shell_completion": 3,
+      "click.termui": 3,
+      "click.testing": 0,
+      "click.types": 3,
+      "click.utils": 9
+    },
+    "fan_out": {
+      "click": 9,
+      "click._compat": 1,
+      "click._termui_impl": 3,
+      "click._textwrap": 0,
+      "click._utils": 0,
+      "click._winconsole": 1,
+      "click.core": 10,
+      "click.decorators": 3,
+      "click.exceptions": 4,
+      "click.formatting": 3,
+      "click.globals": 1,
+      "click.parser": 4,
+      "click.shell_completion": 2,
+      "click.termui": 6,
+      "click.testing": 5,
+      "click.types": 5,
+      "click.utils": 3
+    },
+    "pagerank": {
+      "click": 0.010964490179323478,
+      "click._compat": 0.26265851065036994,
+      "click._termui_impl": 0.013811152204857322,
+      "click._textwrap": 0.016043828303315237,
+      "click._utils": 0.026775387047860182,
+      "click._winconsole": 0.2342242242729106,
+      "click.core": 0.10214851018879198,
+      "click.decorators": 0.018399960023735104,
+      "click.exceptions": 0.053485289128606145,
+      "click.formatting": 0.023049097369374372,
+      "click.globals": 0.06142666774855814,
+      "click.parser": 0.028062310020435584,
+      "click.shell_completion": 0.02715849169873019,
+      "click.termui": 0.023049097369374372,
+      "click.testing": 0.010964490179323478,
+      "click.types": 0.024476499836148885,
+      "click.utils": 0.06330199377828491
+    },
+    "sccs": [
+      [
+        "click._compat",
+        "click._winconsole"
+      ],
+      [
+        "click._termui_impl",
+        "click.core",
+        "click.decorators",
+        "click.exceptions",
+        "click.formatting",
+        "click.globals",
+        "click.parser",
+        "click.shell_completion",
+        "click.termui",
+        "click.types",
+        "click.utils"
+      ]
+    ],
+    "cycle_count": 2,
+    "cycle_nodes": 13
+  },
+  "risk": {
+    "config": {
+      "defect_weight": 0.45,
+      "churn_weight": 0.3,
+      "activity_weight": 0.25,
+      "damping": 0.35,
+      "max_iterations": 200,
+      "tolerance": 1e-10
+    },
+    "local_scores": {
+      "click": 0.2399509,
+      "click._compat": 0.49517282,
+      "click._termui_impl": 0.61994483,
+      "click._textwrap": 0.0,
+      "click._utils": 0.06569953,
+      "click._winconsole": 0.27779227,
+      "click.core": 1.0,
+      "click.decorators": 0.64404698,
+      "click.exceptions": 0.52151587,
+      "click.formatting": 0.12633379,
+      "click.globals": 0.0945754,
+      "click.parser": 0.3839783,
+      "click.shell_completion": 0.65980278,
+      "click.termui": 0.40220147,
+      "click.testing": 0.58514226,
+      "click.types": 0.5693017,
+      "click.utils": 0.46113169
+    },
+    "propagated_scores": {
+      "click": 0.32376162,
+      "click._compat": 0.4388149,
+      "click._termui_impl": 0.56600407,
+      "click._textwrap": 0.0,
+      "click._utils": 0.04270469,
+      "click._winconsole": 0.33415019,
+      "click.core": 0.79340612,
+      "click.decorators": 0.6029155,
+      "click.exceptions": 0.51165708,
+      "click.formatting": 0.19283689,
+      "click.globals": 0.33916615,
+      "click.parser": 0.41531026,
+      "click.shell_completion": 0.64594518,
+      "click.termui": 0.42793384,
+      "click.testing": 0.53773379,
+      "click.types": 0.56522202,
+      "click.utils": 0.44701314
+    },
+    "rows": [
+      {
+        "module": "click.core",
+        "local_risk": 1.0,
+        "propagated_risk": 0.79340612,
+        "local_rank": 1,
+        "rank": 1,
+        "delta_rank": 0,
+        "fan_in": 8,
+        "fan_out": 10,
+        "direct_dependents": [
+          "click",
+          "click.decorators",
+          "click.exceptions",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.testing",
+          "click.types"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "dependent_count": 12,
+        "features": {
+          "defect": {
+            "raw": 14,
+            "log1p": 2.70805020110221,
+            "normalized": 1.0,
+            "contribution": 0.45
+          },
+          "churn": {
+            "raw": 3558,
+            "log1p": 8.177234885510194,
+            "normalized": 1.0,
+            "contribution": 0.3
+          },
+          "activity": {
+            "raw": 89,
+            "log1p": 4.499809670330265,
+            "normalized": 1.0,
+            "contribution": 0.25
+          }
+        },
+        "history": {
+          "commits": 89,
+          "bugfix_commits": 14,
+          "churn": 3558
+        }
+      },
+      {
+        "module": "click.shell_completion",
+        "local_risk": 0.65980278,
+        "propagated_risk": 0.64594518,
+        "local_rank": 2,
+        "rank": 2,
+        "delta_rank": 0,
+        "fan_in": 3,
+        "fan_out": 2,
+        "direct_dependents": [
+          "click.core",
+          "click.parser",
+          "click.types"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "dependent_count": 12,
+        "features": {
+          "defect": {
+            "raw": 6,
+            "log1p": 1.9459101490553132,
+            "normalized": 0.7185650207899779,
+            "contribution": 0.32335425935549006
+          },
+          "churn": {
+            "raw": 377,
+            "log1p": 5.934894195619588,
+            "normalized": 0.6120074541114502,
+            "contribution": 0.18360223623343505
+          },
+          "activity": {
+            "raw": 23,
+            "log1p": 3.1780538303479458,
+            "normalized": 0.6113851412715187,
+            "contribution": 0.15284628531787967
+          }
+        },
+        "history": {
+          "commits": 23,
+          "bugfix_commits": 6,
+          "churn": 377
+        }
+      },
+      {
+        "module": "click.decorators",
+        "local_risk": 0.64404698,
+        "propagated_risk": 0.6029155,
+        "local_rank": 3,
+        "rank": 3,
+        "delta_rank": 0,
+        "fan_in": 2,
+        "fan_out": 3,
+        "direct_dependents": [
+          "click",
+          "click.core"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.core",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "dependent_count": 12,
+        "features": {
+          "defect": {
+            "raw": 5,
+            "log1p": 1.791759469228055,
+            "normalized": 0.6616418958920284,
+            "contribution": 0.2977388531514128
+          },
+          "churn": {
+            "raw": 516,
+            "log1p": 6.248042874508429,
+            "normalized": 0.6661916169870946,
+            "contribution": 0.19985748509612838
+          },
+          "activity": {
+            "raw": 21,
+            "log1p": 3.091042453358316,
+            "normalized": 0.5858025692459259,
+            "contribution": 0.14645064231148147
+          }
+        },
+        "history": {
+          "commits": 21,
+          "bugfix_commits": 5,
+          "churn": 516
+        }
+      },
+      {
+        "module": "click._termui_impl",
+        "local_risk": 0.61994483,
+        "propagated_risk": 0.56600407,
+        "local_rank": 4,
+        "rank": 4,
+        "delta_rank": 0,
+        "fan_in": 1,
+        "fan_out": 3,
+        "direct_dependents": [
+          "click.termui"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "dependent_count": 12,
+        "features": {
+          "defect": {
+            "raw": 4,
+            "log1p": 1.6094379124341003,
+            "normalized": 0.5943161289177871,
+            "contribution": 0.2674422580130042
+          },
+          "churn": {
+            "raw": 514,
+            "log1p": 6.244166900663736,
+            "normalized": 0.6655209566514106,
+            "contribution": 0.19965628699542318
+          },
+          "activity": {
+            "raw": 23,
+            "log1p": 3.1780538303479458,
+            "normalized": 0.6113851412715187,
+            "contribution": 0.15284628531787967
+          }
+        },
+        "history": {
+          "commits": 23,
+          "bugfix_commits": 4,
+          "churn": 514
+        }
+      },
+      {
+        "module": "click.types",
+        "local_risk": 0.5693017,
+        "propagated_risk": 0.56522202,
+        "local_rank": 6,
+        "rank": 5,
+        "delta_rank": 1,
+        "fan_in": 3,
+        "fan_out": 5,
+        "direct_dependents": [
+          "click",
+          "click.core",
+          "click.termui"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.utils"
+        ],
+        "dependent_count": 12,
+        "features": {
+          "defect": {
+            "raw": 3,
+            "log1p": 1.3862943611198906,
+            "normalized": 0.511916049619631,
+            "contribution": 0.23036222232883397
+          },
+          "churn": {
+            "raw": 595,
+            "log1p": 6.39024066706535,
+            "normalized": 0.6907961223607108,
+            "contribution": 0.20723883670821322
+          },
+          "activity": {
+            "raw": 17,
+            "log1p": 2.8903717578961645,
+            "normalized": 0.5268025545616607,
+            "contribution": 0.13170063864041517
+          }
+        },
+        "history": {
+          "commits": 17,
+          "bugfix_commits": 3,
+          "churn": 595
+        }
+      },
+      {
+        "module": "click.testing",
+        "local_risk": 0.58514226,
+        "propagated_risk": 0.53773379,
+        "local_rank": 5,
+        "rank": 6,
+        "delta_rank": -1,
+        "fan_in": 0,
+        "fan_out": 5,
+        "direct_dependents": [],
+        "transitive_dependents": [],
+        "dependent_count": 0,
+        "features": {
+          "defect": {
+            "raw": 4,
+            "log1p": 1.6094379124341003,
+            "normalized": 0.5943161289177871,
+            "contribution": 0.2674422580130042
+          },
+          "churn": {
+            "raw": 340,
+            "log1p": 5.831882477283517,
+            "normalized": 0.594183321037579,
+            "contribution": 0.1782549963112737
+          },
+          "activity": {
+            "raw": 19,
+            "log1p": 2.995732273553991,
+            "normalized": 0.5577800321481973,
+            "contribution": 0.13944500803704932
+          }
+        },
+        "history": {
+          "commits": 19,
+          "bugfix_commits": 4,
+          "churn": 340
+        }
+      },
+      {
+        "module": "click.exceptions",
+        "local_risk": 0.52151587,
+        "propagated_risk": 0.51165708,
+        "local_rank": 7,
+        "rank": 7,
+        "delta_rank": 0,
+        "fan_in": 7,
+        "fan_out": 4,
+        "direct_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.core",
+          "click.parser",
+          "click.termui",
+          "click.types",
+          "click.utils"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.core",
+          "click.decorators",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "dependent_count": 12,
+        "features": {
+          "defect": {
+            "raw": 4,
+            "log1p": 1.6094379124341003,
+            "normalized": 0.5943161289177871,
+            "contribution": 0.2674422580130042
+          },
+          "churn": {
+            "raw": 125,
+            "log1p": 4.836281906951478,
+            "normalized": 0.4219144050281811,
+            "contribution": 0.12657432150845432
+          },
+          "activity": {
+            "raw": 16,
+            "log1p": 2.833213344056216,
+            "normalized": 0.5099971747421527,
+            "contribution": 0.12749929368553817
+          }
+        },
+        "history": {
+          "commits": 16,
+          "bugfix_commits": 4,
+          "churn": 125
+        }
+      },
+      {
+        "module": "click.utils",
+        "local_risk": 0.46113169,
+        "propagated_risk": 0.44701314,
+        "local_rank": 9,
+        "rank": 8,
+        "delta_rank": 1,
+        "fan_in": 9,
+        "fan_out": 3,
+        "direct_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types"
+        ],
+        "dependent_count": 12,
+        "features": {
+          "defect": {
+            "raw": 2,
+            "log1p": 1.0986122886681098,
+            "normalized": 0.40568387108221293,
+            "contribution": 0.18255774198699581
+          },
+          "churn": {
+            "raw": 201,
+            "log1p": 5.308267697401205,
+            "normalized": 0.5035821771403409,
+            "contribution": 0.15107465314210228
+          },
+          "activity": {
+            "raw": 16,
+            "log1p": 2.833213344056216,
+            "normalized": 0.5099971747421527,
+            "contribution": 0.12749929368553817
+          }
+        },
+        "history": {
+          "commits": 16,
+          "bugfix_commits": 2,
+          "churn": 201
+        }
+      },
+      {
+        "module": "click._compat",
+        "local_risk": 0.49517282,
+        "propagated_risk": 0.4388149,
+        "local_rank": 8,
+        "rank": 9,
+        "delta_rank": -1,
+        "fan_in": 8,
+        "fan_out": 1,
+        "direct_dependents": [
+          "click._termui_impl",
+          "click._winconsole",
+          "click.exceptions",
+          "click.formatting",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._termui_impl",
+          "click._winconsole",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "dependent_count": 14,
+        "features": {
+          "defect": {
+            "raw": 3,
+            "log1p": 1.3862943611198906,
+            "normalized": 0.511916049619631,
+            "contribution": 0.23036222232883397
+          },
+          "churn": {
+            "raw": 184,
+            "log1p": 5.220355825078324,
+            "normalized": 0.48837077268687773,
+            "contribution": 0.14651123180606332
+          },
+          "activity": {
+            "raw": 14,
+            "log1p": 2.70805020110221,
+            "normalized": 0.47319744543833936,
+            "contribution": 0.11829936135958484
+          }
+        },
+        "history": {
+          "commits": 14,
+          "bugfix_commits": 3,
+          "churn": 184
+        }
+      },
+      {
+        "module": "click.termui",
+        "local_risk": 0.40220147,
+        "propagated_risk": 0.42793384,
+        "local_rank": 10,
+        "rank": 10,
+        "delta_rank": 0,
+        "fan_in": 3,
+        "fan_out": 6,
+        "direct_dependents": [
+          "click",
+          "click.core",
+          "click.testing"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "dependent_count": 12,
+        "features": {
+          "defect": {
+            "raw": 1,
+            "log1p": 0.6931471805599453,
+            "normalized": 0.2559580248098155,
+            "contribution": 0.11518111116441698
+          },
+          "churn": {
+            "raw": 258,
+            "log1p": 5.556828061699537,
+            "normalized": 0.5465906142551311,
+            "contribution": 0.16397718427653932
+          },
+          "activity": {
+            "raw": 15,
+            "log1p": 2.772588722239781,
+            "normalized": 0.4921726808908703,
+            "contribution": 0.12304317022271757
+          }
+        },
+        "history": {
+          "commits": 15,
+          "bugfix_commits": 1,
+          "churn": 258
+        }
+      },
+      {
+        "module": "click.parser",
+        "local_risk": 0.3839783,
+        "propagated_risk": 0.41531026,
+        "local_rank": 11,
+        "rank": 11,
+        "delta_rank": 0,
+        "fan_in": 3,
+        "fan_out": 4,
+        "direct_dependents": [
+          "click",
+          "click.core",
+          "click.formatting"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "dependent_count": 12,
+        "features": {
+          "defect": {
+            "raw": 1,
+            "log1p": 0.6931471805599453,
+            "normalized": 0.2559580248098155,
+            "contribution": 0.11518111116441698
+          },
+          "churn": {
+            "raw": 273,
+            "log1p": 5.6131281063880705,
+            "normalized": 0.5563322194317328,
+            "contribution": 0.16689966582951984
+          },
+          "activity": {
+            "raw": 11,
+            "log1p": 2.4849066497880004,
+            "normalized": 0.4075900941810124,
+            "contribution": 0.1018975235452531
+          }
+        },
+        "history": {
+          "commits": 11,
+          "bugfix_commits": 1,
+          "churn": 273
+        }
+      },
+      {
+        "module": "click.globals",
+        "local_risk": 0.0945754,
+        "propagated_risk": 0.33916615,
+        "local_rank": 15,
+        "rank": 12,
+        "delta_rank": 3,
+        "fan_in": 6,
+        "fan_out": 1,
+        "direct_dependents": [
+          "click",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.termui",
+          "click.utils"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "dependent_count": 12,
+        "features": {
+          "defect": {
+            "raw": 0,
+            "log1p": 0.0,
+            "normalized": 0.0,
+            "contribution": 0.0
+          },
+          "churn": {
+            "raw": 32,
+            "log1p": 3.4965075614664802,
+            "normalized": 0.19009304908326902,
+            "contribution": 0.0570279147249807
+          },
+          "activity": {
+            "raw": 4,
+            "log1p": 1.6094379124341003,
+            "normalized": 0.15018993796718483,
+            "contribution": 0.03754748449179621
+          }
+        },
+        "history": {
+          "commits": 4,
+          "bugfix_commits": 0,
+          "churn": 32
+        }
+      },
+      {
+        "module": "click._winconsole",
+        "local_risk": 0.27779227,
+        "propagated_risk": 0.33415019,
+        "local_rank": 12,
+        "rank": 13,
+        "delta_rank": -1,
+        "fan_in": 1,
+        "fan_out": 1,
+        "direct_dependents": [
+          "click._compat"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._compat",
+          "click._termui_impl",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "dependent_count": 14,
+        "features": {
+          "defect": {
+            "raw": 1,
+            "log1p": 0.6931471805599453,
+            "normalized": 0.2559580248098155,
+            "contribution": 0.11518111116441698
+          },
+          "churn": {
+            "raw": 75,
+            "log1p": 4.330733340286331,
+            "normalized": 0.33443926071356456,
+            "contribution": 0.10033177821406937
+          },
+          "activity": {
+            "raw": 6,
+            "log1p": 1.9459101490553132,
+            "normalized": 0.24911752106933926,
+            "contribution": 0.062279380267334816
+          }
+        },
+        "history": {
+          "commits": 6,
+          "bugfix_commits": 1,
+          "churn": 75
+        }
+      },
+      {
+        "module": "click",
+        "local_risk": 0.2399509,
+        "propagated_risk": 0.32376162,
+        "local_rank": 13,
+        "rank": 14,
+        "delta_rank": -1,
+        "fan_in": 0,
+        "fan_out": 9,
+        "direct_dependents": [],
+        "transitive_dependents": [],
+        "dependent_count": 0,
+        "features": {
+          "defect": {
+            "raw": 0,
+            "log1p": 0.0,
+            "normalized": 0.0,
+            "contribution": 0.0
+          },
+          "churn": {
+            "raw": 81,
+            "log1p": 4.406719247264253,
+            "normalized": 0.3475871135946773,
+            "contribution": 0.1042761340784032
+          },
+          "activity": {
+            "raw": 18,
+            "log1p": 2.9444389791664403,
+            "normalized": 0.5426990801681378,
+            "contribution": 0.13567477004203446
+          }
+        },
+        "history": {
+          "commits": 18,
+          "bugfix_commits": 0,
+          "churn": 81
+        }
+      },
+      {
+        "module": "click.formatting",
+        "local_risk": 0.12633379,
+        "propagated_risk": 0.19283689,
+        "local_rank": 14,
+        "rank": 15,
+        "delta_rank": -1,
+        "fan_in": 3,
+        "fan_out": 3,
+        "direct_dependents": [
+          "click",
+          "click.core",
+          "click.testing"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "dependent_count": 12,
+        "features": {
+          "defect": {
+            "raw": 0,
+            "log1p": 0.0,
+            "normalized": 0.0,
+            "contribution": 0.0
+          },
+          "churn": {
+            "raw": 46,
+            "log1p": 3.8501476017100584,
+            "normalized": 0.25128343828720795,
+            "contribution": 0.07538503148616238
+          },
+          "activity": {
+            "raw": 5,
+            "log1p": 1.791759469228055,
+            "normalized": 0.20379504709050617,
+            "contribution": 0.05094876177262654
+          }
+        },
+        "history": {
+          "commits": 5,
+          "bugfix_commits": 0,
+          "churn": 46
+        }
+      },
+      {
+        "module": "click._utils",
+        "local_risk": 0.06569953,
+        "propagated_risk": 0.04270469,
+        "local_rank": 16,
+        "rank": 16,
+        "delta_rank": 0,
+        "fan_in": 2,
+        "fan_out": 0,
+        "direct_dependents": [
+          "click.core",
+          "click.parser"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "dependent_count": 13,
+        "features": {
+          "defect": {
+            "raw": 0,
+            "log1p": 0.0,
+            "normalized": 0.0,
+            "contribution": 0.0
+          },
+          "churn": {
+            "raw": 38,
+            "log1p": 3.6635616461296463,
+            "normalized": 0.21899844240809213,
+            "contribution": 0.06569953272242764
+          },
+          "activity": {
+            "raw": 2,
+            "log1p": 1.0986122886681098,
+            "normalized": 0.0,
+            "contribution": 0.0
+          }
+        },
+        "history": {
+          "commits": 2,
+          "bugfix_commits": 0,
+          "churn": 38
+        }
+      },
+      {
+        "module": "click._textwrap",
+        "local_risk": 0.0,
+        "propagated_risk": 0.0,
+        "local_rank": 17,
+        "rank": 17,
+        "delta_rank": 0,
+        "fan_in": 1,
+        "fan_out": 0,
+        "direct_dependents": [
+          "click.formatting"
+        ],
+        "transitive_dependents": [
+          "click",
+          "click._termui_impl",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "dependent_count": 13,
+        "features": {
+          "defect": {
+            "raw": 0,
+            "log1p": 0.0,
+            "normalized": 0.0,
+            "contribution": 0.0
+          },
+          "churn": {
+            "raw": 10,
+            "log1p": 2.3978952727983707,
+            "normalized": 0.0,
+            "contribution": 0.0
+          },
+          "activity": {
+            "raw": 2,
+            "log1p": 1.0986122886681098,
+            "normalized": 0.0,
+            "contribution": 0.0
+          }
+        },
+        "history": {
+          "commits": 2,
+          "bugfix_commits": 0,
+          "churn": 10
+        }
+      }
+    ],
+    "ranking": [
+      "click.core",
+      "click.shell_completion",
+      "click.decorators",
+      "click._termui_impl",
+      "click.types",
+      "click.testing",
+      "click.exceptions",
+      "click.utils",
+      "click._compat",
+      "click.termui",
+      "click.parser",
+      "click.globals",
+      "click._winconsole",
+      "click",
+      "click.formatting",
+      "click._utils",
+      "click._textwrap"
+    ],
+    "local_ranking": [
+      "click.core",
+      "click.shell_completion",
+      "click.decorators",
+      "click._termui_impl",
+      "click.testing",
+      "click.types",
+      "click.exceptions",
+      "click._compat",
+      "click.utils",
+      "click.termui",
+      "click.parser",
+      "click._winconsole",
+      "click",
+      "click.formatting",
+      "click.globals",
+      "click._utils",
+      "click._textwrap"
+    ]
+  },
+  "evolution": {
+    "tag_count": 8,
+    "snapshots": [
+      {
+        "ref": "8.1.6",
+        "commit": "3793f5b2d79d5999552b970bf17c37588efcf008",
+        "date": "2023-07-18T13:00:04-07:00",
+        "subject": "release version 8.1.6",
+        "modules": 16,
+        "edges": 57,
+        "density": 0.2375,
+        "cycles": 2,
+        "module_names": [
+          "click",
+          "click._compat",
+          "click._termui_impl",
+          "click._textwrap",
+          "click._winconsole",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "outgoing": {
+          "click": [
+            "click.core",
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click._compat": [
+            "click._winconsole"
+          ],
+          "click._termui_impl": [
+            "click._compat",
+            "click.exceptions",
+            "click.utils"
+          ],
+          "click._textwrap": [],
+          "click._winconsole": [
+            "click._compat"
+          ],
+          "click.core": [
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.shell_completion",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click.decorators": [
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.exceptions": [
+            "click._compat",
+            "click.core",
+            "click.utils"
+          ],
+          "click.formatting": [
+            "click._compat",
+            "click._textwrap",
+            "click.parser"
+          ],
+          "click.globals": [
+            "click.core"
+          ],
+          "click.parser": [
+            "click.core",
+            "click.exceptions"
+          ],
+          "click.shell_completion": [
+            "click.core",
+            "click.parser",
+            "click.utils"
+          ],
+          "click.termui": [
+            "click._compat",
+            "click._termui_impl",
+            "click.exceptions",
+            "click.globals",
+            "click.types",
+            "click.utils"
+          ],
+          "click.testing": [
+            "click._compat",
+            "click.core",
+            "click.formatting",
+            "click.termui",
+            "click.utils"
+          ],
+          "click.types": [
+            "click._compat",
+            "click.core",
+            "click.exceptions",
+            "click.shell_completion",
+            "click.utils"
+          ],
+          "click.utils": [
+            "click._compat",
+            "click.exceptions",
+            "click.globals"
+          ]
+        },
+        "exports": {
+          "click": [],
+          "click._compat": [
+            "CYGWIN",
+            "WIN",
+            "get_best_encoding",
+            "get_binary_stderr",
+            "get_binary_stdin",
+            "get_binary_stdout",
+            "get_text_stderr",
+            "get_text_stdin",
+            "get_text_stdout",
+            "is_ascii_encoding",
+            "isatty",
+            "open_stream",
+            "should_strip_ansi",
+            "strip_ansi",
+            "term_len"
+          ],
+          "click._termui_impl": [
+            "Editor",
+            "ProgressBar",
+            "V",
+            "open_url",
+            "pager"
+          ],
+          "click._textwrap": [
+            "TextWrapper"
+          ],
+          "click._winconsole": [
+            "ConsoleStream",
+            "EOF",
+            "ERROR_NOT_ENOUGH_MEMORY",
+            "ERROR_OPERATION_ABORTED",
+            "ERROR_SUCCESS",
+            "MAX_BYTES_WRITTEN",
+            "STDERR_FILENO",
+            "STDERR_HANDLE",
+            "STDIN_FILENO",
+            "STDIN_HANDLE",
+            "STDOUT_FILENO",
+            "STDOUT_HANDLE"
+          ],
+          "click.core": [
+            "Argument",
+            "BaseCommand",
+            "Command",
+            "CommandCollection",
+            "Context",
+            "F",
+            "Group",
+            "MultiCommand",
+            "Option",
+            "Parameter",
+            "ParameterSource",
+            "V",
+            "augment_usage_errors",
+            "batch",
+            "iter_params_for_processing"
+          ],
+          "click.decorators": [
+            "FC",
+            "R",
+            "T",
+            "argument",
+            "command",
+            "confirmation_option",
+            "group",
+            "help_option",
+            "make_pass_decorator",
+            "option",
+            "pass_context",
+            "pass_meta_key",
+            "pass_obj",
+            "password_option",
+            "version_option"
+          ],
+          "click.exceptions": [
+            "Abort",
+            "BadArgumentUsage",
+            "BadOptionUsage",
+            "BadParameter",
+            "ClickException",
+            "Exit",
+            "FileError",
+            "MissingParameter",
+            "NoSuchOption",
+            "UsageError"
+          ],
+          "click.formatting": [
+            "HelpFormatter",
+            "iter_rows",
+            "join_options",
+            "measure_table",
+            "wrap_text"
+          ],
+          "click.globals": [
+            "get_current_context",
+            "pop_context",
+            "push_context",
+            "resolve_color_default"
+          ],
+          "click.parser": [
+            "Argument",
+            "Option",
+            "OptionParser",
+            "ParsingState",
+            "V",
+            "normalize_opt",
+            "split_arg_string",
+            "split_opt"
+          ],
+          "click.shell_completion": [
+            "BashComplete",
+            "CompletionItem",
+            "FishComplete",
+            "ShellComplete",
+            "ZshComplete",
+            "_SOURCE_BASH",
+            "_SOURCE_FISH",
+            "_SOURCE_ZSH",
+            "add_completion_class",
+            "get_completion_class",
+            "shell_complete"
+          ],
+          "click.termui": [
+            "V",
+            "clear",
+            "confirm",
+            "echo_via_pager",
+            "edit",
+            "getchar",
+            "hidden_prompt_func",
+            "launch",
+            "pause",
+            "progressbar",
+            "prompt",
+            "raw_terminal",
+            "secho",
+            "style",
+            "unstyle"
+          ],
+          "click.testing": [
+            "CliRunner",
+            "EchoingStdin",
+            "Result",
+            "make_input_stream"
+          ],
+          "click.types": [
+            "BOOL",
+            "BoolParamType",
+            "Choice",
+            "CompositeParamType",
+            "DateTime",
+            "FLOAT",
+            "File",
+            "FloatParamType",
+            "FloatRange",
+            "FuncParamType",
+            "INT",
+            "IntParamType",
+            "IntRange",
+            "ParamType",
+            "Path",
+            "STRING",
+            "StringParamType",
+            "Tuple",
+            "UNPROCESSED",
+            "UUID",
+            "UUIDParameterType",
+            "UnprocessedParamType",
+            "convert_type"
+          ],
+          "click.utils": [
+            "KeepOpenFile",
+            "LazyFile",
+            "PacifyFlushWrapper",
+            "R",
+            "echo",
+            "format_filename",
+            "get_app_dir",
+            "get_binary_stream",
+            "get_text_stream",
+            "make_default_short_help",
+            "make_str",
+            "open_file",
+            "safecall"
+          ]
+        }
+      },
+      {
+        "ref": "8.1.7",
+        "commit": "874ca2bc1c30d93a4ac6e36a15ed685eafe89097",
+        "date": "2023-08-17T10:24:49-07:00",
+        "subject": "release version 8.1.7",
+        "modules": 16,
+        "edges": 57,
+        "density": 0.2375,
+        "cycles": 2,
+        "module_names": [
+          "click",
+          "click._compat",
+          "click._termui_impl",
+          "click._textwrap",
+          "click._winconsole",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "outgoing": {
+          "click": [
+            "click.core",
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click._compat": [
+            "click._winconsole"
+          ],
+          "click._termui_impl": [
+            "click._compat",
+            "click.exceptions",
+            "click.utils"
+          ],
+          "click._textwrap": [],
+          "click._winconsole": [
+            "click._compat"
+          ],
+          "click.core": [
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.shell_completion",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click.decorators": [
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.exceptions": [
+            "click._compat",
+            "click.core",
+            "click.utils"
+          ],
+          "click.formatting": [
+            "click._compat",
+            "click._textwrap",
+            "click.parser"
+          ],
+          "click.globals": [
+            "click.core"
+          ],
+          "click.parser": [
+            "click.core",
+            "click.exceptions"
+          ],
+          "click.shell_completion": [
+            "click.core",
+            "click.parser",
+            "click.utils"
+          ],
+          "click.termui": [
+            "click._compat",
+            "click._termui_impl",
+            "click.exceptions",
+            "click.globals",
+            "click.types",
+            "click.utils"
+          ],
+          "click.testing": [
+            "click._compat",
+            "click.core",
+            "click.formatting",
+            "click.termui",
+            "click.utils"
+          ],
+          "click.types": [
+            "click._compat",
+            "click.core",
+            "click.exceptions",
+            "click.shell_completion",
+            "click.utils"
+          ],
+          "click.utils": [
+            "click._compat",
+            "click.exceptions",
+            "click.globals"
+          ]
+        },
+        "exports": {
+          "click": [],
+          "click._compat": [
+            "CYGWIN",
+            "WIN",
+            "get_best_encoding",
+            "get_binary_stderr",
+            "get_binary_stdin",
+            "get_binary_stdout",
+            "get_text_stderr",
+            "get_text_stdin",
+            "get_text_stdout",
+            "is_ascii_encoding",
+            "isatty",
+            "open_stream",
+            "should_strip_ansi",
+            "strip_ansi",
+            "term_len"
+          ],
+          "click._termui_impl": [
+            "Editor",
+            "ProgressBar",
+            "V",
+            "open_url",
+            "pager"
+          ],
+          "click._textwrap": [
+            "TextWrapper"
+          ],
+          "click._winconsole": [
+            "ConsoleStream",
+            "EOF",
+            "ERROR_NOT_ENOUGH_MEMORY",
+            "ERROR_OPERATION_ABORTED",
+            "ERROR_SUCCESS",
+            "MAX_BYTES_WRITTEN",
+            "STDERR_FILENO",
+            "STDERR_HANDLE",
+            "STDIN_FILENO",
+            "STDIN_HANDLE",
+            "STDOUT_FILENO",
+            "STDOUT_HANDLE"
+          ],
+          "click.core": [
+            "Argument",
+            "BaseCommand",
+            "Command",
+            "CommandCollection",
+            "Context",
+            "F",
+            "Group",
+            "MultiCommand",
+            "Option",
+            "Parameter",
+            "ParameterSource",
+            "V",
+            "augment_usage_errors",
+            "batch",
+            "iter_params_for_processing"
+          ],
+          "click.decorators": [
+            "FC",
+            "R",
+            "T",
+            "argument",
+            "command",
+            "confirmation_option",
+            "group",
+            "help_option",
+            "make_pass_decorator",
+            "option",
+            "pass_context",
+            "pass_meta_key",
+            "pass_obj",
+            "password_option",
+            "version_option"
+          ],
+          "click.exceptions": [
+            "Abort",
+            "BadArgumentUsage",
+            "BadOptionUsage",
+            "BadParameter",
+            "ClickException",
+            "Exit",
+            "FileError",
+            "MissingParameter",
+            "NoSuchOption",
+            "UsageError"
+          ],
+          "click.formatting": [
+            "HelpFormatter",
+            "iter_rows",
+            "join_options",
+            "measure_table",
+            "wrap_text"
+          ],
+          "click.globals": [
+            "get_current_context",
+            "pop_context",
+            "push_context",
+            "resolve_color_default"
+          ],
+          "click.parser": [
+            "Argument",
+            "Option",
+            "OptionParser",
+            "ParsingState",
+            "V",
+            "normalize_opt",
+            "split_arg_string",
+            "split_opt"
+          ],
+          "click.shell_completion": [
+            "BashComplete",
+            "CompletionItem",
+            "FishComplete",
+            "ShellComplete",
+            "ZshComplete",
+            "_SOURCE_BASH",
+            "_SOURCE_FISH",
+            "_SOURCE_ZSH",
+            "add_completion_class",
+            "get_completion_class",
+            "shell_complete"
+          ],
+          "click.termui": [
+            "V",
+            "clear",
+            "confirm",
+            "echo_via_pager",
+            "edit",
+            "getchar",
+            "hidden_prompt_func",
+            "launch",
+            "pause",
+            "progressbar",
+            "prompt",
+            "raw_terminal",
+            "secho",
+            "style",
+            "unstyle"
+          ],
+          "click.testing": [
+            "CliRunner",
+            "EchoingStdin",
+            "Result",
+            "make_input_stream"
+          ],
+          "click.types": [
+            "BOOL",
+            "BoolParamType",
+            "Choice",
+            "CompositeParamType",
+            "DateTime",
+            "FLOAT",
+            "File",
+            "FloatParamType",
+            "FloatRange",
+            "FuncParamType",
+            "INT",
+            "IntParamType",
+            "IntRange",
+            "ParamType",
+            "Path",
+            "STRING",
+            "StringParamType",
+            "Tuple",
+            "UNPROCESSED",
+            "UUID",
+            "UUIDParameterType",
+            "UnprocessedParamType",
+            "convert_type"
+          ],
+          "click.utils": [
+            "KeepOpenFile",
+            "LazyFile",
+            "PacifyFlushWrapper",
+            "R",
+            "echo",
+            "format_filename",
+            "get_app_dir",
+            "get_binary_stream",
+            "get_text_stream",
+            "make_default_short_help",
+            "make_str",
+            "open_file",
+            "safecall"
+          ]
+        }
+      },
+      {
+        "ref": "8.1.8",
+        "commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+        "date": "2024-12-19T18:04:12+01:00",
+        "subject": "release version 8.1.8",
+        "modules": 16,
+        "edges": 58,
+        "density": 0.241667,
+        "cycles": 2,
+        "module_names": [
+          "click",
+          "click._compat",
+          "click._termui_impl",
+          "click._textwrap",
+          "click._winconsole",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "outgoing": {
+          "click": [
+            "click.core",
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click._compat": [
+            "click._winconsole"
+          ],
+          "click._termui_impl": [
+            "click._compat",
+            "click.exceptions",
+            "click.utils"
+          ],
+          "click._textwrap": [],
+          "click._winconsole": [
+            "click._compat"
+          ],
+          "click.core": [
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.shell_completion",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click.decorators": [
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.exceptions": [
+            "click._compat",
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.formatting": [
+            "click._compat",
+            "click._textwrap",
+            "click.parser"
+          ],
+          "click.globals": [
+            "click.core"
+          ],
+          "click.parser": [
+            "click.core",
+            "click.exceptions"
+          ],
+          "click.shell_completion": [
+            "click.core",
+            "click.parser",
+            "click.utils"
+          ],
+          "click.termui": [
+            "click._compat",
+            "click._termui_impl",
+            "click.exceptions",
+            "click.globals",
+            "click.types",
+            "click.utils"
+          ],
+          "click.testing": [
+            "click._compat",
+            "click.core",
+            "click.formatting",
+            "click.termui",
+            "click.utils"
+          ],
+          "click.types": [
+            "click._compat",
+            "click.core",
+            "click.exceptions",
+            "click.shell_completion",
+            "click.utils"
+          ],
+          "click.utils": [
+            "click._compat",
+            "click.exceptions",
+            "click.globals"
+          ]
+        },
+        "exports": {
+          "click": [],
+          "click._compat": [
+            "CYGWIN",
+            "WIN",
+            "get_best_encoding",
+            "get_binary_stderr",
+            "get_binary_stdin",
+            "get_binary_stdout",
+            "get_text_stderr",
+            "get_text_stdin",
+            "get_text_stdout",
+            "is_ascii_encoding",
+            "isatty",
+            "open_stream",
+            "should_strip_ansi",
+            "strip_ansi",
+            "term_len"
+          ],
+          "click._termui_impl": [
+            "Editor",
+            "ProgressBar",
+            "V",
+            "open_url",
+            "pager"
+          ],
+          "click._textwrap": [
+            "TextWrapper"
+          ],
+          "click._winconsole": [
+            "ConsoleStream",
+            "EOF",
+            "ERROR_NOT_ENOUGH_MEMORY",
+            "ERROR_OPERATION_ABORTED",
+            "ERROR_SUCCESS",
+            "MAX_BYTES_WRITTEN",
+            "STDERR_FILENO",
+            "STDERR_HANDLE",
+            "STDIN_FILENO",
+            "STDIN_HANDLE",
+            "STDOUT_FILENO",
+            "STDOUT_HANDLE"
+          ],
+          "click.core": [
+            "Argument",
+            "BaseCommand",
+            "Command",
+            "CommandCollection",
+            "Context",
+            "F",
+            "Group",
+            "MultiCommand",
+            "Option",
+            "Parameter",
+            "ParameterSource",
+            "V",
+            "augment_usage_errors",
+            "batch",
+            "iter_params_for_processing"
+          ],
+          "click.decorators": [
+            "FC",
+            "HelpOption",
+            "R",
+            "T",
+            "argument",
+            "command",
+            "confirmation_option",
+            "group",
+            "help_option",
+            "make_pass_decorator",
+            "option",
+            "pass_context",
+            "pass_meta_key",
+            "pass_obj",
+            "password_option",
+            "version_option"
+          ],
+          "click.exceptions": [
+            "Abort",
+            "BadArgumentUsage",
+            "BadOptionUsage",
+            "BadParameter",
+            "ClickException",
+            "Exit",
+            "FileError",
+            "MissingParameter",
+            "NoSuchOption",
+            "UsageError"
+          ],
+          "click.formatting": [
+            "HelpFormatter",
+            "iter_rows",
+            "join_options",
+            "measure_table",
+            "wrap_text"
+          ],
+          "click.globals": [
+            "get_current_context",
+            "pop_context",
+            "push_context",
+            "resolve_color_default"
+          ],
+          "click.parser": [
+            "Argument",
+            "Option",
+            "OptionParser",
+            "ParsingState",
+            "V",
+            "normalize_opt",
+            "split_arg_string",
+            "split_opt"
+          ],
+          "click.shell_completion": [
+            "BashComplete",
+            "CompletionItem",
+            "FishComplete",
+            "ShellComplete",
+            "ZshComplete",
+            "_SOURCE_BASH",
+            "_SOURCE_FISH",
+            "_SOURCE_ZSH",
+            "add_completion_class",
+            "get_completion_class",
+            "shell_complete"
+          ],
+          "click.termui": [
+            "V",
+            "clear",
+            "confirm",
+            "echo_via_pager",
+            "edit",
+            "getchar",
+            "hidden_prompt_func",
+            "launch",
+            "pause",
+            "progressbar",
+            "prompt",
+            "raw_terminal",
+            "secho",
+            "style",
+            "unstyle"
+          ],
+          "click.testing": [
+            "CliRunner",
+            "EchoingStdin",
+            "Result",
+            "make_input_stream"
+          ],
+          "click.types": [
+            "BOOL",
+            "BoolParamType",
+            "Choice",
+            "CompositeParamType",
+            "DateTime",
+            "FLOAT",
+            "File",
+            "FloatParamType",
+            "FloatRange",
+            "FuncParamType",
+            "INT",
+            "IntParamType",
+            "IntRange",
+            "ParamType",
+            "Path",
+            "STRING",
+            "StringParamType",
+            "Tuple",
+            "UNPROCESSED",
+            "UUID",
+            "UUIDParameterType",
+            "UnprocessedParamType",
+            "convert_type"
+          ],
+          "click.utils": [
+            "KeepOpenFile",
+            "LazyFile",
+            "PacifyFlushWrapper",
+            "R",
+            "echo",
+            "format_filename",
+            "get_app_dir",
+            "get_binary_stream",
+            "get_text_stream",
+            "make_default_short_help",
+            "make_str",
+            "open_file",
+            "safecall"
+          ]
+        }
+      },
+      {
+        "ref": "8.2.0",
+        "commit": "219206a18666624072fdbb803901e5eb7ce575a1",
+        "date": "2025-05-10T15:18:25-07:00",
+        "subject": "release version 8.2.0",
+        "modules": 16,
+        "edges": 58,
+        "density": 0.241667,
+        "cycles": 2,
+        "module_names": [
+          "click",
+          "click._compat",
+          "click._termui_impl",
+          "click._textwrap",
+          "click._winconsole",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "outgoing": {
+          "click": [
+            "click.core",
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click._compat": [
+            "click._winconsole"
+          ],
+          "click._termui_impl": [
+            "click._compat",
+            "click.exceptions",
+            "click.utils"
+          ],
+          "click._textwrap": [],
+          "click._winconsole": [
+            "click._compat"
+          ],
+          "click.core": [
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.shell_completion",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click.decorators": [
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.exceptions": [
+            "click._compat",
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.formatting": [
+            "click._compat",
+            "click._textwrap",
+            "click.parser"
+          ],
+          "click.globals": [
+            "click.core"
+          ],
+          "click.parser": [
+            "click.core",
+            "click.exceptions",
+            "click.shell_completion"
+          ],
+          "click.shell_completion": [
+            "click.core",
+            "click.utils"
+          ],
+          "click.termui": [
+            "click._compat",
+            "click._termui_impl",
+            "click.exceptions",
+            "click.globals",
+            "click.types",
+            "click.utils"
+          ],
+          "click.testing": [
+            "click._compat",
+            "click.core",
+            "click.formatting",
+            "click.termui",
+            "click.utils"
+          ],
+          "click.types": [
+            "click._compat",
+            "click.core",
+            "click.exceptions",
+            "click.shell_completion",
+            "click.utils"
+          ],
+          "click.utils": [
+            "click._compat",
+            "click.exceptions",
+            "click.globals"
+          ]
+        },
+        "exports": {
+          "click": [],
+          "click._compat": [
+            "CYGWIN",
+            "WIN",
+            "get_best_encoding",
+            "get_binary_stderr",
+            "get_binary_stdin",
+            "get_binary_stdout",
+            "get_text_stderr",
+            "get_text_stdin",
+            "get_text_stdout",
+            "is_ascii_encoding",
+            "isatty",
+            "open_stream",
+            "should_strip_ansi",
+            "strip_ansi",
+            "term_len"
+          ],
+          "click._termui_impl": [
+            "Editor",
+            "ProgressBar",
+            "V",
+            "open_url",
+            "pager"
+          ],
+          "click._textwrap": [
+            "TextWrapper"
+          ],
+          "click._winconsole": [
+            "ConsoleStream",
+            "EOF",
+            "ERROR_NOT_ENOUGH_MEMORY",
+            "ERROR_OPERATION_ABORTED",
+            "ERROR_SUCCESS",
+            "MAX_BYTES_WRITTEN",
+            "STDERR_FILENO",
+            "STDERR_HANDLE",
+            "STDIN_FILENO",
+            "STDIN_HANDLE",
+            "STDOUT_FILENO",
+            "STDOUT_HANDLE"
+          ],
+          "click.core": [
+            "Argument",
+            "Command",
+            "CommandCollection",
+            "Context",
+            "F",
+            "Group",
+            "Option",
+            "Parameter",
+            "ParameterSource",
+            "V",
+            "augment_usage_errors",
+            "batch",
+            "iter_params_for_processing"
+          ],
+          "click.decorators": [
+            "FC",
+            "R",
+            "T",
+            "argument",
+            "command",
+            "confirmation_option",
+            "group",
+            "help_option",
+            "make_pass_decorator",
+            "option",
+            "pass_context",
+            "pass_meta_key",
+            "pass_obj",
+            "password_option",
+            "version_option"
+          ],
+          "click.exceptions": [
+            "Abort",
+            "BadArgumentUsage",
+            "BadOptionUsage",
+            "BadParameter",
+            "ClickException",
+            "Exit",
+            "FileError",
+            "MissingParameter",
+            "NoArgsIsHelpError",
+            "NoSuchOption",
+            "UsageError"
+          ],
+          "click.formatting": [
+            "HelpFormatter",
+            "iter_rows",
+            "join_options",
+            "measure_table",
+            "wrap_text"
+          ],
+          "click.globals": [
+            "get_current_context",
+            "pop_context",
+            "push_context",
+            "resolve_color_default"
+          ],
+          "click.parser": [
+            "V"
+          ],
+          "click.shell_completion": [
+            "BashComplete",
+            "CompletionItem",
+            "FishComplete",
+            "ShellComplete",
+            "ZshComplete",
+            "_SOURCE_BASH",
+            "_SOURCE_FISH",
+            "_SOURCE_ZSH",
+            "add_completion_class",
+            "get_completion_class",
+            "shell_complete",
+            "split_arg_string"
+          ],
+          "click.termui": [
+            "V",
+            "clear",
+            "confirm",
+            "echo_via_pager",
+            "edit",
+            "getchar",
+            "hidden_prompt_func",
+            "launch",
+            "pause",
+            "progressbar",
+            "prompt",
+            "raw_terminal",
+            "secho",
+            "style",
+            "unstyle"
+          ],
+          "click.testing": [
+            "BytesIOCopy",
+            "CliRunner",
+            "EchoingStdin",
+            "Result",
+            "StreamMixer",
+            "make_input_stream"
+          ],
+          "click.types": [
+            "BOOL",
+            "BoolParamType",
+            "Choice",
+            "CompositeParamType",
+            "DateTime",
+            "FLOAT",
+            "File",
+            "FloatParamType",
+            "FloatRange",
+            "FuncParamType",
+            "INT",
+            "IntParamType",
+            "IntRange",
+            "OptionHelpExtra",
+            "ParamType",
+            "Path",
+            "STRING",
+            "StringParamType",
+            "Tuple",
+            "UNPROCESSED",
+            "UUID",
+            "UUIDParameterType",
+            "UnprocessedParamType",
+            "convert_type"
+          ],
+          "click.utils": [
+            "KeepOpenFile",
+            "LazyFile",
+            "PacifyFlushWrapper",
+            "R",
+            "echo",
+            "format_filename",
+            "get_app_dir",
+            "get_binary_stream",
+            "get_text_stream",
+            "make_default_short_help",
+            "make_str",
+            "open_file",
+            "safecall"
+          ]
+        }
+      },
+      {
+        "ref": "8.2.1",
+        "commit": "fd183b2ced1cb5857784fe7fb22f4982f671f098",
+        "date": "2025-05-20T19:09:49-04:00",
+        "subject": "release version 8.2.1",
+        "modules": 16,
+        "edges": 58,
+        "density": 0.241667,
+        "cycles": 2,
+        "module_names": [
+          "click",
+          "click._compat",
+          "click._termui_impl",
+          "click._textwrap",
+          "click._winconsole",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "outgoing": {
+          "click": [
+            "click.core",
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click._compat": [
+            "click._winconsole"
+          ],
+          "click._termui_impl": [
+            "click._compat",
+            "click.exceptions",
+            "click.utils"
+          ],
+          "click._textwrap": [],
+          "click._winconsole": [
+            "click._compat"
+          ],
+          "click.core": [
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.shell_completion",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click.decorators": [
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.exceptions": [
+            "click._compat",
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.formatting": [
+            "click._compat",
+            "click._textwrap",
+            "click.parser"
+          ],
+          "click.globals": [
+            "click.core"
+          ],
+          "click.parser": [
+            "click.core",
+            "click.exceptions",
+            "click.shell_completion"
+          ],
+          "click.shell_completion": [
+            "click.core",
+            "click.utils"
+          ],
+          "click.termui": [
+            "click._compat",
+            "click._termui_impl",
+            "click.exceptions",
+            "click.globals",
+            "click.types",
+            "click.utils"
+          ],
+          "click.testing": [
+            "click._compat",
+            "click.core",
+            "click.formatting",
+            "click.termui",
+            "click.utils"
+          ],
+          "click.types": [
+            "click._compat",
+            "click.core",
+            "click.exceptions",
+            "click.shell_completion",
+            "click.utils"
+          ],
+          "click.utils": [
+            "click._compat",
+            "click.exceptions",
+            "click.globals"
+          ]
+        },
+        "exports": {
+          "click": [],
+          "click._compat": [
+            "CYGWIN",
+            "WIN",
+            "get_best_encoding",
+            "get_binary_stderr",
+            "get_binary_stdin",
+            "get_binary_stdout",
+            "get_text_stderr",
+            "get_text_stdin",
+            "get_text_stdout",
+            "is_ascii_encoding",
+            "isatty",
+            "open_stream",
+            "should_strip_ansi",
+            "strip_ansi",
+            "term_len"
+          ],
+          "click._termui_impl": [
+            "Editor",
+            "ProgressBar",
+            "V",
+            "open_url",
+            "pager"
+          ],
+          "click._textwrap": [
+            "TextWrapper"
+          ],
+          "click._winconsole": [
+            "ConsoleStream",
+            "EOF",
+            "ERROR_NOT_ENOUGH_MEMORY",
+            "ERROR_OPERATION_ABORTED",
+            "ERROR_SUCCESS",
+            "MAX_BYTES_WRITTEN",
+            "STDERR_FILENO",
+            "STDERR_HANDLE",
+            "STDIN_FILENO",
+            "STDIN_HANDLE",
+            "STDOUT_FILENO",
+            "STDOUT_HANDLE"
+          ],
+          "click.core": [
+            "Argument",
+            "Command",
+            "CommandCollection",
+            "Context",
+            "F",
+            "Group",
+            "Option",
+            "Parameter",
+            "ParameterSource",
+            "V",
+            "augment_usage_errors",
+            "batch",
+            "iter_params_for_processing"
+          ],
+          "click.decorators": [
+            "FC",
+            "R",
+            "T",
+            "argument",
+            "command",
+            "confirmation_option",
+            "group",
+            "help_option",
+            "make_pass_decorator",
+            "option",
+            "pass_context",
+            "pass_meta_key",
+            "pass_obj",
+            "password_option",
+            "version_option"
+          ],
+          "click.exceptions": [
+            "Abort",
+            "BadArgumentUsage",
+            "BadOptionUsage",
+            "BadParameter",
+            "ClickException",
+            "Exit",
+            "FileError",
+            "MissingParameter",
+            "NoArgsIsHelpError",
+            "NoSuchOption",
+            "UsageError"
+          ],
+          "click.formatting": [
+            "HelpFormatter",
+            "iter_rows",
+            "join_options",
+            "measure_table",
+            "wrap_text"
+          ],
+          "click.globals": [
+            "get_current_context",
+            "pop_context",
+            "push_context",
+            "resolve_color_default"
+          ],
+          "click.parser": [
+            "V"
+          ],
+          "click.shell_completion": [
+            "BashComplete",
+            "CompletionItem",
+            "FishComplete",
+            "ShellComplete",
+            "ZshComplete",
+            "_SOURCE_BASH",
+            "_SOURCE_FISH",
+            "_SOURCE_ZSH",
+            "add_completion_class",
+            "get_completion_class",
+            "shell_complete",
+            "split_arg_string"
+          ],
+          "click.termui": [
+            "V",
+            "clear",
+            "confirm",
+            "echo_via_pager",
+            "edit",
+            "getchar",
+            "hidden_prompt_func",
+            "launch",
+            "pause",
+            "progressbar",
+            "prompt",
+            "raw_terminal",
+            "secho",
+            "style",
+            "unstyle"
+          ],
+          "click.testing": [
+            "BytesIOCopy",
+            "CliRunner",
+            "EchoingStdin",
+            "Result",
+            "StreamMixer",
+            "make_input_stream"
+          ],
+          "click.types": [
+            "BOOL",
+            "BoolParamType",
+            "Choice",
+            "CompositeParamType",
+            "DateTime",
+            "FLOAT",
+            "File",
+            "FloatParamType",
+            "FloatRange",
+            "FuncParamType",
+            "INT",
+            "IntParamType",
+            "IntRange",
+            "OptionHelpExtra",
+            "ParamType",
+            "Path",
+            "STRING",
+            "StringParamType",
+            "Tuple",
+            "UNPROCESSED",
+            "UUID",
+            "UUIDParameterType",
+            "UnprocessedParamType",
+            "convert_type"
+          ],
+          "click.utils": [
+            "KeepOpenFile",
+            "LazyFile",
+            "PacifyFlushWrapper",
+            "R",
+            "echo",
+            "format_filename",
+            "get_app_dir",
+            "get_binary_stream",
+            "get_text_stream",
+            "make_default_short_help",
+            "make_str",
+            "open_file",
+            "safecall"
+          ]
+        }
+      },
+      {
+        "ref": "8.2.2",
+        "commit": "f7cdff5cfc614f34025d1fc238642be029dca1f3",
+        "date": "2025-07-29T21:32:01-07:00",
+        "subject": "Release 8.2.2",
+        "modules": 16,
+        "edges": 58,
+        "density": 0.241667,
+        "cycles": 2,
+        "module_names": [
+          "click",
+          "click._compat",
+          "click._termui_impl",
+          "click._textwrap",
+          "click._winconsole",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "outgoing": {
+          "click": [
+            "click.core",
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click._compat": [
+            "click._winconsole"
+          ],
+          "click._termui_impl": [
+            "click._compat",
+            "click.exceptions",
+            "click.utils"
+          ],
+          "click._textwrap": [],
+          "click._winconsole": [
+            "click._compat"
+          ],
+          "click.core": [
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.shell_completion",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click.decorators": [
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.exceptions": [
+            "click._compat",
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.formatting": [
+            "click._compat",
+            "click._textwrap",
+            "click.parser"
+          ],
+          "click.globals": [
+            "click.core"
+          ],
+          "click.parser": [
+            "click.core",
+            "click.exceptions",
+            "click.shell_completion"
+          ],
+          "click.shell_completion": [
+            "click.core",
+            "click.utils"
+          ],
+          "click.termui": [
+            "click._compat",
+            "click._termui_impl",
+            "click.exceptions",
+            "click.globals",
+            "click.types",
+            "click.utils"
+          ],
+          "click.testing": [
+            "click._compat",
+            "click.core",
+            "click.formatting",
+            "click.termui",
+            "click.utils"
+          ],
+          "click.types": [
+            "click._compat",
+            "click.core",
+            "click.exceptions",
+            "click.shell_completion",
+            "click.utils"
+          ],
+          "click.utils": [
+            "click._compat",
+            "click.exceptions",
+            "click.globals"
+          ]
+        },
+        "exports": {
+          "click": [],
+          "click._compat": [
+            "CYGWIN",
+            "WIN",
+            "get_best_encoding",
+            "get_binary_stderr",
+            "get_binary_stdin",
+            "get_binary_stdout",
+            "get_text_stderr",
+            "get_text_stdin",
+            "get_text_stdout",
+            "is_ascii_encoding",
+            "isatty",
+            "open_stream",
+            "should_strip_ansi",
+            "strip_ansi",
+            "term_len"
+          ],
+          "click._termui_impl": [
+            "Editor",
+            "ProgressBar",
+            "V",
+            "open_url",
+            "pager"
+          ],
+          "click._textwrap": [
+            "TextWrapper"
+          ],
+          "click._winconsole": [
+            "ConsoleStream",
+            "EOF",
+            "ERROR_NOT_ENOUGH_MEMORY",
+            "ERROR_OPERATION_ABORTED",
+            "ERROR_SUCCESS",
+            "MAX_BYTES_WRITTEN",
+            "STDERR_FILENO",
+            "STDERR_HANDLE",
+            "STDIN_FILENO",
+            "STDIN_HANDLE",
+            "STDOUT_FILENO",
+            "STDOUT_HANDLE"
+          ],
+          "click.core": [
+            "Argument",
+            "Command",
+            "CommandCollection",
+            "Context",
+            "F",
+            "Group",
+            "Option",
+            "Parameter",
+            "ParameterSource",
+            "V",
+            "augment_usage_errors",
+            "batch",
+            "iter_params_for_processing"
+          ],
+          "click.decorators": [
+            "FC",
+            "R",
+            "T",
+            "argument",
+            "command",
+            "confirmation_option",
+            "group",
+            "help_option",
+            "make_pass_decorator",
+            "option",
+            "pass_context",
+            "pass_meta_key",
+            "pass_obj",
+            "password_option",
+            "version_option"
+          ],
+          "click.exceptions": [
+            "Abort",
+            "BadArgumentUsage",
+            "BadOptionUsage",
+            "BadParameter",
+            "ClickException",
+            "Exit",
+            "FileError",
+            "MissingParameter",
+            "NoArgsIsHelpError",
+            "NoSuchOption",
+            "UsageError"
+          ],
+          "click.formatting": [
+            "HelpFormatter",
+            "iter_rows",
+            "join_options",
+            "measure_table",
+            "wrap_text"
+          ],
+          "click.globals": [
+            "get_current_context",
+            "pop_context",
+            "push_context",
+            "resolve_color_default"
+          ],
+          "click.parser": [
+            "V"
+          ],
+          "click.shell_completion": [
+            "BashComplete",
+            "CompletionItem",
+            "FishComplete",
+            "ShellComplete",
+            "ZshComplete",
+            "_SOURCE_BASH",
+            "_SOURCE_FISH",
+            "_SOURCE_ZSH",
+            "add_completion_class",
+            "get_completion_class",
+            "shell_complete",
+            "split_arg_string"
+          ],
+          "click.termui": [
+            "V",
+            "clear",
+            "confirm",
+            "echo_via_pager",
+            "edit",
+            "getchar",
+            "hidden_prompt_func",
+            "launch",
+            "pause",
+            "progressbar",
+            "prompt",
+            "raw_terminal",
+            "secho",
+            "style",
+            "unstyle"
+          ],
+          "click.testing": [
+            "BytesIOCopy",
+            "CliRunner",
+            "EchoingStdin",
+            "Result",
+            "StreamMixer",
+            "make_input_stream"
+          ],
+          "click.types": [
+            "BOOL",
+            "BoolParamType",
+            "Choice",
+            "CompositeParamType",
+            "DateTime",
+            "FLOAT",
+            "File",
+            "FloatParamType",
+            "FloatRange",
+            "FuncParamType",
+            "INT",
+            "IntParamType",
+            "IntRange",
+            "OptionHelpExtra",
+            "ParamType",
+            "Path",
+            "STRING",
+            "StringParamType",
+            "Tuple",
+            "UNPROCESSED",
+            "UUID",
+            "UUIDParameterType",
+            "UnprocessedParamType",
+            "convert_type"
+          ],
+          "click.utils": [
+            "KeepOpenFile",
+            "LazyFile",
+            "PacifyFlushWrapper",
+            "R",
+            "echo",
+            "format_filename",
+            "get_app_dir",
+            "get_binary_stream",
+            "get_text_stream",
+            "make_default_short_help",
+            "make_str",
+            "open_file",
+            "safecall"
+          ]
+        }
+      },
+      {
+        "ref": "8.3.0",
+        "commit": "00fadb8904387158ce6e9aa1573be770446895c1",
+        "date": "2025-09-12T22:41:31-07:00",
+        "subject": "Release version 8.3.0",
+        "modules": 17,
+        "edges": 60,
+        "density": 0.220588,
+        "cycles": 2,
+        "module_names": [
+          "click",
+          "click._compat",
+          "click._termui_impl",
+          "click._textwrap",
+          "click._utils",
+          "click._winconsole",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "outgoing": {
+          "click": [
+            "click.core",
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click._compat": [
+            "click._winconsole"
+          ],
+          "click._termui_impl": [
+            "click._compat",
+            "click.exceptions",
+            "click.utils"
+          ],
+          "click._textwrap": [],
+          "click._utils": [],
+          "click._winconsole": [
+            "click._compat"
+          ],
+          "click.core": [
+            "click._utils",
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.shell_completion",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click.decorators": [
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.exceptions": [
+            "click._compat",
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.formatting": [
+            "click._compat",
+            "click._textwrap",
+            "click.parser"
+          ],
+          "click.globals": [
+            "click.core"
+          ],
+          "click.parser": [
+            "click._utils",
+            "click.core",
+            "click.exceptions",
+            "click.shell_completion"
+          ],
+          "click.shell_completion": [
+            "click.core",
+            "click.utils"
+          ],
+          "click.termui": [
+            "click._compat",
+            "click._termui_impl",
+            "click.exceptions",
+            "click.globals",
+            "click.types",
+            "click.utils"
+          ],
+          "click.testing": [
+            "click._compat",
+            "click.core",
+            "click.formatting",
+            "click.termui",
+            "click.utils"
+          ],
+          "click.types": [
+            "click._compat",
+            "click.core",
+            "click.exceptions",
+            "click.shell_completion",
+            "click.utils"
+          ],
+          "click.utils": [
+            "click._compat",
+            "click.exceptions",
+            "click.globals"
+          ]
+        },
+        "exports": {
+          "click": [],
+          "click._compat": [
+            "CYGWIN",
+            "WIN",
+            "get_best_encoding",
+            "get_binary_stderr",
+            "get_binary_stdin",
+            "get_binary_stdout",
+            "get_text_stderr",
+            "get_text_stdin",
+            "get_text_stdout",
+            "is_ascii_encoding",
+            "isatty",
+            "open_stream",
+            "should_strip_ansi",
+            "strip_ansi",
+            "term_len"
+          ],
+          "click._termui_impl": [
+            "Editor",
+            "ProgressBar",
+            "V",
+            "open_url",
+            "pager"
+          ],
+          "click._textwrap": [
+            "TextWrapper"
+          ],
+          "click._utils": [
+            "FLAG_NEEDS_VALUE",
+            "Sentinel",
+            "T_FLAG_NEEDS_VALUE",
+            "T_UNSET",
+            "UNSET"
+          ],
+          "click._winconsole": [
+            "ConsoleStream",
+            "EOF",
+            "ERROR_NOT_ENOUGH_MEMORY",
+            "ERROR_OPERATION_ABORTED",
+            "ERROR_SUCCESS",
+            "MAX_BYTES_WRITTEN",
+            "STDERR_FILENO",
+            "STDERR_HANDLE",
+            "STDIN_FILENO",
+            "STDIN_HANDLE",
+            "STDOUT_FILENO",
+            "STDOUT_HANDLE"
+          ],
+          "click.core": [
+            "Argument",
+            "Command",
+            "CommandCollection",
+            "Context",
+            "F",
+            "Group",
+            "Option",
+            "Parameter",
+            "ParameterSource",
+            "V",
+            "augment_usage_errors",
+            "batch",
+            "iter_params_for_processing"
+          ],
+          "click.decorators": [
+            "FC",
+            "R",
+            "T",
+            "argument",
+            "command",
+            "confirmation_option",
+            "group",
+            "help_option",
+            "make_pass_decorator",
+            "option",
+            "pass_context",
+            "pass_meta_key",
+            "pass_obj",
+            "password_option",
+            "version_option"
+          ],
+          "click.exceptions": [
+            "Abort",
+            "BadArgumentUsage",
+            "BadOptionUsage",
+            "BadParameter",
+            "ClickException",
+            "Exit",
+            "FileError",
+            "MissingParameter",
+            "NoArgsIsHelpError",
+            "NoSuchOption",
+            "UsageError"
+          ],
+          "click.formatting": [
+            "HelpFormatter",
+            "iter_rows",
+            "join_options",
+            "measure_table",
+            "wrap_text"
+          ],
+          "click.globals": [
+            "get_current_context",
+            "pop_context",
+            "push_context",
+            "resolve_color_default"
+          ],
+          "click.parser": [
+            "V"
+          ],
+          "click.shell_completion": [
+            "BashComplete",
+            "CompletionItem",
+            "FishComplete",
+            "ShellComplete",
+            "ZshComplete",
+            "_SOURCE_BASH",
+            "_SOURCE_FISH",
+            "_SOURCE_ZSH",
+            "add_completion_class",
+            "get_completion_class",
+            "shell_complete",
+            "split_arg_string"
+          ],
+          "click.termui": [
+            "V",
+            "clear",
+            "confirm",
+            "echo_via_pager",
+            "edit",
+            "getchar",
+            "hidden_prompt_func",
+            "launch",
+            "pause",
+            "progressbar",
+            "prompt",
+            "raw_terminal",
+            "secho",
+            "style",
+            "unstyle"
+          ],
+          "click.testing": [
+            "BytesIOCopy",
+            "CliRunner",
+            "EchoingStdin",
+            "Result",
+            "StreamMixer",
+            "make_input_stream"
+          ],
+          "click.types": [
+            "BOOL",
+            "BoolParamType",
+            "Choice",
+            "CompositeParamType",
+            "DateTime",
+            "FLOAT",
+            "File",
+            "FloatParamType",
+            "FloatRange",
+            "FuncParamType",
+            "INT",
+            "IntParamType",
+            "IntRange",
+            "OptionHelpExtra",
+            "ParamType",
+            "Path",
+            "STRING",
+            "StringParamType",
+            "Tuple",
+            "UNPROCESSED",
+            "UUID",
+            "UUIDParameterType",
+            "UnprocessedParamType",
+            "convert_type"
+          ],
+          "click.utils": [
+            "KeepOpenFile",
+            "LazyFile",
+            "PacifyFlushWrapper",
+            "R",
+            "echo",
+            "format_filename",
+            "get_app_dir",
+            "get_binary_stream",
+            "get_text_stream",
+            "make_default_short_help",
+            "make_str",
+            "open_file",
+            "safecall"
+          ]
+        }
+      },
+      {
+        "ref": "8.3.1",
+        "commit": "1d038f270701498433cb432f54db89f95f07a845",
+        "date": "2025-11-15T12:41:36-08:00",
+        "subject": "release version 8.3.1",
+        "modules": 17,
+        "edges": 60,
+        "density": 0.220588,
+        "cycles": 2,
+        "module_names": [
+          "click",
+          "click._compat",
+          "click._termui_impl",
+          "click._textwrap",
+          "click._utils",
+          "click._winconsole",
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.formatting",
+          "click.globals",
+          "click.parser",
+          "click.shell_completion",
+          "click.termui",
+          "click.testing",
+          "click.types",
+          "click.utils"
+        ],
+        "outgoing": {
+          "click": [
+            "click.core",
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click._compat": [
+            "click._winconsole"
+          ],
+          "click._termui_impl": [
+            "click._compat",
+            "click.exceptions",
+            "click.utils"
+          ],
+          "click._textwrap": [],
+          "click._utils": [],
+          "click._winconsole": [
+            "click._compat"
+          ],
+          "click.core": [
+            "click._utils",
+            "click.decorators",
+            "click.exceptions",
+            "click.formatting",
+            "click.globals",
+            "click.parser",
+            "click.shell_completion",
+            "click.termui",
+            "click.types",
+            "click.utils"
+          ],
+          "click.decorators": [
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.exceptions": [
+            "click._compat",
+            "click.core",
+            "click.globals",
+            "click.utils"
+          ],
+          "click.formatting": [
+            "click._compat",
+            "click._textwrap",
+            "click.parser"
+          ],
+          "click.globals": [
+            "click.core"
+          ],
+          "click.parser": [
+            "click._utils",
+            "click.core",
+            "click.exceptions",
+            "click.shell_completion"
+          ],
+          "click.shell_completion": [
+            "click.core",
+            "click.utils"
+          ],
+          "click.termui": [
+            "click._compat",
+            "click._termui_impl",
+            "click.exceptions",
+            "click.globals",
+            "click.types",
+            "click.utils"
+          ],
+          "click.testing": [
+            "click._compat",
+            "click.core",
+            "click.formatting",
+            "click.termui",
+            "click.utils"
+          ],
+          "click.types": [
+            "click._compat",
+            "click.core",
+            "click.exceptions",
+            "click.shell_completion",
+            "click.utils"
+          ],
+          "click.utils": [
+            "click._compat",
+            "click.exceptions",
+            "click.globals"
+          ]
+        },
+        "exports": {
+          "click": [],
+          "click._compat": [
+            "CYGWIN",
+            "WIN",
+            "get_best_encoding",
+            "get_binary_stderr",
+            "get_binary_stdin",
+            "get_binary_stdout",
+            "get_text_stderr",
+            "get_text_stdin",
+            "get_text_stdout",
+            "is_ascii_encoding",
+            "isatty",
+            "open_stream",
+            "should_strip_ansi",
+            "strip_ansi",
+            "term_len"
+          ],
+          "click._termui_impl": [
+            "Editor",
+            "ProgressBar",
+            "V",
+            "open_url",
+            "pager"
+          ],
+          "click._textwrap": [
+            "TextWrapper"
+          ],
+          "click._utils": [
+            "FLAG_NEEDS_VALUE",
+            "Sentinel",
+            "T_FLAG_NEEDS_VALUE",
+            "T_UNSET",
+            "UNSET"
+          ],
+          "click._winconsole": [
+            "ConsoleStream",
+            "EOF",
+            "ERROR_NOT_ENOUGH_MEMORY",
+            "ERROR_OPERATION_ABORTED",
+            "ERROR_SUCCESS",
+            "MAX_BYTES_WRITTEN",
+            "STDERR_FILENO",
+            "STDERR_HANDLE",
+            "STDIN_FILENO",
+            "STDIN_HANDLE",
+            "STDOUT_FILENO",
+            "STDOUT_HANDLE"
+          ],
+          "click.core": [
+            "Argument",
+            "Command",
+            "CommandCollection",
+            "Context",
+            "F",
+            "Group",
+            "Option",
+            "Parameter",
+            "ParameterSource",
+            "V",
+            "augment_usage_errors",
+            "batch",
+            "iter_params_for_processing"
+          ],
+          "click.decorators": [
+            "FC",
+            "R",
+            "T",
+            "argument",
+            "command",
+            "confirmation_option",
+            "group",
+            "help_option",
+            "make_pass_decorator",
+            "option",
+            "pass_context",
+            "pass_meta_key",
+            "pass_obj",
+            "password_option",
+            "version_option"
+          ],
+          "click.exceptions": [
+            "Abort",
+            "BadArgumentUsage",
+            "BadOptionUsage",
+            "BadParameter",
+            "ClickException",
+            "Exit",
+            "FileError",
+            "MissingParameter",
+            "NoArgsIsHelpError",
+            "NoSuchOption",
+            "UsageError"
+          ],
+          "click.formatting": [
+            "HelpFormatter",
+            "iter_rows",
+            "join_options",
+            "measure_table",
+            "wrap_text"
+          ],
+          "click.globals": [
+            "get_current_context",
+            "pop_context",
+            "push_context",
+            "resolve_color_default"
+          ],
+          "click.parser": [
+            "V"
+          ],
+          "click.shell_completion": [
+            "BashComplete",
+            "CompletionItem",
+            "FishComplete",
+            "ShellComplete",
+            "ZshComplete",
+            "_SOURCE_BASH",
+            "_SOURCE_FISH",
+            "_SOURCE_ZSH",
+            "add_completion_class",
+            "get_completion_class",
+            "shell_complete",
+            "split_arg_string"
+          ],
+          "click.termui": [
+            "V",
+            "clear",
+            "confirm",
+            "echo_via_pager",
+            "edit",
+            "getchar",
+            "hidden_prompt_func",
+            "launch",
+            "pause",
+            "progressbar",
+            "prompt",
+            "raw_terminal",
+            "secho",
+            "style",
+            "unstyle"
+          ],
+          "click.testing": [
+            "BytesIOCopy",
+            "CliRunner",
+            "EchoingStdin",
+            "Result",
+            "StreamMixer",
+            "make_input_stream"
+          ],
+          "click.types": [
+            "BOOL",
+            "BoolParamType",
+            "Choice",
+            "CompositeParamType",
+            "DateTime",
+            "FLOAT",
+            "File",
+            "FloatParamType",
+            "FloatRange",
+            "FuncParamType",
+            "INT",
+            "IntParamType",
+            "IntRange",
+            "OptionHelpExtra",
+            "ParamType",
+            "Path",
+            "STRING",
+            "StringParamType",
+            "Tuple",
+            "UNPROCESSED",
+            "UUID",
+            "UUIDParameterType",
+            "UnprocessedParamType",
+            "convert_type"
+          ],
+          "click.utils": [
+            "KeepOpenFile",
+            "LazyFile",
+            "PacifyFlushWrapper",
+            "R",
+            "echo",
+            "format_filename",
+            "get_app_dir",
+            "get_binary_stream",
+            "get_text_stream",
+            "make_default_short_help",
+            "make_str",
+            "open_file",
+            "safecall"
+          ]
+        }
+      }
+    ],
+    "transitions": [
+      {
+        "from": "8.1.6",
+        "to": "8.1.7",
+        "from_date": "2023-07-18T13:00:04-07:00",
+        "to_date": "2023-08-17T10:24:49-07:00",
+        "added_modules": [],
+        "removed_modules": [],
+        "added_edges": [],
+        "removed_edges": [],
+        "edge_jaccard": 1.0,
+        "edge_churn": 0.0,
+        "api_added_count": 0,
+        "api_removed_count": 0,
+        "api_added": [],
+        "api_removed": [],
+        "api_changed_modules": []
+      },
+      {
+        "from": "8.1.7",
+        "to": "8.1.8",
+        "from_date": "2023-08-17T10:24:49-07:00",
+        "to_date": "2024-12-19T18:04:12+01:00",
+        "added_modules": [],
+        "removed_modules": [],
+        "added_edges": [
+          [
+            "click.exceptions",
+            "click.globals"
+          ]
+        ],
+        "removed_edges": [],
+        "edge_jaccard": 0.982759,
+        "edge_churn": 0.017241,
+        "api_added_count": 1,
+        "api_removed_count": 0,
+        "api_added": [
+          {
+            "module": "click.decorators",
+            "symbol": "HelpOption"
+          }
+        ],
+        "api_removed": [],
+        "api_changed_modules": [
+          "click.decorators"
+        ]
+      },
+      {
+        "from": "8.1.8",
+        "to": "8.2.0",
+        "from_date": "2024-12-19T18:04:12+01:00",
+        "to_date": "2025-05-10T15:18:25-07:00",
+        "added_modules": [],
+        "removed_modules": [],
+        "added_edges": [
+          [
+            "click.parser",
+            "click.shell_completion"
+          ]
+        ],
+        "removed_edges": [
+          [
+            "click.shell_completion",
+            "click.parser"
+          ]
+        ],
+        "edge_jaccard": 0.966102,
+        "edge_churn": 0.033898,
+        "api_added_count": 5,
+        "api_removed_count": 10,
+        "api_added": [
+          {
+            "module": "click.exceptions",
+            "symbol": "NoArgsIsHelpError"
+          },
+          {
+            "module": "click.shell_completion",
+            "symbol": "split_arg_string"
+          },
+          {
+            "module": "click.testing",
+            "symbol": "BytesIOCopy"
+          },
+          {
+            "module": "click.testing",
+            "symbol": "StreamMixer"
+          },
+          {
+            "module": "click.types",
+            "symbol": "OptionHelpExtra"
+          }
+        ],
+        "api_removed": [
+          {
+            "module": "click.core",
+            "symbol": "BaseCommand"
+          },
+          {
+            "module": "click.core",
+            "symbol": "MultiCommand"
+          },
+          {
+            "module": "click.decorators",
+            "symbol": "HelpOption"
+          },
+          {
+            "module": "click.parser",
+            "symbol": "Argument"
+          },
+          {
+            "module": "click.parser",
+            "symbol": "Option"
+          },
+          {
+            "module": "click.parser",
+            "symbol": "OptionParser"
+          },
+          {
+            "module": "click.parser",
+            "symbol": "ParsingState"
+          },
+          {
+            "module": "click.parser",
+            "symbol": "normalize_opt"
+          },
+          {
+            "module": "click.parser",
+            "symbol": "split_arg_string"
+          },
+          {
+            "module": "click.parser",
+            "symbol": "split_opt"
+          }
+        ],
+        "api_changed_modules": [
+          "click.core",
+          "click.decorators",
+          "click.exceptions",
+          "click.parser",
+          "click.shell_completion",
+          "click.testing",
+          "click.types"
+        ]
+      },
+      {
+        "from": "8.2.0",
+        "to": "8.2.1",
+        "from_date": "2025-05-10T15:18:25-07:00",
+        "to_date": "2025-05-20T19:09:49-04:00",
+        "added_modules": [],
+        "removed_modules": [],
+        "added_edges": [],
+        "removed_edges": [],
+        "edge_jaccard": 1.0,
+        "edge_churn": 0.0,
+        "api_added_count": 0,
+        "api_removed_count": 0,
+        "api_added": [],
+        "api_removed": [],
+        "api_changed_modules": []
+      },
+      {
+        "from": "8.2.1",
+        "to": "8.2.2",
+        "from_date": "2025-05-20T19:09:49-04:00",
+        "to_date": "2025-07-29T21:32:01-07:00",
+        "added_modules": [],
+        "removed_modules": [],
+        "added_edges": [],
+        "removed_edges": [],
+        "edge_jaccard": 1.0,
+        "edge_churn": 0.0,
+        "api_added_count": 0,
+        "api_removed_count": 0,
+        "api_added": [],
+        "api_removed": [],
+        "api_changed_modules": []
+      },
+      {
+        "from": "8.2.2",
+        "to": "8.3.0",
+        "from_date": "2025-07-29T21:32:01-07:00",
+        "to_date": "2025-09-12T22:41:31-07:00",
+        "added_modules": [
+          "click._utils"
+        ],
+        "removed_modules": [],
+        "added_edges": [
+          [
+            "click.core",
+            "click._utils"
+          ],
+          [
+            "click.parser",
+            "click._utils"
+          ]
+        ],
+        "removed_edges": [],
+        "edge_jaccard": 0.966667,
+        "edge_churn": 0.033333,
+        "api_added_count": 0,
+        "api_removed_count": 0,
+        "api_added": [],
+        "api_removed": [],
+        "api_changed_modules": []
+      },
+      {
+        "from": "8.3.0",
+        "to": "8.3.1",
+        "from_date": "2025-09-12T22:41:31-07:00",
+        "to_date": "2025-11-15T12:41:36-08:00",
+        "added_modules": [],
+        "removed_modules": [],
+        "added_edges": [],
+        "removed_edges": [],
+        "edge_jaccard": 1.0,
+        "edge_churn": 0.0,
+        "api_added_count": 0,
+        "api_removed_count": 0,
+        "api_added": [],
+        "api_removed": [],
+        "api_changed_modules": []
+      }
+    ],
+    "module_volatility": {
+      "click": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.0
+      },
+      "click._compat": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.0
+      },
+      "click._termui_impl": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.0
+      },
+      "click._textwrap": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.0
+      },
+      "click._winconsole": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.0
+      },
+      "click.core": {
+        "appearances": 8,
+        "dependency_volatility": 0.014286,
+        "api_volatility": 0.019048
+      },
+      "click.decorators": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.017857
+      },
+      "click.exceptions": {
+        "appearances": 8,
+        "dependency_volatility": 0.035714,
+        "api_volatility": 0.012987
+      },
+      "click.formatting": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.0
+      },
+      "click.globals": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.0
+      },
+      "click.parser": {
+        "appearances": 8,
+        "dependency_volatility": 0.083333,
+        "api_volatility": 0.125
+      },
+      "click.shell_completion": {
+        "appearances": 8,
+        "dependency_volatility": 0.047619,
+        "api_volatility": 0.011905
+      },
+      "click.termui": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.0
+      },
+      "click.testing": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.047619
+      },
+      "click.types": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.005952
+      },
+      "click.utils": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.0
+      },
+      "click._utils": {
+        "appearances": 2,
+        "dependency_volatility": 0.5,
+        "api_volatility": 0.5
+      }
+    },
+    "summary": {
+      "edge_churn_mean": 0.012067,
+      "api_added": 6,
+      "api_removed": 10,
+      "modules_added": 1,
+      "modules_removed": 0
+    },
+    "skipped_tags": [],
+    "requested_tags": 8,
+    "until": "2025-11-15T12:41:36-08:00"
+  },
+  "provenance": {
+    "corpus_metadata": "data/corpus.json",
+    "cutoff": "2025-12-31T23:59:59+00:00",
+    "pinned_commit": "1d038f270701498433cb432f54db89f95f07a845"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "cutoff": "2025-12-31T23:59:59+00:00",
+  "note": "每个仓库固定到截止日前语义版本最新的稳定标签；commit 用于复核标签是否被移动。",
+  "libraries": [
+    {
+      "name": "httpx",
+      "url": "https://github.com/encode/httpx",
+      "domain": "同步/异步 HTTP 客户端",
+      "license": "BSD-3-Clause",
+      "ref": "0.28.1",
+      "commit": "26d48e0634e6ee9cdc0533996db289ce4b430177"
+    },
+    {
+      "name": "click",
+      "url": "https://github.com/pallets/click",
+      "domain": "命令行接口框架",
+      "license": "BSD-3-Clause",
+      "ref": "8.3.1",
+      "commit": "1d038f270701498433cb432f54db89f95f07a845"
+    },
+    {
+      "name": "rich",
+      "url": "https://github.com/Textualize/rich",
+      "domain": "终端富文本渲染",
+      "license": "MIT",
+      "ref": "v14.2.0",
+      "commit": "494f83c923ca54ecc943bf5e60c0004e65fbb54e"
+    },
+    {
+      "name": "starlette",
+      "url": "https://github.com/encode/starlette",
+      "domain": "ASGI Web 框架",
+      "license": "BSD-3-Clause",
+      "ref": "0.50.0",
+      "commit": "4941b4a04993d087dea66e9287fe9472babee879"
+    },
+    {
+      "name": "marshmallow",
+      "url": "https://github.com/marshmallow-code/marshmallow",
+      "domain": "对象序列化与校验",
+      "license": "MIT",
+      "ref": "4.1.2",
+      "commit": "692e79df9cb03458c0bd215b32ef83d92afb9a47"
+    },
+    {
+      "name": "urllib3",
+      "url": "https://github.com/urllib3/urllib3",
+      "domain": "底层 HTTP 客户端",
+      "license": "MIT",
+      "ref": "2.6.2",
+      "commit": "83f8643ffb5b7f197457379148e2fa118ab0fcdc"
+    }
+  ]
+}

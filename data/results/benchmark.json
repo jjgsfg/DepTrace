@@ -1,0 +1,762 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-30T05:48:22+00:00",
+  "metadata_cutoff": "2025-12-31T23:59:59+00:00",
+  "experiments": [
+    {
+      "name": "httpx",
+      "ref": "0.28.1",
+      "commit": "26d48e0634e6ee9cdc0533996db289ce4b430177",
+      "commit_date": "2024-12-06T15:35:41Z",
+      "modules": 23,
+      "edges": 87,
+      "cycles": 2,
+      "commits": 421,
+      "bugfix_commits": 60,
+      "top_risk": [
+        {
+          "module": "httpx._utils",
+          "local": 0.90733169,
+          "propagated": 0.86186633,
+          "rank": 1
+        },
+        {
+          "module": "httpx._urls",
+          "local": 0.85042826,
+          "propagated": 0.82835253,
+          "rank": 2
+        },
+        {
+          "module": "httpx._models",
+          "local": 0.92213573,
+          "propagated": 0.8179909,
+          "rank": 3
+        },
+        {
+          "module": "httpx._client",
+          "local": 0.91695919,
+          "propagated": 0.8123841,
+          "rank": 4
+        },
+        {
+          "module": "httpx._urlparse",
+          "local": 0.88494199,
+          "propagated": 0.76605078,
+          "rank": 5
+        },
+        {
+          "module": "httpx._config",
+          "local": 0.73343965,
+          "propagated": 0.75445967,
+          "rank": 6
+        },
+        {
+          "module": "httpx._types",
+          "local": 0.71316692,
+          "propagated": 0.73414709,
+          "rank": 7
+        },
+        {
+          "module": "httpx._transports.default",
+          "local": 0.74991843,
+          "propagated": 0.72048198,
+          "rank": 8
+        },
+        {
+          "module": "httpx._auth",
+          "local": 0.66467963,
+          "propagated": 0.69163793,
+          "rank": 9
+        },
+        {
+          "module": "httpx._content",
+          "local": 0.6583659,
+          "propagated": 0.67301808,
+          "rank": 10
+        }
+      ],
+      "evolution": {
+        "edge_churn_mean": 0.028779,
+        "api_added": 18,
+        "api_removed": 61,
+        "modules_added": 0,
+        "modules_removed": 1
+      },
+      "tag_count": 8
+    },
+    {
+      "name": "click",
+      "ref": "8.3.1",
+      "commit": "1d038f270701498433cb432f54db89f95f07a845",
+      "commit_date": "2025-11-15T12:41:36-08:00",
+      "modules": 17,
+      "edges": 60,
+      "cycles": 2,
+      "commits": 480,
+      "bugfix_commits": 79,
+      "top_risk": [
+        {
+          "module": "click.core",
+          "local": 1.0,
+          "propagated": 0.79340612,
+          "rank": 1
+        },
+        {
+          "module": "click.shell_completion",
+          "local": 0.65980278,
+          "propagated": 0.64594518,
+          "rank": 2
+        },
+        {
+          "module": "click.decorators",
+          "local": 0.64404698,
+          "propagated": 0.6029155,
+          "rank": 3
+        },
+        {
+          "module": "click._termui_impl",
+          "local": 0.61994483,
+          "propagated": 0.56600407,
+          "rank": 4
+        },
+        {
+          "module": "click.types",
+          "local": 0.5693017,
+          "propagated": 0.56522202,
+          "rank": 5
+        },
+        {
+          "module": "click.testing",
+          "local": 0.58514226,
+          "propagated": 0.53773379,
+          "rank": 6
+        },
+        {
+          "module": "click.exceptions",
+          "local": 0.52151587,
+          "propagated": 0.51165708,
+          "rank": 7
+        },
+        {
+          "module": "click.utils",
+          "local": 0.46113169,
+          "propagated": 0.44701314,
+          "rank": 8
+        },
+        {
+          "module": "click._compat",
+          "local": 0.49517282,
+          "propagated": 0.4388149,
+          "rank": 9
+        },
+        {
+          "module": "click.termui",
+          "local": 0.40220147,
+          "propagated": 0.42793384,
+          "rank": 10
+        }
+      ],
+      "evolution": {
+        "edge_churn_mean": 0.012067,
+        "api_added": 6,
+        "api_removed": 10,
+        "modules_added": 1,
+        "modules_removed": 0
+      },
+      "tag_count": 8
+    },
+    {
+      "name": "rich",
+      "ref": "v14.2.0",
+      "commit": "494f83c923ca54ecc943bf5e60c0004e65fbb54e",
+      "commit_date": "2025-10-09T15:10:58+01:00",
+      "modules": 78,
+      "edges": 398,
+      "cycles": 1,
+      "commits": 522,
+      "bugfix_commits": 110,
+      "top_risk": [
+        {
+          "module": "rich.traceback",
+          "local": 1.0,
+          "propagated": 0.7787007,
+          "rank": 1
+        },
+        {
+          "module": "rich.console",
+          "local": 0.9272164,
+          "propagated": 0.69738393,
+          "rank": 2
+        },
+        {
+          "module": "rich.markdown",
+          "local": 0.83134967,
+          "propagated": 0.67348749,
+          "rank": 3
+        },
+        {
+          "module": "rich.pretty",
+          "local": 0.86764819,
+          "propagated": 0.67156435,
+          "rank": 4
+        },
+        {
+          "module": "rich.text",
+          "local": 0.80945734,
+          "propagated": 0.63302085,
+          "rank": 5
+        },
+        {
+          "module": "rich.progress",
+          "local": 0.73364984,
+          "propagated": 0.612212,
+          "rank": 6
+        },
+        {
+          "module": "rich.segment",
+          "local": 0.64009544,
+          "propagated": 0.59669024,
+          "rank": 7
+        },
+        {
+          "module": "rich.syntax",
+          "local": 0.67018005,
+          "propagated": 0.56520016,
+          "rank": 8
+        },
+        {
+          "module": "rich.default_styles",
+          "local": 0.54827749,
+          "propagated": 0.53950221,
+          "rank": 9
+        },
+        {
+          "module": "rich.live",
+          "local": 0.62338754,
+          "propagated": 0.53777935,
+          "rank": 10
+        }
+      ],
+      "evolution": {
+        "edge_churn_mean": 0.000714,
+        "api_added": 2,
+        "api_removed": 0,
+        "modules_added": 0,
+        "modules_removed": 0
+      },
+      "tag_count": 8
+    },
+    {
+      "name": "starlette",
+      "ref": "0.50.0",
+      "commit": "4941b4a04993d087dea66e9287fe9472babee879",
+      "commit_date": "2025-11-01T15:23:00Z",
+      "modules": 34,
+      "edges": 116,
+      "cycles": 1,
+      "commits": 473,
+      "bugfix_commits": 63,
+      "top_risk": [
+        {
+          "module": "starlette.testclient",
+          "local": 0.97407985,
+          "propagated": 0.87619088,
+          "rank": 1
+        },
+        {
+          "module": "starlette.middleware.base",
+          "local": 0.88085432,
+          "propagated": 0.83499194,
+          "rank": 2
+        },
+        {
+          "module": "starlette.routing",
+          "local": 0.95512604,
+          "propagated": 0.82339986,
+          "rank": 3
+        },
+        {
+          "module": "starlette.responses",
+          "local": 0.92039928,
+          "propagated": 0.81598152,
+          "rank": 4
+        },
+        {
+          "module": "starlette.requests",
+          "local": 0.84468565,
+          "propagated": 0.78065762,
+          "rank": 5
+        },
+        {
+          "module": "starlette.applications",
+          "local": 0.81326696,
+          "propagated": 0.76952034,
+          "rank": 6
+        },
+        {
+          "module": "starlette._utils",
+          "local": 0.79623374,
+          "propagated": 0.74701834,
+          "rank": 7
+        },
+        {
+          "module": "starlette.templating",
+          "local": 0.77400957,
+          "propagated": 0.74210728,
+          "rank": 8
+        },
+        {
+          "module": "starlette.staticfiles",
+          "local": 0.73921925,
+          "propagated": 0.7047813,
+          "rank": 9
+        },
+        {
+          "module": "starlette.formparsers",
+          "local": 0.70695405,
+          "propagated": 0.69158831,
+          "rank": 10
+        }
+      ],
+      "evolution": {
+        "edge_churn_mean": 0.001221,
+        "api_added": 4,
+        "api_removed": 5,
+        "modules_added": 0,
+        "modules_removed": 0
+      },
+      "tag_count": 8
+    },
+    {
+      "name": "marshmallow",
+      "ref": "4.1.2",
+      "commit": "692e79df9cb03458c0bd215b32ef83d92afb9a47",
+      "commit_date": "2025-12-22T00:14:54-06:00",
+      "modules": 14,
+      "edges": 30,
+      "cycles": 1,
+      "commits": 438,
+      "bugfix_commits": 70,
+      "top_risk": [
+        {
+          "module": "marshmallow.fields",
+          "local": 0.97384686,
+          "propagated": 0.78566196,
+          "rank": 1
+        },
+        {
+          "module": "marshmallow.schema",
+          "local": 0.98143455,
+          "propagated": 0.7684065,
+          "rank": 2
+        },
+        {
+          "module": "marshmallow.validate",
+          "local": 0.64268259,
+          "propagated": 0.54333829,
+          "rank": 3
+        },
+        {
+          "module": "marshmallow",
+          "local": 0.57637922,
+          "propagated": 0.53605818,
+          "rank": 4
+        },
+        {
+          "module": "marshmallow.utils",
+          "local": 0.74914387,
+          "propagated": 0.53448441,
+          "rank": 5
+        },
+        {
+          "module": "marshmallow.class_registry",
+          "local": 0.5051618,
+          "propagated": 0.45577509,
+          "rank": 6
+        },
+        {
+          "module": "marshmallow.decorators",
+          "local": 0.61250116,
+          "propagated": 0.39812575,
+          "rank": 7
+        },
+        {
+          "module": "marshmallow.types",
+          "local": 0.53460152,
+          "propagated": 0.34749099,
+          "rank": 8
+        },
+        {
+          "module": "marshmallow.experimental.context",
+          "local": 0.47634827,
+          "propagated": 0.30962638,
+          "rank": 9
+        },
+        {
+          "module": "marshmallow.error_store",
+          "local": 0.24544104,
+          "propagated": 0.23578623,
+          "rank": 10
+        }
+      ],
+      "evolution": {
+        "edge_churn_mean": 0.05,
+        "api_added": 4,
+        "api_removed": 21,
+        "modules_added": 3,
+        "modules_removed": 2
+      },
+      "tag_count": 8
+    },
+    {
+      "name": "urllib3",
+      "ref": "2.6.2",
+      "commit": "83f8643ffb5b7f197457379148e2fa118ab0fcdc",
+      "commit_date": "2025-12-11T17:43:56+02:00",
+      "modules": 35,
+      "edges": 142,
+      "cycles": 1,
+      "commits": 446,
+      "bugfix_commits": 85,
+      "top_risk": [
+        {
+          "module": "urllib3.response",
+          "local": 0.99687765,
+          "propagated": 0.78820499,
+          "rank": 1
+        },
+        {
+          "module": "urllib3.connection",
+          "local": 0.92643637,
+          "propagated": 0.7163664,
+          "rank": 2
+        },
+        {
+          "module": "urllib3.util.ssl_",
+          "local": 0.75412696,
+          "propagated": 0.62990093,
+          "rank": 3
+        },
+        {
+          "module": "urllib3.connectionpool",
+          "local": 0.70743241,
+          "propagated": 0.59333901,
+          "rank": 4
+        },
+        {
+          "module": "urllib3.contrib.emscripten.response",
+          "local": 0.59555513,
+          "propagated": 0.55197994,
+          "rank": 5
+        },
+        {
+          "module": "urllib3.poolmanager",
+          "local": 0.61294969,
+          "propagated": 0.54992665,
+          "rank": 6
+        },
+        {
+          "module": "urllib3.contrib.emscripten.connection",
+          "local": 0.57630529,
+          "propagated": 0.53383853,
+          "rank": 7
+        },
+        {
+          "module": "urllib3.exceptions",
+          "local": 0.43185424,
+          "propagated": 0.5015066,
+          "rank": 8
+        },
+        {
+          "module": "urllib3.util.request",
+          "local": 0.61234464,
+          "propagated": 0.48578767,
+          "rank": 9
+        },
+        {
+          "module": "urllib3",
+          "local": 0.47950873,
+          "propagated": 0.46192943,
+          "rank": 10
+        }
+      ],
+      "evolution": {
+        "edge_churn_mean": 0.013699,
+        "api_added": 3,
+        "api_removed": 5,
+        "modules_added": 2,
+        "modules_removed": 1
+      },
+      "tag_count": 8
+    }
+  ],
+  "validation_aggregate": {
+    "local": {
+      "n_auc": 15,
+      "n_recall": 15,
+      "auc_mean": 0.8230990894543548,
+      "precision_at_k_mean": 0.41144957983193275,
+      "recall_at_k_mean": 0.638080808080808,
+      "spearman_mean": 0.39327725137413944,
+      "auc_std": 0.10341416081355655,
+      "precision_at_k_std": 0.29826313564489343,
+      "recall_at_k_std": 0.206597537733861,
+      "spearman_std": 0.15588649347833927,
+      "metrics_by_cutoff": [
+        {
+          "repository": "httpx",
+          "ref": "0.27.0",
+          "cutoff": "2024-02-21",
+          "auc": 0.7045454545454546,
+          "recall_at_k": 0.5
+        },
+        {
+          "repository": "httpx",
+          "ref": "0.28.1",
+          "cutoff": "2024-12-06",
+          "auc": null,
+          "recall_at_k": null
+        },
+        {
+          "repository": "click",
+          "ref": "8.1.7",
+          "cutoff": "2023-08-17",
+          "auc": null,
+          "recall_at_k": null
+        },
+        {
+          "repository": "click",
+          "ref": "8.1.8",
+          "cutoff": "2024-12-19",
+          "auc": 0.625,
+          "recall_at_k": 0.5
+        },
+        {
+          "repository": "click",
+          "ref": "8.2.2",
+          "cutoff": "2025-07-29",
+          "auc": 0.8461538461538461,
+          "recall_at_k": 0.6666666666666666
+        },
+        {
+          "repository": "rich",
+          "ref": "v13.7.1",
+          "cutoff": "2024-02-28",
+          "auc": 0.9260273972602739,
+          "recall_at_k": 0.8
+        },
+        {
+          "repository": "rich",
+          "ref": "v13.9.4",
+          "cutoff": "2024-11-01",
+          "auc": 0.9210526315789473,
+          "recall_at_k": 1.0
+        },
+        {
+          "repository": "rich",
+          "ref": "v14.1.0",
+          "cutoff": "2025-07-25",
+          "auc": 0.8040540540540541,
+          "recall_at_k": 0.75
+        },
+        {
+          "repository": "starlette",
+          "ref": "0.37.2",
+          "cutoff": "2024-03-05",
+          "auc": 0.64,
+          "recall_at_k": 0.23333333333333334
+        },
+        {
+          "repository": "starlette",
+          "ref": "0.45.3",
+          "cutoff": "2025-01-24",
+          "auc": 0.7430830039525692,
+          "recall_at_k": 0.45454545454545453
+        },
+        {
+          "repository": "starlette",
+          "ref": "0.47.3",
+          "cutoff": "2025-08-24",
+          "auc": 0.8125,
+          "recall_at_k": 0.5
+        },
+        {
+          "repository": "marshmallow",
+          "ref": "3.21.3",
+          "cutoff": "2024-06-05",
+          "auc": 0.9166666666666666,
+          "recall_at_k": 1.0
+        },
+        {
+          "repository": "marshmallow",
+          "ref": "3.26.0",
+          "cutoff": "2025-01-22",
+          "auc": 0.95,
+          "recall_at_k": 0.6
+        },
+        {
+          "repository": "marshmallow",
+          "ref": "4.0.1",
+          "cutoff": "2025-08-28",
+          "auc": 0.7777777777777778,
+          "recall_at_k": 0.4
+        },
+        {
+          "repository": "urllib3",
+          "ref": "1.26.19",
+          "cutoff": "2024-06-17",
+          "auc": 0.85,
+          "recall_at_k": 0.75
+        },
+        {
+          "repository": "urllib3",
+          "ref": "2.3.0",
+          "cutoff": "2024-12-22",
+          "auc": 0.9425287356321839,
+          "recall_at_k": 0.6666666666666666
+        },
+        {
+          "repository": "urllib3",
+          "ref": "2.5.0",
+          "cutoff": "2025-06-18",
+          "auc": 0.8870967741935484,
+          "recall_at_k": 0.75
+        }
+      ]
+    },
+    "propagated": {
+      "n_auc": 15,
+      "n_recall": 15,
+      "auc_mean": 0.8267441596636,
+      "precision_at_k_mean": 0.40304621848739497,
+      "recall_at_k_mean": 0.6214141414141414,
+      "spearman_mean": 0.3934069905667275,
+      "auc_std": 0.09708402067170381,
+      "precision_at_k_std": 0.299671486183162,
+      "recall_at_k_std": 0.20698017237393362,
+      "spearman_std": 0.15849878074582363,
+      "metrics_by_cutoff": [
+        {
+          "repository": "httpx",
+          "ref": "0.27.0",
+          "cutoff": "2024-02-21",
+          "auc": 0.7045454545454546,
+          "recall_at_k": 0.5
+        },
+        {
+          "repository": "httpx",
+          "ref": "0.28.1",
+          "cutoff": "2024-12-06",
+          "auc": null,
+          "recall_at_k": null
+        },
+        {
+          "repository": "click",
+          "ref": "8.1.7",
+          "cutoff": "2023-08-17",
+          "auc": null,
+          "recall_at_k": null
+        },
+        {
+          "repository": "click",
+          "ref": "8.1.8",
+          "cutoff": "2024-12-19",
+          "auc": 0.625,
+          "recall_at_k": 0.5
+        },
+        {
+          "repository": "click",
+          "ref": "8.2.2",
+          "cutoff": "2025-07-29",
+          "auc": 0.8717948717948718,
+          "recall_at_k": 0.6666666666666666
+        },
+        {
+          "repository": "rich",
+          "ref": "v13.7.1",
+          "cutoff": "2024-02-28",
+          "auc": 0.9424657534246575,
+          "recall_at_k": 0.8
+        },
+        {
+          "repository": "rich",
+          "ref": "v13.9.4",
+          "cutoff": "2024-11-01",
+          "auc": 0.9342105263157895,
+          "recall_at_k": 1.0
+        },
+        {
+          "repository": "rich",
+          "ref": "v14.1.0",
+          "cutoff": "2025-07-25",
+          "auc": 0.7331081081081081,
+          "recall_at_k": 0.75
+        },
+        {
+          "repository": "starlette",
+          "ref": "0.37.2",
+          "cutoff": "2024-03-05",
+          "auc": 0.78,
+          "recall_at_k": 0.23333333333333334
+        },
+        {
+          "repository": "starlette",
+          "ref": "0.45.3",
+          "cutoff": "2025-01-24",
+          "auc": 0.7747035573122529,
+          "recall_at_k": 0.45454545454545453
+        },
+        {
+          "repository": "starlette",
+          "ref": "0.47.3",
+          "cutoff": "2025-08-24",
+          "auc": 0.84375,
+          "recall_at_k": 0.5
+        },
+        {
+          "repository": "marshmallow",
+          "ref": "3.21.3",
+          "cutoff": "2024-06-05",
+          "auc": 0.9166666666666666,
+          "recall_at_k": 1.0
+        },
+        {
+          "repository": "marshmallow",
+          "ref": "3.26.0",
+          "cutoff": "2025-01-22",
+          "auc": 0.95,
+          "recall_at_k": 0.6
+        },
+        {
+          "repository": "marshmallow",
+          "ref": "4.0.1",
+          "cutoff": "2025-08-28",
+          "auc": 0.7111111111111111,
+          "recall_at_k": 0.4
+        },
+        {
+          "repository": "urllib3",
+          "ref": "1.26.19",
+          "cutoff": "2024-06-17",
+          "auc": 0.8428571428571429,
+          "recall_at_k": 0.75
+        },
+        {
+          "repository": "urllib3",
+          "ref": "2.3.0",
+          "cutoff": "2024-12-22",
+          "auc": 0.9080459770114943,
+          "recall_at_k": 0.6666666666666666
+        },
+        {
+          "repository": "urllib3",
+          "ref": "2.5.0",
+          "cutoff": "2025-06-18",
+          "auc": 0.8629032258064516,
+          "recall_at_k": 0.5
+        }
+      ]
+    }
+  },
+  "validation_observation_count": 17
+}

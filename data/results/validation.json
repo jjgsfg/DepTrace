@@ -1,0 +1,948 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-30T05:48:22+00:00",
+  "design": {
+    "validation_cutoffs": [
+      "2024-06-30",
+      "2025-01-31",
+      "2025-08-31"
+    ],
+    "history_days": 730,
+    "horizon_days": 180,
+    "label": "module has at least one heuristic defect-repair commit in the future window",
+    "deduplication": "consecutive cutoff selections resolving to the same commit share one observation"
+  },
+  "aggregate": {
+    "local": {
+      "n_auc": 15,
+      "n_recall": 15,
+      "auc_mean": 0.8230990894543548,
+      "precision_at_k_mean": 0.41144957983193275,
+      "recall_at_k_mean": 0.638080808080808,
+      "spearman_mean": 0.39327725137413944,
+      "auc_std": 0.10341416081355655,
+      "precision_at_k_std": 0.29826313564489343,
+      "recall_at_k_std": 0.206597537733861,
+      "spearman_std": 0.15588649347833927,
+      "metrics_by_cutoff": [
+        {
+          "repository": "httpx",
+          "ref": "0.27.0",
+          "cutoff": "2024-02-21",
+          "auc": 0.7045454545454546,
+          "recall_at_k": 0.5
+        },
+        {
+          "repository": "httpx",
+          "ref": "0.28.1",
+          "cutoff": "2024-12-06",
+          "auc": null,
+          "recall_at_k": null
+        },
+        {
+          "repository": "click",
+          "ref": "8.1.7",
+          "cutoff": "2023-08-17",
+          "auc": null,
+          "recall_at_k": null
+        },
+        {
+          "repository": "click",
+          "ref": "8.1.8",
+          "cutoff": "2024-12-19",
+          "auc": 0.625,
+          "recall_at_k": 0.5
+        },
+        {
+          "repository": "click",
+          "ref": "8.2.2",
+          "cutoff": "2025-07-29",
+          "auc": 0.8461538461538461,
+          "recall_at_k": 0.6666666666666666
+        },
+        {
+          "repository": "rich",
+          "ref": "v13.7.1",
+          "cutoff": "2024-02-28",
+          "auc": 0.9260273972602739,
+          "recall_at_k": 0.8
+        },
+        {
+          "repository": "rich",
+          "ref": "v13.9.4",
+          "cutoff": "2024-11-01",
+          "auc": 0.9210526315789473,
+          "recall_at_k": 1.0
+        },
+        {
+          "repository": "rich",
+          "ref": "v14.1.0",
+          "cutoff": "2025-07-25",
+          "auc": 0.8040540540540541,
+          "recall_at_k": 0.75
+        },
+        {
+          "repository": "starlette",
+          "ref": "0.37.2",
+          "cutoff": "2024-03-05",
+          "auc": 0.64,
+          "recall_at_k": 0.23333333333333334
+        },
+        {
+          "repository": "starlette",
+          "ref": "0.45.3",
+          "cutoff": "2025-01-24",
+          "auc": 0.7430830039525692,
+          "recall_at_k": 0.45454545454545453
+        },
+        {
+          "repository": "starlette",
+          "ref": "0.47.3",
+          "cutoff": "2025-08-24",
+          "auc": 0.8125,
+          "recall_at_k": 0.5
+        },
+        {
+          "repository": "marshmallow",
+          "ref": "3.21.3",
+          "cutoff": "2024-06-05",
+          "auc": 0.9166666666666666,
+          "recall_at_k": 1.0
+        },
+        {
+          "repository": "marshmallow",
+          "ref": "3.26.0",
+          "cutoff": "2025-01-22",
+          "auc": 0.95,
+          "recall_at_k": 0.6
+        },
+        {
+          "repository": "marshmallow",
+          "ref": "4.0.1",
+          "cutoff": "2025-08-28",
+          "auc": 0.7777777777777778,
+          "recall_at_k": 0.4
+        },
+        {
+          "repository": "urllib3",
+          "ref": "1.26.19",
+          "cutoff": "2024-06-17",
+          "auc": 0.85,
+          "recall_at_k": 0.75
+        },
+        {
+          "repository": "urllib3",
+          "ref": "2.3.0",
+          "cutoff": "2024-12-22",
+          "auc": 0.9425287356321839,
+          "recall_at_k": 0.6666666666666666
+        },
+        {
+          "repository": "urllib3",
+          "ref": "2.5.0",
+          "cutoff": "2025-06-18",
+          "auc": 0.8870967741935484,
+          "recall_at_k": 0.75
+        }
+      ]
+    },
+    "propagated": {
+      "n_auc": 15,
+      "n_recall": 15,
+      "auc_mean": 0.8267441596636,
+      "precision_at_k_mean": 0.40304621848739497,
+      "recall_at_k_mean": 0.6214141414141414,
+      "spearman_mean": 0.3934069905667275,
+      "auc_std": 0.09708402067170381,
+      "precision_at_k_std": 0.299671486183162,
+      "recall_at_k_std": 0.20698017237393362,
+      "spearman_std": 0.15849878074582363,
+      "metrics_by_cutoff": [
+        {
+          "repository": "httpx",
+          "ref": "0.27.0",
+          "cutoff": "2024-02-21",
+          "auc": 0.7045454545454546,
+          "recall_at_k": 0.5
+        },
+        {
+          "repository": "httpx",
+          "ref": "0.28.1",
+          "cutoff": "2024-12-06",
+          "auc": null,
+          "recall_at_k": null
+        },
+        {
+          "repository": "click",
+          "ref": "8.1.7",
+          "cutoff": "2023-08-17",
+          "auc": null,
+          "recall_at_k": null
+        },
+        {
+          "repository": "click",
+          "ref": "8.1.8",
+          "cutoff": "2024-12-19",
+          "auc": 0.625,
+          "recall_at_k": 0.5
+        },
+        {
+          "repository": "click",
+          "ref": "8.2.2",
+          "cutoff": "2025-07-29",
+          "auc": 0.8717948717948718,
+          "recall_at_k": 0.6666666666666666
+        },
+        {
+          "repository": "rich",
+          "ref": "v13.7.1",
+          "cutoff": "2024-02-28",
+          "auc": 0.9424657534246575,
+          "recall_at_k": 0.8
+        },
+        {
+          "repository": "rich",
+          "ref": "v13.9.4",
+          "cutoff": "2024-11-01",
+          "auc": 0.9342105263157895,
+          "recall_at_k": 1.0
+        },
+        {
+          "repository": "rich",
+          "ref": "v14.1.0",
+          "cutoff": "2025-07-25",
+          "auc": 0.7331081081081081,
+          "recall_at_k": 0.75
+        },
+        {
+          "repository": "starlette",
+          "ref": "0.37.2",
+          "cutoff": "2024-03-05",
+          "auc": 0.78,
+          "recall_at_k": 0.23333333333333334
+        },
+        {
+          "repository": "starlette",
+          "ref": "0.45.3",
+          "cutoff": "2025-01-24",
+          "auc": 0.7747035573122529,
+          "recall_at_k": 0.45454545454545453
+        },
+        {
+          "repository": "starlette",
+          "ref": "0.47.3",
+          "cutoff": "2025-08-24",
+          "auc": 0.84375,
+          "recall_at_k": 0.5
+        },
+        {
+          "repository": "marshmallow",
+          "ref": "3.21.3",
+          "cutoff": "2024-06-05",
+          "auc": 0.9166666666666666,
+          "recall_at_k": 1.0
+        },
+        {
+          "repository": "marshmallow",
+          "ref": "3.26.0",
+          "cutoff": "2025-01-22",
+          "auc": 0.95,
+          "recall_at_k": 0.6
+        },
+        {
+          "repository": "marshmallow",
+          "ref": "4.0.1",
+          "cutoff": "2025-08-28",
+          "auc": 0.7111111111111111,
+          "recall_at_k": 0.4
+        },
+        {
+          "repository": "urllib3",
+          "ref": "1.26.19",
+          "cutoff": "2024-06-17",
+          "auc": 0.8428571428571429,
+          "recall_at_k": 0.75
+        },
+        {
+          "repository": "urllib3",
+          "ref": "2.3.0",
+          "cutoff": "2024-12-22",
+          "auc": 0.9080459770114943,
+          "recall_at_k": 0.6666666666666666
+        },
+        {
+          "repository": "urllib3",
+          "ref": "2.5.0",
+          "cutoff": "2025-06-18",
+          "auc": 0.8629032258064516,
+          "recall_at_k": 0.5
+        }
+      ]
+    }
+  },
+  "observations": [
+    {
+      "repository": "httpx",
+      "ref": "0.27.0",
+      "commit": "326b9431c761e1ef1e00b9f760d1f654c8db48c6",
+      "cutoff": "2024-02-21T13:06:19Z",
+      "training_start": "2022-02-21T13:06:19+00:00",
+      "label_end": "2024-08-19T13:06:19+00:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 24,
+      "positive_modules": 2,
+      "future_bugfix_commits": 2,
+      "negative_modules": 22,
+      "metrics": {
+        "local": {
+          "auc": 0.7045454545454546,
+          "precision_at_k": 0.2,
+          "recall_at_k": 0.5,
+          "k": 5.0,
+          "spearman": 0.1960075823329695
+        },
+        "propagated": {
+          "auc": 0.7045454545454546,
+          "precision_at_k": 0.2,
+          "recall_at_k": 0.5,
+          "k": 5.0,
+          "spearman": 0.1960075823329695
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2024-06-30"
+    },
+    {
+      "repository": "httpx",
+      "ref": "0.28.1",
+      "commit": "26d48e0634e6ee9cdc0533996db289ce4b430177",
+      "cutoff": "2024-12-06T15:35:41Z",
+      "training_start": "2022-12-07T15:35:41+00:00",
+      "label_end": "2025-06-04T15:35:41+00:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 23,
+      "positive_modules": 0,
+      "future_bugfix_commits": 0,
+      "negative_modules": 23,
+      "metrics": {
+        "local": {
+          "auc": null,
+          "precision_at_k": 0.0,
+          "recall_at_k": null,
+          "k": 5.0,
+          "spearman": null
+        },
+        "propagated": {
+          "auc": null,
+          "precision_at_k": 0.0,
+          "recall_at_k": null,
+          "k": 5.0,
+          "spearman": null
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2025-01-31"
+    },
+    {
+      "repository": "click",
+      "ref": "8.1.7",
+      "commit": "874ca2bc1c30d93a4ac6e36a15ed685eafe89097",
+      "cutoff": "2023-08-17T10:24:49-07:00",
+      "training_start": "2021-08-17T10:24:49-07:00",
+      "label_end": "2024-02-13T10:24:49-07:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 16,
+      "positive_modules": 0,
+      "future_bugfix_commits": 0,
+      "negative_modules": 16,
+      "metrics": {
+        "local": {
+          "auc": null,
+          "precision_at_k": 0.0,
+          "recall_at_k": null,
+          "k": 4.0,
+          "spearman": null
+        },
+        "propagated": {
+          "auc": null,
+          "precision_at_k": 0.0,
+          "recall_at_k": null,
+          "k": 4.0,
+          "spearman": null
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2024-06-30"
+    },
+    {
+      "repository": "click",
+      "ref": "8.1.8",
+      "commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+      "cutoff": "2024-12-19T18:04:12+01:00",
+      "training_start": "2022-12-20T18:04:12+01:00",
+      "label_end": "2025-06-17T18:04:12+01:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 16,
+      "positive_modules": 4,
+      "future_bugfix_commits": 6,
+      "negative_modules": 12,
+      "metrics": {
+        "local": {
+          "auc": 0.625,
+          "precision_at_k": 0.5,
+          "recall_at_k": 0.5,
+          "k": 4.0,
+          "spearman": 0.21693045781865616
+        },
+        "propagated": {
+          "auc": 0.625,
+          "precision_at_k": 0.5,
+          "recall_at_k": 0.5,
+          "k": 4.0,
+          "spearman": 0.21693045781865616
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2025-01-31"
+    },
+    {
+      "repository": "click",
+      "ref": "8.2.2",
+      "commit": "f7cdff5cfc614f34025d1fc238642be029dca1f3",
+      "cutoff": "2025-07-29T21:32:01-07:00",
+      "training_start": "2023-07-30T21:32:01-07:00",
+      "label_end": "2026-01-25T21:32:01-07:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 16,
+      "positive_modules": 3,
+      "future_bugfix_commits": 10,
+      "negative_modules": 13,
+      "metrics": {
+        "local": {
+          "auc": 0.8461538461538461,
+          "precision_at_k": 0.5,
+          "recall_at_k": 0.6666666666666666,
+          "k": 4.0,
+          "spearman": 0.4789111813092518
+        },
+        "propagated": {
+          "auc": 0.8717948717948718,
+          "precision_at_k": 0.5,
+          "recall_at_k": 0.6666666666666666,
+          "k": 4.0,
+          "spearman": 0.5047982721908331
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2025-08-31"
+    },
+    {
+      "repository": "rich",
+      "ref": "v13.7.1",
+      "commit": "7f580bdcf07a3b269a0e786b6a3aa9c804f393cf",
+      "cutoff": "2024-02-28T14:51:32Z",
+      "training_start": "2022-02-28T14:51:32+00:00",
+      "label_end": "2024-08-26T14:51:32+00:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 78,
+      "positive_modules": 5,
+      "future_bugfix_commits": 8,
+      "negative_modules": 73,
+      "metrics": {
+        "local": {
+          "auc": 0.9260273972602739,
+          "precision_at_k": 0.25,
+          "recall_at_k": 0.8,
+          "k": 16.0,
+          "spearman": 0.36665748129763137
+        },
+        "propagated": {
+          "auc": 0.9424657534246575,
+          "precision_at_k": 0.25,
+          "recall_at_k": 0.8,
+          "k": 16.0,
+          "spearman": 0.3766398929125266
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2024-06-30"
+    },
+    {
+      "repository": "rich",
+      "ref": "v13.9.4",
+      "commit": "43d3b04725ab9731727fb1126e35980c62f32377",
+      "cutoff": "2024-11-01T16:42:58Z",
+      "training_start": "2022-11-02T16:42:58+00:00",
+      "label_end": "2025-04-30T16:42:58+00:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 78,
+      "positive_modules": 2,
+      "future_bugfix_commits": 5,
+      "negative_modules": 76,
+      "metrics": {
+        "local": {
+          "auc": 0.9210526315789473,
+          "precision_at_k": 0.125,
+          "recall_at_k": 1.0,
+          "k": 16.0,
+          "spearman": 0.23855999977447231
+        },
+        "propagated": {
+          "auc": 0.9342105263157895,
+          "precision_at_k": 0.125,
+          "recall_at_k": 1.0,
+          "k": 16.0,
+          "spearman": 0.2383202334891743
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2025-01-31"
+    },
+    {
+      "repository": "rich",
+      "ref": "v14.1.0",
+      "commit": "2dca1b70359dac61e1bbfb6f14ebe19a5ab79c3d",
+      "cutoff": "2025-07-25T08:27:47+01:00",
+      "training_start": "2023-07-26T08:27:47+01:00",
+      "label_end": "2026-01-21T08:27:47+01:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 78,
+      "positive_modules": 4,
+      "future_bugfix_commits": 4,
+      "negative_modules": 74,
+      "metrics": {
+        "local": {
+          "auc": 0.8040540540540541,
+          "precision_at_k": 0.1875,
+          "recall_at_k": 0.75,
+          "k": 16.0,
+          "spearman": 0.2400294344738703
+        },
+        "propagated": {
+          "auc": 0.7331081081081081,
+          "precision_at_k": 0.1875,
+          "recall_at_k": 0.75,
+          "k": 16.0,
+          "spearman": 0.17837969167044287
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2025-08-31"
+    },
+    {
+      "repository": "starlette",
+      "ref": "0.37.2",
+      "commit": "554f368809e0d891a699667faf0cfbb20057eeb2",
+      "cutoff": "2024-03-05T16:08:44Z",
+      "training_start": "2022-03-06T16:08:44+00:00",
+      "label_end": "2024-09-01T16:08:44+00:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 35,
+      "positive_modules": 30,
+      "future_bugfix_commits": 36,
+      "negative_modules": 5,
+      "metrics": {
+        "local": {
+          "auc": 0.64,
+          "precision_at_k": 1.0,
+          "recall_at_k": 0.23333333333333334,
+          "k": 7.0,
+          "spearman": 0.43780448766686725
+        },
+        "propagated": {
+          "auc": 0.78,
+          "precision_at_k": 1.0,
+          "recall_at_k": 0.23333333333333334,
+          "k": 7.0,
+          "spearman": 0.5419947701948556
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2024-06-30"
+    },
+    {
+      "repository": "starlette",
+      "ref": "0.45.3",
+      "commit": "4d72fd87ea1c358691a19468168f7217d8ca6a87",
+      "cutoff": "2025-01-24T12:16:22+01:00",
+      "training_start": "2023-01-25T12:16:22+01:00",
+      "label_end": "2025-07-23T12:16:22+01:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 34,
+      "positive_modules": 11,
+      "future_bugfix_commits": 13,
+      "negative_modules": 23,
+      "metrics": {
+        "local": {
+          "auc": 0.7430830039525692,
+          "precision_at_k": 0.7142857142857143,
+          "recall_at_k": 0.45454545454545453,
+          "k": 7.0,
+          "spearman": 0.3872258836803311
+        },
+        "propagated": {
+          "auc": 0.7747035573122529,
+          "precision_at_k": 0.7142857142857143,
+          "recall_at_k": 0.45454545454545453,
+          "k": 7.0,
+          "spearman": 0.43902992394170365
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2025-01-31"
+    },
+    {
+      "repository": "starlette",
+      "ref": "0.47.3",
+      "commit": "cb8f84f5284dc301ca7a31eb732b9e140769dd48",
+      "cutoff": "2025-08-24T08:06:35+01:00",
+      "training_start": "2023-08-25T08:06:35+01:00",
+      "label_end": "2026-02-20T08:06:35+01:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 34,
+      "positive_modules": 2,
+      "future_bugfix_commits": 2,
+      "negative_modules": 32,
+      "metrics": {
+        "local": {
+          "auc": 0.8125,
+          "precision_at_k": 0.14285714285714285,
+          "recall_at_k": 0.5,
+          "k": 7.0,
+          "spearman": 0.2548235957188128
+        },
+        "propagated": {
+          "auc": 0.84375,
+          "precision_at_k": 0.14285714285714285,
+          "recall_at_k": 0.5,
+          "k": 7.0,
+          "spearman": 0.2803059552906941
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2025-08-31"
+    },
+    {
+      "repository": "marshmallow",
+      "ref": "3.21.3",
+      "commit": "b9646e326c511c11fc07aef4aa0004c14a5d454c",
+      "cutoff": "2024-06-05T22:00:13-04:00",
+      "training_start": "2022-06-06T22:00:13-04:00",
+      "label_end": "2024-12-02T22:00:13-04:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 13,
+      "positive_modules": 1,
+      "future_bugfix_commits": 3,
+      "negative_modules": 12,
+      "metrics": {
+        "local": {
+          "auc": 0.9166666666666666,
+          "precision_at_k": 0.3333333333333333,
+          "recall_at_k": 1.0,
+          "k": 3.0,
+          "spearman": 0.38789555677135945
+        },
+        "propagated": {
+          "auc": 0.9166666666666666,
+          "precision_at_k": 0.3333333333333333,
+          "recall_at_k": 1.0,
+          "k": 3.0,
+          "spearman": 0.3862893570903625
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2024-06-30"
+    },
+    {
+      "repository": "marshmallow",
+      "ref": "3.26.0",
+      "commit": "c4284da641b1f494bb14d62bc59712f5089c2410",
+      "cutoff": "2025-01-22T22:18:51-05:00",
+      "training_start": "2023-01-23T22:18:51-05:00",
+      "label_end": "2025-07-21T22:18:51-05:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 13,
+      "positive_modules": 5,
+      "future_bugfix_commits": 8,
+      "negative_modules": 8,
+      "metrics": {
+        "local": {
+          "auc": 0.95,
+          "precision_at_k": 1.0,
+          "recall_at_k": 0.6,
+          "k": 3.0,
+          "spearman": 0.8013615185948421
+        },
+        "propagated": {
+          "auc": 0.95,
+          "precision_at_k": 1.0,
+          "recall_at_k": 0.6,
+          "k": 3.0,
+          "spearman": 0.7950515853775598
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2025-01-31"
+    },
+    {
+      "repository": "marshmallow",
+      "ref": "4.0.1",
+      "commit": "757714b12f8d6470804191a63e91863cd1cd25c3",
+      "cutoff": "2025-08-28T11:00:10-04:00",
+      "training_start": "2023-08-29T11:00:10-04:00",
+      "label_end": "2026-02-24T11:00:10-04:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 14,
+      "positive_modules": 5,
+      "future_bugfix_commits": 9,
+      "negative_modules": 9,
+      "metrics": {
+        "local": {
+          "auc": 0.7777777777777778,
+          "precision_at_k": 0.6666666666666666,
+          "recall_at_k": 0.4,
+          "k": 3.0,
+          "spearman": 0.5035333688504204
+        },
+        "propagated": {
+          "auc": 0.7111111111111111,
+          "precision_at_k": 0.6666666666666666,
+          "recall_at_k": 0.4,
+          "k": 3.0,
+          "spearman": 0.436738126043732
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2025-08-31"
+    },
+    {
+      "repository": "urllib3",
+      "ref": "1.26.19",
+      "commit": "d9d85c88aa644af56d5e129634e750ce76e1a765",
+      "cutoff": "2024-06-17T18:29:10+04:00",
+      "training_start": "2022-06-18T18:29:10+04:00",
+      "label_end": "2024-12-14T18:29:10+04:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 39,
+      "positive_modules": 4,
+      "future_bugfix_commits": 4,
+      "negative_modules": 35,
+      "metrics": {
+        "local": {
+          "auc": 0.85,
+          "precision_at_k": 0.375,
+          "recall_at_k": 0.75,
+          "k": 8.0,
+          "spearman": 0.37212667314983644
+        },
+        "propagated": {
+          "auc": 0.8428571428571429,
+          "precision_at_k": 0.375,
+          "recall_at_k": 0.75,
+          "k": 8.0,
+          "spearman": 0.36199296679507453
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2024-06-30"
+    },
+    {
+      "repository": "urllib3",
+      "ref": "2.3.0",
+      "commit": "2f68c5363ef632d73dd4d9300289d7ce5ff275b4",
+      "cutoff": "2024-12-22T11:34:22+04:00",
+      "training_start": "2022-12-23T11:34:22+04:00",
+      "label_end": "2025-06-20T11:34:22+04:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 35,
+      "positive_modules": 6,
+      "future_bugfix_commits": 9,
+      "negative_modules": 29,
+      "metrics": {
+        "local": {
+          "auc": 0.9425287356321839,
+          "precision_at_k": 0.5714285714285714,
+          "recall_at_k": 0.6666666666666666,
+          "k": 7.0,
+          "spearman": 0.5862903954491102
+        },
+        "propagated": {
+          "auc": 0.9080459770114943,
+          "precision_at_k": 0.5714285714285714,
+          "recall_at_k": 0.6666666666666666,
+          "k": 7.0,
+          "spearman": 0.5430989182926189
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2025-01-31"
+    },
+    {
+      "repository": "urllib3",
+      "ref": "2.5.0",
+      "commit": "aaab4eccc10c965897540b21e15f11859d0b62e7",
+      "cutoff": "2025-06-18T16:55:24+03:00",
+      "training_start": "2023-06-19T16:55:24+03:00",
+      "label_end": "2025-12-15T16:55:24+03:00",
+      "history_days": 730,
+      "horizon_days": 180,
+      "modules": 35,
+      "positive_modules": 4,
+      "future_bugfix_commits": 5,
+      "negative_modules": 31,
+      "metrics": {
+        "local": {
+          "auc": 0.8870967741935484,
+          "precision_at_k": 0.42857142857142855,
+          "recall_at_k": 0.75,
+          "k": 7.0,
+          "spearman": 0.4310011537236606
+        },
+        "propagated": {
+          "auc": 0.8629032258064516,
+          "precision_at_k": 0.2857142857142857,
+          "recall_at_k": 0.5,
+          "k": 7.0,
+          "spearman": 0.40552712505970895
+        }
+      },
+      "config": {
+        "defect_weight": 0.45,
+        "churn_weight": 0.3,
+        "activity_weight": 0.25,
+        "damping": 0.35,
+        "max_iterations": 200,
+        "tolerance": 1e-10
+      },
+      "analysis_cutoff_day": "2025-08-31"
+    }
+  ]
+}

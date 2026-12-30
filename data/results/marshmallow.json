@@ -1,0 +1,3919 @@
+{
+  "schema_version": 1,
+  "tool": {
+    "name": "DepTrace",
+    "version": "1.0.0"
+  },
+  "generated_at": "2026-12-30T05:47:33+00:00",
+  "repository": {
+    "name": "marshmallow",
+    "path": "D:\\DeepSeek\\work\\corpus\\marshmallow",
+    "ref": "4.1.2",
+    "commit": "692e79df9cb03458c0bd215b32ef83d92afb9a47",
+    "commit_date": "2025-12-22T00:14:54-06:00",
+    "subject": "Merge pull request #2876 from marshmallow-code/delint",
+    "source_url": "https://github.com/marshmallow-code/marshmallow.git",
+    "url": "https://github.com/marshmallow-code/marshmallow",
+    "domain": "对象序列化与校验",
+    "license": "MIT"
+  },
+  "settings": {
+    "since": "2022-12-23T00:14:54-06:00",
+    "until": "2025-12-22T00:14:54-06:00",
+    "history_days": 1095,
+    "max_tags": 8,
+    "damping": 0.35,
+    "risk_config": {
+      "defect_weight": 0.45,
+      "churn_weight": 0.3,
+      "activity_weight": 0.25,
+      "damping": 0.35,
+      "max_iterations": 200,
+      "tolerance": 1e-10
+    }
+  },
+  "snapshot": {
+    "modules": {
+      "marshmallow": {
+        "name": "marshmallow",
+        "path": "src/marshmallow/__init__.py",
+        "loc": 28,
+        "exports": [
+          "EXCLUDE",
+          "INCLUDE",
+          "RAISE",
+          "Schema",
+          "SchemaOpts",
+          "ValidationError",
+          "fields",
+          "missing",
+          "post_dump",
+          "post_load",
+          "pre_dump",
+          "pre_load",
+          "validates",
+          "validates_schema"
+        ],
+        "functions": 0,
+        "classes": 0,
+        "imports": [
+          {
+            "target": "marshmallow.constants",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 1
+          },
+          {
+            "target": "marshmallow.decorators",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 2
+          },
+          {
+            "target": "marshmallow.exceptions",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 10
+          },
+          {
+            "target": "marshmallow.fields",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 13
+          },
+          {
+            "target": "marshmallow.schema",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 11
+          }
+        ],
+        "parse_error": null
+      },
+      "marshmallow.class_registry": {
+        "name": "marshmallow.class_registry",
+        "path": "src/marshmallow/class_registry.py",
+        "loc": 80,
+        "exports": [
+          "get_class",
+          "register"
+        ],
+        "functions": 4,
+        "classes": 0,
+        "imports": [
+          {
+            "target": "marshmallow",
+            "kind": "conditional",
+            "weight": 0.85,
+            "line": 19
+          },
+          {
+            "target": "marshmallow.exceptions",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 16
+          }
+        ],
+        "parse_error": null
+      },
+      "marshmallow.constants": {
+        "name": "marshmallow.constants",
+        "path": "src/marshmallow/constants.py",
+        "loc": 16,
+        "exports": [],
+        "functions": 0,
+        "classes": 1,
+        "imports": [],
+        "parse_error": null
+      },
+      "marshmallow.decorators": {
+        "name": "marshmallow.decorators",
+        "path": "src/marshmallow/decorators.py",
+        "loc": 202,
+        "exports": [
+          "MarshmallowHook",
+          "POST_DUMP",
+          "POST_LOAD",
+          "PRE_DUMP",
+          "PRE_LOAD",
+          "VALIDATES",
+          "VALIDATES_SCHEMA",
+          "post_dump",
+          "post_load",
+          "pre_dump",
+          "pre_load",
+          "set_hook",
+          "validates",
+          "validates_schema"
+        ],
+        "functions": 7,
+        "classes": 1,
+        "imports": [],
+        "parse_error": null
+      },
+      "marshmallow.error_store": {
+        "name": "marshmallow.error_store",
+        "path": "src/marshmallow/error_store.py",
+        "loc": 60,
+        "exports": [
+          "ErrorStore",
+          "copy_containers",
+          "merge_errors"
+        ],
+        "functions": 2,
+        "classes": 1,
+        "imports": [
+          {
+            "target": "marshmallow.exceptions",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 9
+          }
+        ],
+        "parse_error": null
+      },
+      "marshmallow.exceptions": {
+        "name": "marshmallow.exceptions",
+        "path": "src/marshmallow/exceptions.py",
+        "loc": 52,
+        "exports": [
+          "MarshmallowError",
+          "RegistryError",
+          "SCHEMA",
+          "StringNotCollectionError",
+          "ValidationError"
+        ],
+        "functions": 0,
+        "classes": 5,
+        "imports": [],
+        "parse_error": null
+      },
+      "marshmallow.experimental": {
+        "name": "marshmallow.experimental",
+        "path": "src/marshmallow/experimental/__init__.py",
+        "loc": 4,
+        "exports": [],
+        "functions": 0,
+        "classes": 0,
+        "imports": [],
+        "parse_error": null
+      },
+      "marshmallow.experimental.context": {
+        "name": "marshmallow.experimental.context",
+        "path": "src/marshmallow/experimental/context.py",
+        "loc": 49,
+        "exports": [
+          "Context"
+        ],
+        "functions": 0,
+        "classes": 1,
+        "imports": [],
+        "parse_error": null
+      },
+      "marshmallow.fields": {
+        "name": "marshmallow.fields",
+        "path": "src/marshmallow/fields.py",
+        "loc": 1703,
+        "exports": [
+          "AwareDateTime",
+          "Bool",
+          "Boolean",
+          "Constant",
+          "Date",
+          "DateTime",
+          "Decimal",
+          "Dict",
+          "Email",
+          "Enum",
+          "Field",
+          "Float",
+          "Function",
+          "IP",
+          "IPInterface",
+          "IPv4",
+          "IPv4Interface",
+          "IPv6",
+          "IPv6Interface",
+          "Int",
+          "Integer",
+          "List",
+          "Mapping",
+          "Method",
+          "NaiveDateTime",
+          "Nested",
+          "Number",
+          "Pluck",
+          "Raw",
+          "Str",
+          "String",
+          "Time",
+          "TimeDelta",
+          "Tuple",
+          "URL",
+          "UUID",
+          "Url"
+        ],
+        "functions": 1,
+        "classes": 35,
+        "imports": [
+          {
+            "target": "marshmallow",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 31
+          },
+          {
+            "target": "marshmallow.class_registry",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 31
+          },
+          {
+            "target": "marshmallow.constants",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 32
+          },
+          {
+            "target": "marshmallow.exceptions",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 33
+          },
+          {
+            "target": "marshmallow.schema",
+            "kind": "conditional",
+            "weight": 0.85,
+            "line": 41
+          },
+          {
+            "target": "marshmallow.types",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 31
+          },
+          {
+            "target": "marshmallow.utils",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 31
+          },
+          {
+            "target": "marshmallow.validate",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 31
+          }
+        ],
+        "parse_error": null
+      },
+      "marshmallow.orderedset": {
+        "name": "marshmallow.orderedset",
+        "path": "src/marshmallow/orderedset.py",
+        "loc": 76,
+        "exports": [
+          "OrderedSet"
+        ],
+        "functions": 0,
+        "classes": 1,
+        "imports": [],
+        "parse_error": null
+      },
+      "marshmallow.schema": {
+        "name": "marshmallow.schema",
+        "path": "src/marshmallow/schema.py",
+        "loc": 1109,
+        "exports": [
+          "Schema",
+          "SchemaMeta",
+          "SchemaOpts"
+        ],
+        "functions": 2,
+        "classes": 3,
+        "imports": [
+          {
+            "target": "marshmallow",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 20
+          },
+          {
+            "target": "marshmallow.class_registry",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 20
+          },
+          {
+            "target": "marshmallow.constants",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 22
+          },
+          {
+            "target": "marshmallow.decorators",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 23
+          },
+          {
+            "target": "marshmallow.error_store",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 31
+          },
+          {
+            "target": "marshmallow.exceptions",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 32
+          },
+          {
+            "target": "marshmallow.fields",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 21
+          },
+          {
+            "target": "marshmallow.orderedset",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 33
+          },
+          {
+            "target": "marshmallow.types",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 20
+          },
+          {
+            "target": "marshmallow.utils",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 34
+          }
+        ],
+        "parse_error": null
+      },
+      "marshmallow.types": {
+        "name": "marshmallow.types",
+        "path": "src/marshmallow/types.py",
+        "loc": 29,
+        "exports": [
+          "RenderModule",
+          "SchemaValidator"
+        ],
+        "functions": 0,
+        "classes": 2,
+        "imports": [],
+        "parse_error": null
+      },
+      "marshmallow.utils": {
+        "name": "marshmallow.utils",
+        "path": "src/marshmallow/utils.py",
+        "loc": 118,
+        "exports": [
+          "callable_or_raise",
+          "ensure_text_type",
+          "from_timestamp",
+          "from_timestamp_ms",
+          "get_value",
+          "is_aware",
+          "is_collection",
+          "is_generator",
+          "is_iterable_but_not_string",
+          "is_sequence_but_not_string",
+          "pluck",
+          "set_value",
+          "timedelta_to_microseconds",
+          "timestamp",
+          "timestamp_ms"
+        ],
+        "functions": 17,
+        "classes": 0,
+        "imports": [
+          {
+            "target": "marshmallow.constants",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 10
+          }
+        ],
+        "parse_error": null
+      },
+      "marshmallow.validate": {
+        "name": "marshmallow.validate",
+        "path": "src/marshmallow/validate.py",
+        "loc": 531,
+        "exports": [
+          "And",
+          "ContainsNoneOf",
+          "ContainsOnly",
+          "Email",
+          "Equal",
+          "Length",
+          "NoneOf",
+          "OneOf",
+          "Predicate",
+          "Range",
+          "Regexp",
+          "URL",
+          "Validator",
+          "_T"
+        ],
+        "functions": 0,
+        "classes": 13,
+        "imports": [
+          {
+            "target": "marshmallow",
+            "kind": "conditional",
+            "weight": 0.85,
+            "line": 14
+          },
+          {
+            "target": "marshmallow.exceptions",
+            "kind": "top_level",
+            "weight": 1.0,
+            "line": 11
+          },
+          {
+            "target": "marshmallow.types",
+            "kind": "conditional",
+            "weight": 0.85,
+            "line": 14
+          }
+        ],
+        "parse_error": null
+      }
+    },
+    "edges": [
+      {
+        "source": "marshmallow",
+        "target": "marshmallow.constants",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow",
+        "target": "marshmallow.decorators",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow",
+        "target": "marshmallow.exceptions",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow",
+        "target": "marshmallow.fields",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow",
+        "target": "marshmallow.schema",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.class_registry",
+        "target": "marshmallow",
+        "kind": "conditional",
+        "weight": 0.85
+      },
+      {
+        "source": "marshmallow.class_registry",
+        "target": "marshmallow.exceptions",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.error_store",
+        "target": "marshmallow.exceptions",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.fields",
+        "target": "marshmallow",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.fields",
+        "target": "marshmallow.class_registry",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.fields",
+        "target": "marshmallow.constants",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.fields",
+        "target": "marshmallow.exceptions",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.fields",
+        "target": "marshmallow.schema",
+        "kind": "conditional",
+        "weight": 0.85
+      },
+      {
+        "source": "marshmallow.fields",
+        "target": "marshmallow.types",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.fields",
+        "target": "marshmallow.utils",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.fields",
+        "target": "marshmallow.validate",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.schema",
+        "target": "marshmallow",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.schema",
+        "target": "marshmallow.class_registry",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.schema",
+        "target": "marshmallow.constants",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.schema",
+        "target": "marshmallow.decorators",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.schema",
+        "target": "marshmallow.error_store",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.schema",
+        "target": "marshmallow.exceptions",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.schema",
+        "target": "marshmallow.fields",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.schema",
+        "target": "marshmallow.orderedset",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.schema",
+        "target": "marshmallow.types",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.schema",
+        "target": "marshmallow.utils",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.utils",
+        "target": "marshmallow.constants",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.validate",
+        "target": "marshmallow",
+        "kind": "conditional",
+        "weight": 0.85
+      },
+      {
+        "source": "marshmallow.validate",
+        "target": "marshmallow.exceptions",
+        "kind": "top_level",
+        "weight": 1.0
+      },
+      {
+        "source": "marshmallow.validate",
+        "target": "marshmallow.types",
+        "kind": "conditional",
+        "weight": 0.85
+      }
+    ],
+    "diagnostics": {
+      "files_scanned": 14,
+      "parse_errors": 0,
+      "internal_imports": 30,
+      "external_imports": 56,
+      "unresolved_dynamic": 0,
+      "source_roots": [
+        "src"
+      ],
+      "packages": [
+        "marshmallow"
+      ]
+    },
+    "ref": "4.1.2",
+    "commit": "692e79df9cb03458c0bd215b32ef83d92afb9a47",
+    "commit_date": "2025-12-22T00:14:54-06:00",
+    "subject": "Merge pull request #2876 from marshmallow-code/delint",
+    "repository": "marshmallow",
+    "source_url": "https://github.com/marshmallow-code/marshmallow.git"
+  },
+  "history": {
+    "modules": {
+      "marshmallow": {
+        "commits": 16,
+        "bugfix_commits": 5,
+        "additions": 74,
+        "deletions": 86,
+        "churn": 160,
+        "authors": [
+          "Florian L",
+          "Jérôme Lafréchoux",
+          "Steven Loria",
+          "pre-commit-ci[bot]"
+        ],
+        "first_commit": "2023-07-20T23:15:23+02:00",
+        "last_commit": "2025-04-24T05:11:56+02:00"
+      },
+      "marshmallow.class_registry": {
+        "commits": 9,
+        "bugfix_commits": 6,
+        "additions": 32,
+        "deletions": 22,
+        "churn": 54,
+        "authors": [
+          "Jérôme Lafréchoux",
+          "Steven Loria",
+          "pre-commit-ci[bot]"
+        ],
+        "first_commit": "2024-01-18T16:15:25-05:00",
+        "last_commit": "2025-01-18T14:21:29-05:00"
+      },
+      "marshmallow.constants": {
+        "commits": 2,
+        "bugfix_commits": 1,
+        "additions": 25,
+        "deletions": 0,
+        "churn": 25,
+        "authors": [
+          "Steven Loria",
+          "agentgodzilla"
+        ],
+        "first_commit": "2025-01-15T16:01:26-05:00",
+        "last_commit": "2025-10-31T12:00:27-05:00"
+      },
+      "marshmallow.decorators": {
+        "commits": 14,
+        "bugfix_commits": 6,
+        "additions": 142,
+        "deletions": 112,
+        "churn": 254,
+        "authors": [
+          "Jared Deckard",
+          "Jérôme Lafréchoux",
+          "Steven Loria",
+          "dharani7998",
+          "jforand",
+          "pre-commit-ci[bot]"
+        ],
+        "first_commit": "2024-03-12T22:38:39Z",
+        "last_commit": "2025-10-29T22:19:25+01:00"
+      },
+      "marshmallow.error_store": {
+        "commits": 7,
+        "bugfix_commits": 0,
+        "additions": 55,
+        "deletions": 33,
+        "churn": 88,
+        "authors": [
+          "Jared Deckard",
+          "Steven Loria"
+        ],
+        "first_commit": "2025-01-18T14:21:29-05:00",
+        "last_commit": "2025-12-22T00:07:21-06:00"
+      },
+      "marshmallow.exceptions": {
+        "commits": 5,
+        "bugfix_commits": 4,
+        "additions": 4,
+        "deletions": 5,
+        "churn": 9,
+        "authors": [
+          "Steven Loria",
+          "pre-commit-ci[bot]"
+        ],
+        "first_commit": "2024-01-18T16:15:25-05:00",
+        "last_commit": "2025-08-28T10:57:39-04:00"
+      },
+      "marshmallow.experimental": {
+        "commits": 1,
+        "bugfix_commits": 0,
+        "additions": 5,
+        "deletions": 0,
+        "churn": 5,
+        "authors": [
+          "Jérôme Lafréchoux"
+        ],
+        "first_commit": "2025-01-02T19:51:29+01:00",
+        "last_commit": "2025-01-02T19:51:29+01:00"
+      },
+      "marshmallow.experimental.context": {
+        "commits": 10,
+        "bugfix_commits": 3,
+        "additions": 98,
+        "deletions": 25,
+        "churn": 123,
+        "authors": [
+          "Jérôme Lafréchoux",
+          "Steven Loria",
+          "pre-commit-ci[bot]"
+        ],
+        "first_commit": "2025-01-02T17:08:06-05:00",
+        "last_commit": "2025-04-09T19:39:31-04:00"
+      },
+      "marshmallow.fields": {
+        "commits": 66,
+        "bugfix_commits": 21,
+        "additions": 856,
+        "deletions": 858,
+        "churn": 1714,
+        "authors": [
+          "Fares Abubaker",
+          "Jared Deckard",
+          "Jérôme Lafréchoux",
+          "Peter Collins",
+          "Stephen Rosen",
+          "Steven Loria",
+          "ddelange",
+          "pre-commit-ci[bot]"
+        ],
+        "first_commit": "2023-03-17T22:54:11+01:00",
+        "last_commit": "2025-10-29T22:19:25+01:00"
+      },
+      "marshmallow.orderedset": {
+        "commits": 2,
+        "bugfix_commits": 1,
+        "additions": 2,
+        "deletions": 2,
+        "churn": 4,
+        "authors": [
+          "Jérôme Lafréchoux",
+          "Steven Loria"
+        ],
+        "first_commit": "2025-01-18T14:21:29-05:00",
+        "last_commit": "2025-07-28T16:18:37+02:00"
+      },
+      "marshmallow.schema": {
+        "commits": 69,
+        "bugfix_commits": 25,
+        "additions": 609,
+        "deletions": 585,
+        "churn": 1194,
+        "authors": [
+          "Aditya Tewary",
+          "Jared Deckard",
+          "Jérôme Lafréchoux",
+          "Marcel Jackwerth",
+          "Marko",
+          "Steven Loria",
+          "dharani7998",
+          "jforand",
+          "pre-commit-ci[bot]"
+        ],
+        "first_commit": "2021-10-27T14:48:31+02:00",
+        "last_commit": "2025-10-29T22:19:25+01:00"
+      },
+      "marshmallow.types": {
+        "commits": 11,
+        "bugfix_commits": 6,
+        "additions": 52,
+        "deletions": 23,
+        "churn": 75,
+        "authors": [
+          "Jared Deckard",
+          "Jérôme Lafréchoux",
+          "Steven Loria",
+          "pre-commit-ci[bot]"
+        ],
+        "first_commit": "2022-12-31T00:05:24+01:00",
+        "last_commit": "2025-10-29T22:07:20+01:00"
+      },
+      "marshmallow.utils": {
+        "commits": 25,
+        "bugfix_commits": 12,
+        "additions": 59,
+        "deletions": 265,
+        "churn": 324,
+        "authors": [
+          "Jared Deckard",
+          "Jérôme Lafréchoux",
+          "Steven Loria",
+          "TheBigRoomXXL",
+          "ddelange",
+          "pre-commit-ci[bot]"
+        ],
+        "first_commit": "2023-03-26T15:17:18+02:00",
+        "last_commit": "2025-10-29T22:07:20+01:00"
+      },
+      "marshmallow.validate": {
+        "commits": 16,
+        "bugfix_commits": 7,
+        "additions": 159,
+        "deletions": 110,
+        "churn": 269,
+        "authors": [
+          "Jared Deckard",
+          "Jérôme Lafréchoux",
+          "Nicolas Simonds",
+          "Stephen Rosen",
+          "Steven Loria",
+          "Xiao",
+          "pre-commit-ci[bot]"
+        ],
+        "first_commit": "2023-04-26T13:55:30-05:00",
+        "last_commit": "2025-12-03T20:40:46+08:00"
+      }
+    },
+    "totals": {
+      "commits": 438,
+      "bugfix_commits": 70,
+      "churn": 4298
+    },
+    "window": {
+      "since": "2022-12-23T00:14:54-06:00",
+      "until": "2025-12-22T00:14:54-06:00"
+    }
+  },
+  "graph": {
+    "nodes": 14,
+    "edges": 30,
+    "fan_in": {
+      "marshmallow": 4,
+      "marshmallow.class_registry": 2,
+      "marshmallow.constants": 4,
+      "marshmallow.decorators": 2,
+      "marshmallow.error_store": 1,
+      "marshmallow.exceptions": 6,
+      "marshmallow.experimental": 0,
+      "marshmallow.experimental.context": 0,
+      "marshmallow.fields": 2,
+      "marshmallow.orderedset": 1,
+      "marshmallow.schema": 2,
+      "marshmallow.types": 3,
+      "marshmallow.utils": 2,
+      "marshmallow.validate": 1
+    },
+    "fan_out": {
+      "marshmallow": 5,
+      "marshmallow.class_registry": 2,
+      "marshmallow.constants": 0,
+      "marshmallow.decorators": 0,
+      "marshmallow.error_store": 1,
+      "marshmallow.exceptions": 0,
+      "marshmallow.experimental": 0,
+      "marshmallow.experimental.context": 0,
+      "marshmallow.fields": 8,
+      "marshmallow.orderedset": 0,
+      "marshmallow.schema": 10,
+      "marshmallow.types": 0,
+      "marshmallow.utils": 1,
+      "marshmallow.validate": 3
+    },
+    "pagerank": {
+      "marshmallow": 0.09358963693254932,
+      "marshmallow.class_registry": 0.057355486283829825,
+      "marshmallow.constants": 0.12201788790711622,
+      "marshmallow.decorators": 0.0661075790587455,
+      "marshmallow.error_store": 0.05019734078066559,
+      "marshmallow.exceptions": 0.1585618767554951,
+      "marshmallow.experimental": 0.04454174609623557,
+      "marshmallow.experimental.context": 0.04454174609623557,
+      "marshmallow.fields": 0.0661075790587455,
+      "marshmallow.orderedset": 0.05019734078066559,
+      "marshmallow.schema": 0.06653640805200507,
+      "marshmallow.types": 0.07118999431448148,
+      "marshmallow.utils": 0.057355486283829825,
+      "marshmallow.validate": 0.051699891599399805
+    },
+    "sccs": [
+      [
+        "marshmallow",
+        "marshmallow.class_registry",
+        "marshmallow.fields",
+        "marshmallow.schema",
+        "marshmallow.validate"
+      ]
+    ],
+    "cycle_count": 1,
+    "cycle_nodes": 5
+  },
+  "risk": {
+    "config": {
+      "defect_weight": 0.45,
+      "churn_weight": 0.3,
+      "activity_weight": 0.25,
+      "damping": 0.35,
+      "max_iterations": 200,
+      "tolerance": 1e-10
+    },
+    "local_scores": {
+      "marshmallow": 0.57637922,
+      "marshmallow.class_registry": 0.5051618,
+      "marshmallow.constants": 0.20897095,
+      "marshmallow.decorators": 0.61250116,
+      "marshmallow.error_store": 0.24544104,
+      "marshmallow.exceptions": 0.33516287,
+      "marshmallow.experimental": 0.00936947,
+      "marshmallow.experimental.context": 0.47634827,
+      "marshmallow.fields": 0.97384686,
+      "marshmallow.orderedset": 0.12424665,
+      "marshmallow.schema": 0.98143455,
+      "marshmallow.types": 0.53460152,
+      "marshmallow.utils": 0.74914387,
+      "marshmallow.validate": 0.64268259
+    },
+    "propagated_scores": {
+      "marshmallow": 0.53605818,
+      "marshmallow.class_registry": 0.45577509,
+      "marshmallow.constants": 0.13583112,
+      "marshmallow.decorators": 0.39812575,
+      "marshmallow.error_store": 0.23578623,
+      "marshmallow.exceptions": 0.21785587,
+      "marshmallow.experimental": 0.00609016,
+      "marshmallow.experimental.context": 0.30962638,
+      "marshmallow.fields": 0.78566196,
+      "marshmallow.orderedset": 0.08076032,
+      "marshmallow.schema": 0.7684065,
+      "marshmallow.types": 0.34749099,
+      "marshmallow.utils": 0.53448441,
+      "marshmallow.validate": 0.54333829
+    },
+    "rows": [
+      {
+        "module": "marshmallow.fields",
+        "local_risk": 0.97384686,
+        "propagated_risk": 0.78566196,
+        "local_rank": 2,
+        "rank": 1,
+        "delta_rank": 1,
+        "fan_in": 2,
+        "fan_out": 8,
+        "direct_dependents": [
+          "marshmallow",
+          "marshmallow.schema"
+        ],
+        "transitive_dependents": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.schema",
+          "marshmallow.validate"
+        ],
+        "dependent_count": 4,
+        "features": {
+          "defect": {
+            "raw": 21,
+            "log1p": 3.091042453358316,
+            "normalized": 0.9487264779561714,
+            "contribution": 0.42692691508027714
+          },
+          "churn": {
+            "raw": 1714,
+            "log1p": 7.44716835960004,
+            "normalized": 1.0,
+            "contribution": 0.3
+          },
+          "activity": {
+            "raw": 66,
+            "log1p": 4.204692619390966,
+            "normalized": 0.9876797933983308,
+            "contribution": 0.2469199483495827
+          }
+        },
+        "history": {
+          "commits": 66,
+          "bugfix_commits": 21,
+          "churn": 1714
+        }
+      },
+      {
+        "module": "marshmallow.schema",
+        "local_risk": 0.98143455,
+        "propagated_risk": 0.7684065,
+        "local_rank": 1,
+        "rank": 2,
+        "delta_rank": -1,
+        "fan_in": 2,
+        "fan_out": 10,
+        "direct_dependents": [
+          "marshmallow",
+          "marshmallow.fields"
+        ],
+        "transitive_dependents": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.fields",
+          "marshmallow.validate"
+        ],
+        "dependent_count": 4,
+        "features": {
+          "defect": {
+            "raw": 25,
+            "log1p": 3.258096538021482,
+            "normalized": 1.0,
+            "contribution": 0.45
+          },
+          "churn": {
+            "raw": 1194,
+            "log1p": 7.085901464365611,
+            "normalized": 0.9381151804619868,
+            "contribution": 0.281434554138596
+          },
+          "activity": {
+            "raw": 69,
+            "log1p": 4.248495242049359,
+            "normalized": 1.0,
+            "contribution": 0.25
+          }
+        },
+        "history": {
+          "commits": 69,
+          "bugfix_commits": 25,
+          "churn": 1194
+        }
+      },
+      {
+        "module": "marshmallow.validate",
+        "local_risk": 0.64268259,
+        "propagated_risk": 0.54333829,
+        "local_rank": 4,
+        "rank": 3,
+        "delta_rank": 1,
+        "fan_in": 1,
+        "fan_out": 3,
+        "direct_dependents": [
+          "marshmallow.fields"
+        ],
+        "transitive_dependents": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.fields",
+          "marshmallow.schema"
+        ],
+        "dependent_count": 4,
+        "features": {
+          "defect": {
+            "raw": 7,
+            "log1p": 2.0794415416798357,
+            "normalized": 0.6382381606600894,
+            "contribution": 0.28720717229704024
+          },
+          "churn": {
+            "raw": 269,
+            "log1p": 5.598421958998375,
+            "normalized": 0.683310763089587,
+            "contribution": 0.2049932289268761
+          },
+          "activity": {
+            "raw": 16,
+            "log1p": 2.833213344056216,
+            "normalized": 0.6019287356635765,
+            "contribution": 0.15048218391589413
+          }
+        },
+        "history": {
+          "commits": 16,
+          "bugfix_commits": 7,
+          "churn": 269
+        }
+      },
+      {
+        "module": "marshmallow",
+        "local_risk": 0.57637922,
+        "propagated_risk": 0.53605818,
+        "local_rank": 6,
+        "rank": 4,
+        "delta_rank": 2,
+        "fan_in": 4,
+        "fan_out": 5,
+        "direct_dependents": [
+          "marshmallow.class_registry",
+          "marshmallow.fields",
+          "marshmallow.schema",
+          "marshmallow.validate"
+        ],
+        "transitive_dependents": [
+          "marshmallow.class_registry",
+          "marshmallow.fields",
+          "marshmallow.schema",
+          "marshmallow.validate"
+        ],
+        "dependent_count": 4,
+        "features": {
+          "defect": {
+            "raw": 5,
+            "log1p": 1.791759469228055,
+            "normalized": 0.5499405706118586,
+            "contribution": 0.24747325677533638
+          },
+          "churn": {
+            "raw": 160,
+            "log1p": 5.081404364984463,
+            "normalized": 0.5947459349096718,
+            "contribution": 0.17842378047290153
+          },
+          "activity": {
+            "raw": 16,
+            "log1p": 2.833213344056216,
+            "normalized": 0.6019287356635765,
+            "contribution": 0.15048218391589413
+          }
+        },
+        "history": {
+          "commits": 16,
+          "bugfix_commits": 5,
+          "churn": 160
+        }
+      },
+      {
+        "module": "marshmallow.utils",
+        "local_risk": 0.74914387,
+        "propagated_risk": 0.53448441,
+        "local_rank": 3,
+        "rank": 5,
+        "delta_rank": -2,
+        "fan_in": 2,
+        "fan_out": 1,
+        "direct_dependents": [
+          "marshmallow.fields",
+          "marshmallow.schema"
+        ],
+        "transitive_dependents": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.fields",
+          "marshmallow.schema",
+          "marshmallow.validate"
+        ],
+        "dependent_count": 5,
+        "features": {
+          "defect": {
+            "raw": 12,
+            "log1p": 2.5649493574615367,
+            "normalized": 0.7872539464466368,
+            "contribution": 0.3542642759009866
+          },
+          "churn": {
+            "raw": 324,
+            "log1p": 5.783825182329737,
+            "normalized": 0.715070232802919,
+            "contribution": 0.2145210698408757
+          },
+          "activity": {
+            "raw": 25,
+            "log1p": 3.258096538021482,
+            "normalized": 0.7214341080257055,
+            "contribution": 0.18035852700642638
+          }
+        },
+        "history": {
+          "commits": 25,
+          "bugfix_commits": 12,
+          "churn": 324
+        }
+      },
+      {
+        "module": "marshmallow.class_registry",
+        "local_risk": 0.5051618,
+        "propagated_risk": 0.45577509,
+        "local_rank": 8,
+        "rank": 6,
+        "delta_rank": 2,
+        "fan_in": 2,
+        "fan_out": 2,
+        "direct_dependents": [
+          "marshmallow.fields",
+          "marshmallow.schema"
+        ],
+        "transitive_dependents": [
+          "marshmallow",
+          "marshmallow.fields",
+          "marshmallow.schema",
+          "marshmallow.validate"
+        ],
+        "dependent_count": 4,
+        "features": {
+          "defect": {
+            "raw": 6,
+            "log1p": 1.9459101490553132,
+            "normalized": 0.5972536805913646,
+            "contribution": 0.2687641562661141
+          },
+          "churn": {
+            "raw": 54,
+            "log1p": 4.007333185232471,
+            "normalized": 0.41075813528911465,
+            "contribution": 0.12322744058673439
+          },
+          "activity": {
+            "raw": 9,
+            "log1p": 2.302585092994046,
+            "normalized": 0.4526808302869428,
+            "contribution": 0.1131702075717357
+          }
+        },
+        "history": {
+          "commits": 9,
+          "bugfix_commits": 6,
+          "churn": 54
+        }
+      },
+      {
+        "module": "marshmallow.decorators",
+        "local_risk": 0.61250116,
+        "propagated_risk": 0.39812575,
+        "local_rank": 5,
+        "rank": 7,
+        "delta_rank": -2,
+        "fan_in": 2,
+        "fan_out": 0,
+        "direct_dependents": [
+          "marshmallow",
+          "marshmallow.schema"
+        ],
+        "transitive_dependents": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.fields",
+          "marshmallow.schema",
+          "marshmallow.validate"
+        ],
+        "dependent_count": 5,
+        "features": {
+          "defect": {
+            "raw": 6,
+            "log1p": 1.9459101490553132,
+            "normalized": 0.5972536805913646,
+            "contribution": 0.2687641562661141
+          },
+          "churn": {
+            "raw": 254,
+            "log1p": 5.541263545158426,
+            "normalized": 0.6735195583813091,
+            "contribution": 0.20205586751439272
+          },
+          "activity": {
+            "raw": 14,
+            "log1p": 2.70805020110221,
+            "normalized": 0.5667245472720827,
+            "contribution": 0.14168113681802066
+          }
+        },
+        "history": {
+          "commits": 14,
+          "bugfix_commits": 6,
+          "churn": 254
+        }
+      },
+      {
+        "module": "marshmallow.types",
+        "local_risk": 0.53460152,
+        "propagated_risk": 0.34749099,
+        "local_rank": 7,
+        "rank": 8,
+        "delta_rank": -1,
+        "fan_in": 3,
+        "fan_out": 0,
+        "direct_dependents": [
+          "marshmallow.fields",
+          "marshmallow.schema",
+          "marshmallow.validate"
+        ],
+        "transitive_dependents": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.fields",
+          "marshmallow.schema",
+          "marshmallow.validate"
+        ],
+        "dependent_count": 5,
+        "features": {
+          "defect": {
+            "raw": 6,
+            "log1p": 1.9459101490553132,
+            "normalized": 0.5972536805913646,
+            "contribution": 0.2687641562661141
+          },
+          "churn": {
+            "raw": 75,
+            "log1p": 4.330733340286331,
+            "normalized": 0.4661564031572143,
+            "contribution": 0.13984692094716428
+          },
+          "activity": {
+            "raw": 11,
+            "log1p": 2.4849066497880004,
+            "normalized": 0.5039617607727125,
+            "contribution": 0.12599044019317812
+          }
+        },
+        "history": {
+          "commits": 11,
+          "bugfix_commits": 6,
+          "churn": 75
+        }
+      },
+      {
+        "module": "marshmallow.experimental.context",
+        "local_risk": 0.47634827,
+        "propagated_risk": 0.30962638,
+        "local_rank": 9,
+        "rank": 9,
+        "delta_rank": 0,
+        "fan_in": 0,
+        "fan_out": 0,
+        "direct_dependents": [],
+        "transitive_dependents": [],
+        "dependent_count": 0,
+        "features": {
+          "defect": {
+            "raw": 3,
+            "log1p": 1.3862943611198906,
+            "normalized": 0.4254921071067263,
+            "contribution": 0.19147144819802683
+          },
+          "churn": {
+            "raw": 123,
+            "log1p": 4.820281565605037,
+            "normalized": 0.5500157436576597,
+            "contribution": 0.1650047230972979
+          },
+          "activity": {
+            "raw": 10,
+            "log1p": 2.3978952727983707,
+            "normalized": 0.4794883827841791,
+            "contribution": 0.11987209569604478
+          }
+        },
+        "history": {
+          "commits": 10,
+          "bugfix_commits": 3,
+          "churn": 123
+        }
+      },
+      {
+        "module": "marshmallow.error_store",
+        "local_risk": 0.24544104,
+        "propagated_risk": 0.23578623,
+        "local_rank": 11,
+        "rank": 10,
+        "delta_rank": 1,
+        "fan_in": 1,
+        "fan_out": 1,
+        "direct_dependents": [
+          "marshmallow.schema"
+        ],
+        "transitive_dependents": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.fields",
+          "marshmallow.schema",
+          "marshmallow.validate"
+        ],
+        "dependent_count": 5,
+        "features": {
+          "defect": {
+            "raw": 0,
+            "log1p": 0.0,
+            "normalized": 0.0,
+            "contribution": 0.0
+          },
+          "churn": {
+            "raw": 88,
+            "log1p": 4.48863636973214,
+            "normalized": 0.49320510485300195,
+            "contribution": 0.14796153145590057
+          },
+          "activity": {
+            "raw": 7,
+            "log1p": 2.0794415416798357,
+            "normalized": 0.3899180437875725,
+            "contribution": 0.09747951094689312
+          }
+        },
+        "history": {
+          "commits": 7,
+          "bugfix_commits": 0,
+          "churn": 88
+        }
+      },
+      {
+        "module": "marshmallow.exceptions",
+        "local_risk": 0.33516287,
+        "propagated_risk": 0.21785587,
+        "local_rank": 10,
+        "rank": 11,
+        "delta_rank": -1,
+        "fan_in": 6,
+        "fan_out": 0,
+        "direct_dependents": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.error_store",
+          "marshmallow.fields",
+          "marshmallow.schema",
+          "marshmallow.validate"
+        ],
+        "transitive_dependents": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.error_store",
+          "marshmallow.fields",
+          "marshmallow.schema",
+          "marshmallow.validate"
+        ],
+        "dependent_count": 6,
+        "features": {
+          "defect": {
+            "raw": 4,
+            "log1p": 1.6094379124341003,
+            "normalized": 0.49398103882196526,
+            "contribution": 0.22229146746988437
+          },
+          "churn": {
+            "raw": 9,
+            "log1p": 2.302585092994046,
+            "normalized": 0.11873572903600746,
+            "contribution": 0.03562071871080224
+          },
+          "activity": {
+            "raw": 5,
+            "log1p": 1.791759469228055,
+            "normalized": 0.3090027388789261,
+            "contribution": 0.07725068471973152
+          }
+        },
+        "history": {
+          "commits": 5,
+          "bugfix_commits": 4,
+          "churn": 9
+        }
+      },
+      {
+        "module": "marshmallow.constants",
+        "local_risk": 0.20897095,
+        "propagated_risk": 0.13583112,
+        "local_rank": 12,
+        "rank": 12,
+        "delta_rank": 0,
+        "fan_in": 4,
+        "fan_out": 0,
+        "direct_dependents": [
+          "marshmallow",
+          "marshmallow.fields",
+          "marshmallow.schema",
+          "marshmallow.utils"
+        ],
+        "transitive_dependents": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.fields",
+          "marshmallow.schema",
+          "marshmallow.utils",
+          "marshmallow.validate"
+        ],
+        "dependent_count": 6,
+        "features": {
+          "defect": {
+            "raw": 1,
+            "log1p": 0.6931471805599453,
+            "normalized": 0.21274605355336315,
+            "contribution": 0.09573572409901342
+          },
+          "churn": {
+            "raw": 25,
+            "log1p": 3.258096538021482,
+            "normalized": 0.282414311607649,
+            "contribution": 0.0847242934822947
+          },
+          "activity": {
+            "raw": 2,
+            "log1p": 1.0986122886681098,
+            "normalized": 0.1140437169851399,
+            "contribution": 0.028510929246284976
+          }
+        },
+        "history": {
+          "commits": 2,
+          "bugfix_commits": 1,
+          "churn": 25
+        }
+      },
+      {
+        "module": "marshmallow.orderedset",
+        "local_risk": 0.12424665,
+        "propagated_risk": 0.08076032,
+        "local_rank": 13,
+        "rank": 13,
+        "delta_rank": 0,
+        "fan_in": 1,
+        "fan_out": 0,
+        "direct_dependents": [
+          "marshmallow.schema"
+        ],
+        "transitive_dependents": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.fields",
+          "marshmallow.schema",
+          "marshmallow.validate"
+        ],
+        "dependent_count": 5,
+        "features": {
+          "defect": {
+            "raw": 1,
+            "log1p": 0.6931471805599453,
+            "normalized": 0.21274605355336315,
+            "contribution": 0.09573572409901342
+          },
+          "churn": {
+            "raw": 4,
+            "log1p": 1.6094379124341003,
+            "normalized": 0.0,
+            "contribution": 0.0
+          },
+          "activity": {
+            "raw": 2,
+            "log1p": 1.0986122886681098,
+            "normalized": 0.1140437169851399,
+            "contribution": 0.028510929246284976
+          }
+        },
+        "history": {
+          "commits": 2,
+          "bugfix_commits": 1,
+          "churn": 4
+        }
+      },
+      {
+        "module": "marshmallow.experimental",
+        "local_risk": 0.00936947,
+        "propagated_risk": 0.00609016,
+        "local_rank": 14,
+        "rank": 14,
+        "delta_rank": 0,
+        "fan_in": 0,
+        "fan_out": 0,
+        "direct_dependents": [],
+        "transitive_dependents": [],
+        "dependent_count": 0,
+        "features": {
+          "defect": {
+            "raw": 0,
+            "log1p": 0.0,
+            "normalized": 0.0,
+            "contribution": 0.0
+          },
+          "churn": {
+            "raw": 5,
+            "log1p": 1.791759469228055,
+            "normalized": 0.03123158193822856,
+            "contribution": 0.009369474581468567
+          },
+          "activity": {
+            "raw": 1,
+            "log1p": 0.6931471805599453,
+            "normalized": 0.0,
+            "contribution": 0.0
+          }
+        },
+        "history": {
+          "commits": 1,
+          "bugfix_commits": 0,
+          "churn": 5
+        }
+      }
+    ],
+    "ranking": [
+      "marshmallow.fields",
+      "marshmallow.schema",
+      "marshmallow.validate",
+      "marshmallow",
+      "marshmallow.utils",
+      "marshmallow.class_registry",
+      "marshmallow.decorators",
+      "marshmallow.types",
+      "marshmallow.experimental.context",
+      "marshmallow.error_store",
+      "marshmallow.exceptions",
+      "marshmallow.constants",
+      "marshmallow.orderedset",
+      "marshmallow.experimental"
+    ],
+    "local_ranking": [
+      "marshmallow.schema",
+      "marshmallow.fields",
+      "marshmallow.utils",
+      "marshmallow.validate",
+      "marshmallow.decorators",
+      "marshmallow",
+      "marshmallow.types",
+      "marshmallow.class_registry",
+      "marshmallow.experimental.context",
+      "marshmallow.exceptions",
+      "marshmallow.error_store",
+      "marshmallow.constants",
+      "marshmallow.orderedset",
+      "marshmallow.experimental"
+    ]
+  },
+  "evolution": {
+    "tag_count": 8,
+    "snapshots": [
+      {
+        "ref": "3.25.1",
+        "commit": "8f3d0e7cf4527dc03f61e1f29a756616e81fa9d9",
+        "date": "2025-01-11T18:35:20-05:00",
+        "subject": "Bump version and update changelog",
+        "modules": 13,
+        "edges": 36,
+        "density": 0.230769,
+        "cycles": 1,
+        "module_names": [
+          "marshmallow",
+          "marshmallow.base",
+          "marshmallow.class_registry",
+          "marshmallow.decorators",
+          "marshmallow.error_store",
+          "marshmallow.exceptions",
+          "marshmallow.fields",
+          "marshmallow.orderedset",
+          "marshmallow.schema",
+          "marshmallow.types",
+          "marshmallow.utils",
+          "marshmallow.validate",
+          "marshmallow.warnings"
+        ],
+        "outgoing": {
+          "marshmallow": [
+            "marshmallow.decorators",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.schema",
+            "marshmallow.utils"
+          ],
+          "marshmallow.base": [],
+          "marshmallow.class_registry": [
+            "marshmallow",
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.decorators": [],
+          "marshmallow.error_store": [
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.exceptions": [],
+          "marshmallow.fields": [
+            "marshmallow",
+            "marshmallow.base",
+            "marshmallow.class_registry",
+            "marshmallow.exceptions",
+            "marshmallow.schema",
+            "marshmallow.types",
+            "marshmallow.utils",
+            "marshmallow.validate",
+            "marshmallow.warnings"
+          ],
+          "marshmallow.orderedset": [],
+          "marshmallow.schema": [
+            "marshmallow",
+            "marshmallow.base",
+            "marshmallow.class_registry",
+            "marshmallow.decorators",
+            "marshmallow.error_store",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.orderedset",
+            "marshmallow.types",
+            "marshmallow.utils",
+            "marshmallow.warnings"
+          ],
+          "marshmallow.types": [],
+          "marshmallow.utils": [
+            "marshmallow.base",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.warnings"
+          ],
+          "marshmallow.validate": [
+            "marshmallow",
+            "marshmallow.exceptions",
+            "marshmallow.types",
+            "marshmallow.warnings"
+          ],
+          "marshmallow.warnings": []
+        },
+        "exports": {
+          "marshmallow": [
+            "EXCLUDE",
+            "INCLUDE",
+            "RAISE",
+            "Schema",
+            "SchemaOpts",
+            "ValidationError",
+            "fields",
+            "missing",
+            "post_dump",
+            "post_load",
+            "pprint",
+            "pre_dump",
+            "pre_load",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.base": [
+            "FieldABC",
+            "SchemaABC"
+          ],
+          "marshmallow.class_registry": [
+            "get_class",
+            "register"
+          ],
+          "marshmallow.decorators": [
+            "MarshmallowHook",
+            "POST_DUMP",
+            "POST_LOAD",
+            "PRE_DUMP",
+            "PRE_LOAD",
+            "VALIDATES",
+            "VALIDATES_SCHEMA",
+            "post_dump",
+            "post_load",
+            "pre_dump",
+            "pre_load",
+            "set_hook",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.error_store": [
+            "ErrorStore",
+            "merge_errors"
+          ],
+          "marshmallow.exceptions": [
+            "FieldInstanceResolutionError",
+            "MarshmallowError",
+            "RegistryError",
+            "SCHEMA",
+            "StringNotCollectionError",
+            "ValidationError"
+          ],
+          "marshmallow.fields": [
+            "AwareDateTime",
+            "Bool",
+            "Boolean",
+            "Constant",
+            "Date",
+            "DateTime",
+            "Decimal",
+            "Dict",
+            "Email",
+            "Enum",
+            "Field",
+            "Float",
+            "Function",
+            "IP",
+            "IPInterface",
+            "IPv4",
+            "IPv4Interface",
+            "IPv6",
+            "IPv6Interface",
+            "Int",
+            "Integer",
+            "List",
+            "Mapping",
+            "Method",
+            "NaiveDateTime",
+            "Nested",
+            "Number",
+            "Pluck",
+            "Raw",
+            "Str",
+            "String",
+            "Time",
+            "TimeDelta",
+            "Tuple",
+            "URL",
+            "UUID",
+            "Url"
+          ],
+          "marshmallow.orderedset": [
+            "OrderedSet"
+          ],
+          "marshmallow.schema": [
+            "Schema",
+            "SchemaMeta",
+            "SchemaOpts"
+          ],
+          "marshmallow.types": [],
+          "marshmallow.utils": [
+            "EXCLUDE",
+            "INCLUDE",
+            "RAISE",
+            "_UNKNOWN_VALUES",
+            "callable_or_raise",
+            "ensure_text_type",
+            "from_iso_date",
+            "from_iso_datetime",
+            "from_iso_time",
+            "from_rfc",
+            "from_timestamp",
+            "from_timestamp_ms",
+            "get_fixed_timezone",
+            "get_func_args",
+            "get_value",
+            "is_aware",
+            "is_collection",
+            "is_generator",
+            "is_instance_or_subclass",
+            "is_iterable_but_not_string",
+            "is_keyed_tuple",
+            "isoformat",
+            "pluck",
+            "pprint",
+            "resolve_field_instance",
+            "rfcformat",
+            "set_value",
+            "timedelta_to_microseconds",
+            "timestamp",
+            "timestamp_ms",
+            "to_iso_date",
+            "to_iso_time",
+            "validate_unknown_parameter_value"
+          ],
+          "marshmallow.validate": [
+            "And",
+            "ContainsNoneOf",
+            "ContainsOnly",
+            "Email",
+            "Equal",
+            "Length",
+            "NoneOf",
+            "OneOf",
+            "Predicate",
+            "Range",
+            "Regexp",
+            "URL",
+            "Validator",
+            "_T"
+          ],
+          "marshmallow.warnings": [
+            "ChangedInMarshmallow4Warning",
+            "Marshmallow4Warning",
+            "RemovedInMarshmallow4Warning"
+          ]
+        }
+      },
+      {
+        "ref": "3.26.0",
+        "commit": "c4284da641b1f494bb14d62bc59712f5089c2410",
+        "date": "2025-01-22T22:18:51-05:00",
+        "subject": "Bump version and update changelog",
+        "modules": 13,
+        "edges": 36,
+        "density": 0.230769,
+        "cycles": 1,
+        "module_names": [
+          "marshmallow",
+          "marshmallow.base",
+          "marshmallow.class_registry",
+          "marshmallow.decorators",
+          "marshmallow.error_store",
+          "marshmallow.exceptions",
+          "marshmallow.fields",
+          "marshmallow.orderedset",
+          "marshmallow.schema",
+          "marshmallow.types",
+          "marshmallow.utils",
+          "marshmallow.validate",
+          "marshmallow.warnings"
+        ],
+        "outgoing": {
+          "marshmallow": [
+            "marshmallow.decorators",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.schema",
+            "marshmallow.utils"
+          ],
+          "marshmallow.base": [],
+          "marshmallow.class_registry": [
+            "marshmallow",
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.decorators": [],
+          "marshmallow.error_store": [
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.exceptions": [],
+          "marshmallow.fields": [
+            "marshmallow",
+            "marshmallow.base",
+            "marshmallow.class_registry",
+            "marshmallow.exceptions",
+            "marshmallow.schema",
+            "marshmallow.types",
+            "marshmallow.utils",
+            "marshmallow.validate",
+            "marshmallow.warnings"
+          ],
+          "marshmallow.orderedset": [],
+          "marshmallow.schema": [
+            "marshmallow",
+            "marshmallow.base",
+            "marshmallow.class_registry",
+            "marshmallow.decorators",
+            "marshmallow.error_store",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.orderedset",
+            "marshmallow.types",
+            "marshmallow.utils",
+            "marshmallow.warnings"
+          ],
+          "marshmallow.types": [],
+          "marshmallow.utils": [
+            "marshmallow.base",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.warnings"
+          ],
+          "marshmallow.validate": [
+            "marshmallow",
+            "marshmallow.exceptions",
+            "marshmallow.types",
+            "marshmallow.warnings"
+          ],
+          "marshmallow.warnings": []
+        },
+        "exports": {
+          "marshmallow": [
+            "EXCLUDE",
+            "INCLUDE",
+            "RAISE",
+            "Schema",
+            "SchemaOpts",
+            "ValidationError",
+            "fields",
+            "missing",
+            "post_dump",
+            "post_load",
+            "pprint",
+            "pre_dump",
+            "pre_load",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.base": [
+            "FieldABC",
+            "SchemaABC"
+          ],
+          "marshmallow.class_registry": [
+            "get_class",
+            "register"
+          ],
+          "marshmallow.decorators": [
+            "MarshmallowHook",
+            "POST_DUMP",
+            "POST_LOAD",
+            "PRE_DUMP",
+            "PRE_LOAD",
+            "VALIDATES",
+            "VALIDATES_SCHEMA",
+            "post_dump",
+            "post_load",
+            "pre_dump",
+            "pre_load",
+            "set_hook",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.error_store": [
+            "ErrorStore",
+            "merge_errors"
+          ],
+          "marshmallow.exceptions": [
+            "FieldInstanceResolutionError",
+            "MarshmallowError",
+            "RegistryError",
+            "SCHEMA",
+            "StringNotCollectionError",
+            "ValidationError"
+          ],
+          "marshmallow.fields": [
+            "AwareDateTime",
+            "Bool",
+            "Boolean",
+            "Constant",
+            "Date",
+            "DateTime",
+            "Decimal",
+            "Dict",
+            "Email",
+            "Enum",
+            "Field",
+            "Float",
+            "Function",
+            "IP",
+            "IPInterface",
+            "IPv4",
+            "IPv4Interface",
+            "IPv6",
+            "IPv6Interface",
+            "Int",
+            "Integer",
+            "List",
+            "Mapping",
+            "Method",
+            "NaiveDateTime",
+            "Nested",
+            "Number",
+            "Pluck",
+            "Raw",
+            "Str",
+            "String",
+            "Time",
+            "TimeDelta",
+            "Tuple",
+            "URL",
+            "UUID",
+            "Url"
+          ],
+          "marshmallow.orderedset": [
+            "OrderedSet"
+          ],
+          "marshmallow.schema": [
+            "Schema",
+            "SchemaMeta",
+            "SchemaOpts"
+          ],
+          "marshmallow.types": [
+            "RenderModule",
+            "SchemaValidator"
+          ],
+          "marshmallow.utils": [
+            "EXCLUDE",
+            "INCLUDE",
+            "RAISE",
+            "_UNKNOWN_VALUES",
+            "callable_or_raise",
+            "ensure_text_type",
+            "from_iso_date",
+            "from_iso_datetime",
+            "from_iso_time",
+            "from_rfc",
+            "from_timestamp",
+            "from_timestamp_ms",
+            "get_fixed_timezone",
+            "get_func_args",
+            "get_value",
+            "is_aware",
+            "is_collection",
+            "is_generator",
+            "is_instance_or_subclass",
+            "is_iterable_but_not_string",
+            "is_keyed_tuple",
+            "isoformat",
+            "pluck",
+            "pprint",
+            "resolve_field_instance",
+            "rfcformat",
+            "set_value",
+            "timedelta_to_microseconds",
+            "timestamp",
+            "timestamp_ms",
+            "to_iso_date",
+            "to_iso_time",
+            "validate_unknown_parameter_value"
+          ],
+          "marshmallow.validate": [
+            "And",
+            "ContainsNoneOf",
+            "ContainsOnly",
+            "Email",
+            "Equal",
+            "Length",
+            "NoneOf",
+            "OneOf",
+            "Predicate",
+            "Range",
+            "Regexp",
+            "URL",
+            "Validator",
+            "_T"
+          ],
+          "marshmallow.warnings": [
+            "ChangedInMarshmallow4Warning",
+            "Marshmallow4Warning",
+            "RemovedInMarshmallow4Warning"
+          ]
+        }
+      },
+      {
+        "ref": "3.26.1",
+        "commit": "7a71dfcb7a57fd415c2adb9de8e123d2d5d2fda8",
+        "date": "2025-02-03T10:31:14-05:00",
+        "subject": "Bump version and update changelog",
+        "modules": 13,
+        "edges": 36,
+        "density": 0.230769,
+        "cycles": 1,
+        "module_names": [
+          "marshmallow",
+          "marshmallow.base",
+          "marshmallow.class_registry",
+          "marshmallow.decorators",
+          "marshmallow.error_store",
+          "marshmallow.exceptions",
+          "marshmallow.fields",
+          "marshmallow.orderedset",
+          "marshmallow.schema",
+          "marshmallow.types",
+          "marshmallow.utils",
+          "marshmallow.validate",
+          "marshmallow.warnings"
+        ],
+        "outgoing": {
+          "marshmallow": [
+            "marshmallow.decorators",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.schema",
+            "marshmallow.utils"
+          ],
+          "marshmallow.base": [],
+          "marshmallow.class_registry": [
+            "marshmallow",
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.decorators": [],
+          "marshmallow.error_store": [
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.exceptions": [],
+          "marshmallow.fields": [
+            "marshmallow",
+            "marshmallow.base",
+            "marshmallow.class_registry",
+            "marshmallow.exceptions",
+            "marshmallow.schema",
+            "marshmallow.types",
+            "marshmallow.utils",
+            "marshmallow.validate",
+            "marshmallow.warnings"
+          ],
+          "marshmallow.orderedset": [],
+          "marshmallow.schema": [
+            "marshmallow",
+            "marshmallow.base",
+            "marshmallow.class_registry",
+            "marshmallow.decorators",
+            "marshmallow.error_store",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.orderedset",
+            "marshmallow.types",
+            "marshmallow.utils",
+            "marshmallow.warnings"
+          ],
+          "marshmallow.types": [],
+          "marshmallow.utils": [
+            "marshmallow.base",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.warnings"
+          ],
+          "marshmallow.validate": [
+            "marshmallow",
+            "marshmallow.exceptions",
+            "marshmallow.types",
+            "marshmallow.warnings"
+          ],
+          "marshmallow.warnings": []
+        },
+        "exports": {
+          "marshmallow": [
+            "EXCLUDE",
+            "INCLUDE",
+            "RAISE",
+            "Schema",
+            "SchemaOpts",
+            "ValidationError",
+            "fields",
+            "missing",
+            "post_dump",
+            "post_load",
+            "pprint",
+            "pre_dump",
+            "pre_load",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.base": [
+            "FieldABC",
+            "SchemaABC"
+          ],
+          "marshmallow.class_registry": [
+            "get_class",
+            "register"
+          ],
+          "marshmallow.decorators": [
+            "MarshmallowHook",
+            "POST_DUMP",
+            "POST_LOAD",
+            "PRE_DUMP",
+            "PRE_LOAD",
+            "VALIDATES",
+            "VALIDATES_SCHEMA",
+            "post_dump",
+            "post_load",
+            "pre_dump",
+            "pre_load",
+            "set_hook",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.error_store": [
+            "ErrorStore",
+            "merge_errors"
+          ],
+          "marshmallow.exceptions": [
+            "FieldInstanceResolutionError",
+            "MarshmallowError",
+            "RegistryError",
+            "SCHEMA",
+            "StringNotCollectionError",
+            "ValidationError"
+          ],
+          "marshmallow.fields": [
+            "AwareDateTime",
+            "Bool",
+            "Boolean",
+            "Constant",
+            "Date",
+            "DateTime",
+            "Decimal",
+            "Dict",
+            "Email",
+            "Enum",
+            "Field",
+            "Float",
+            "Function",
+            "IP",
+            "IPInterface",
+            "IPv4",
+            "IPv4Interface",
+            "IPv6",
+            "IPv6Interface",
+            "Int",
+            "Integer",
+            "List",
+            "Mapping",
+            "Method",
+            "NaiveDateTime",
+            "Nested",
+            "Number",
+            "Pluck",
+            "Raw",
+            "Str",
+            "String",
+            "Time",
+            "TimeDelta",
+            "Tuple",
+            "URL",
+            "UUID",
+            "Url"
+          ],
+          "marshmallow.orderedset": [
+            "OrderedSet"
+          ],
+          "marshmallow.schema": [
+            "Schema",
+            "SchemaMeta",
+            "SchemaOpts"
+          ],
+          "marshmallow.types": [
+            "RenderModule",
+            "SchemaValidator"
+          ],
+          "marshmallow.utils": [
+            "EXCLUDE",
+            "INCLUDE",
+            "RAISE",
+            "_UNKNOWN_VALUES",
+            "callable_or_raise",
+            "ensure_text_type",
+            "from_iso_date",
+            "from_iso_datetime",
+            "from_iso_time",
+            "from_rfc",
+            "from_timestamp",
+            "from_timestamp_ms",
+            "get_fixed_timezone",
+            "get_func_args",
+            "get_value",
+            "is_aware",
+            "is_collection",
+            "is_generator",
+            "is_instance_or_subclass",
+            "is_iterable_but_not_string",
+            "is_keyed_tuple",
+            "isoformat",
+            "pluck",
+            "pprint",
+            "resolve_field_instance",
+            "rfcformat",
+            "set_value",
+            "timedelta_to_microseconds",
+            "timestamp",
+            "timestamp_ms",
+            "to_iso_date",
+            "to_iso_time",
+            "validate_unknown_parameter_value"
+          ],
+          "marshmallow.validate": [
+            "And",
+            "ContainsNoneOf",
+            "ContainsOnly",
+            "Email",
+            "Equal",
+            "Length",
+            "NoneOf",
+            "OneOf",
+            "Predicate",
+            "Range",
+            "Regexp",
+            "URL",
+            "Validator",
+            "_T"
+          ],
+          "marshmallow.warnings": [
+            "ChangedInMarshmallow4Warning",
+            "Marshmallow4Warning",
+            "RemovedInMarshmallow4Warning"
+          ]
+        }
+      },
+      {
+        "ref": "4.0.0",
+        "commit": "84b15960272c16525c945ae99749e505310612a9",
+        "date": "2025-04-16T22:24:11-04:00",
+        "subject": "Bump version and update changelog",
+        "modules": 14,
+        "edges": 30,
+        "density": 0.164835,
+        "cycles": 1,
+        "module_names": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.constants",
+          "marshmallow.decorators",
+          "marshmallow.error_store",
+          "marshmallow.exceptions",
+          "marshmallow.experimental",
+          "marshmallow.experimental.context",
+          "marshmallow.fields",
+          "marshmallow.orderedset",
+          "marshmallow.schema",
+          "marshmallow.types",
+          "marshmallow.utils",
+          "marshmallow.validate"
+        ],
+        "outgoing": {
+          "marshmallow": [
+            "marshmallow.constants",
+            "marshmallow.decorators",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.schema"
+          ],
+          "marshmallow.class_registry": [
+            "marshmallow",
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.constants": [],
+          "marshmallow.decorators": [],
+          "marshmallow.error_store": [
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.exceptions": [],
+          "marshmallow.experimental": [],
+          "marshmallow.experimental.context": [],
+          "marshmallow.fields": [
+            "marshmallow",
+            "marshmallow.class_registry",
+            "marshmallow.constants",
+            "marshmallow.exceptions",
+            "marshmallow.schema",
+            "marshmallow.types",
+            "marshmallow.utils",
+            "marshmallow.validate"
+          ],
+          "marshmallow.orderedset": [],
+          "marshmallow.schema": [
+            "marshmallow",
+            "marshmallow.class_registry",
+            "marshmallow.constants",
+            "marshmallow.decorators",
+            "marshmallow.error_store",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.orderedset",
+            "marshmallow.types",
+            "marshmallow.utils"
+          ],
+          "marshmallow.types": [],
+          "marshmallow.utils": [
+            "marshmallow.constants"
+          ],
+          "marshmallow.validate": [
+            "marshmallow",
+            "marshmallow.exceptions",
+            "marshmallow.types"
+          ]
+        },
+        "exports": {
+          "marshmallow": [
+            "EXCLUDE",
+            "INCLUDE",
+            "RAISE",
+            "Schema",
+            "SchemaOpts",
+            "ValidationError",
+            "fields",
+            "missing",
+            "post_dump",
+            "post_load",
+            "pprint",
+            "pre_dump",
+            "pre_load",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.class_registry": [
+            "get_class",
+            "register"
+          ],
+          "marshmallow.constants": [],
+          "marshmallow.decorators": [
+            "MarshmallowHook",
+            "POST_DUMP",
+            "POST_LOAD",
+            "PRE_DUMP",
+            "PRE_LOAD",
+            "VALIDATES",
+            "VALIDATES_SCHEMA",
+            "post_dump",
+            "post_load",
+            "pre_dump",
+            "pre_load",
+            "set_hook",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.error_store": [
+            "ErrorStore",
+            "merge_errors"
+          ],
+          "marshmallow.exceptions": [
+            "MarshmallowError",
+            "RegistryError",
+            "SCHEMA",
+            "StringNotCollectionError",
+            "ValidationError"
+          ],
+          "marshmallow.experimental": [],
+          "marshmallow.experimental.context": [
+            "Context"
+          ],
+          "marshmallow.fields": [
+            "AwareDateTime",
+            "Bool",
+            "Boolean",
+            "Constant",
+            "Date",
+            "DateTime",
+            "Decimal",
+            "Dict",
+            "Email",
+            "Enum",
+            "Field",
+            "Float",
+            "Function",
+            "IP",
+            "IPInterface",
+            "IPv4",
+            "IPv4Interface",
+            "IPv6",
+            "IPv6Interface",
+            "Int",
+            "Integer",
+            "List",
+            "Mapping",
+            "Method",
+            "NaiveDateTime",
+            "Nested",
+            "Number",
+            "Pluck",
+            "Raw",
+            "Str",
+            "String",
+            "Time",
+            "TimeDelta",
+            "Tuple",
+            "URL",
+            "UUID",
+            "Url"
+          ],
+          "marshmallow.orderedset": [
+            "OrderedSet"
+          ],
+          "marshmallow.schema": [
+            "Schema",
+            "SchemaMeta",
+            "SchemaOpts"
+          ],
+          "marshmallow.types": [
+            "RenderModule",
+            "SchemaValidator"
+          ],
+          "marshmallow.utils": [
+            "callable_or_raise",
+            "ensure_text_type",
+            "from_timestamp",
+            "from_timestamp_ms",
+            "get_value",
+            "is_aware",
+            "is_collection",
+            "is_generator",
+            "is_iterable_but_not_string",
+            "is_sequence_but_not_string",
+            "pluck",
+            "set_value",
+            "timedelta_to_microseconds",
+            "timestamp",
+            "timestamp_ms"
+          ],
+          "marshmallow.validate": [
+            "And",
+            "ContainsNoneOf",
+            "ContainsOnly",
+            "Email",
+            "Equal",
+            "Length",
+            "NoneOf",
+            "OneOf",
+            "Predicate",
+            "Range",
+            "Regexp",
+            "URL",
+            "Validator",
+            "_T"
+          ]
+        }
+      },
+      {
+        "ref": "4.0.1",
+        "commit": "757714b12f8d6470804191a63e91863cd1cd25c3",
+        "date": "2025-08-28T11:00:10-04:00",
+        "subject": "Bump version and update changelog",
+        "modules": 14,
+        "edges": 30,
+        "density": 0.164835,
+        "cycles": 1,
+        "module_names": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.constants",
+          "marshmallow.decorators",
+          "marshmallow.error_store",
+          "marshmallow.exceptions",
+          "marshmallow.experimental",
+          "marshmallow.experimental.context",
+          "marshmallow.fields",
+          "marshmallow.orderedset",
+          "marshmallow.schema",
+          "marshmallow.types",
+          "marshmallow.utils",
+          "marshmallow.validate"
+        ],
+        "outgoing": {
+          "marshmallow": [
+            "marshmallow.constants",
+            "marshmallow.decorators",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.schema"
+          ],
+          "marshmallow.class_registry": [
+            "marshmallow",
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.constants": [],
+          "marshmallow.decorators": [],
+          "marshmallow.error_store": [
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.exceptions": [],
+          "marshmallow.experimental": [],
+          "marshmallow.experimental.context": [],
+          "marshmallow.fields": [
+            "marshmallow",
+            "marshmallow.class_registry",
+            "marshmallow.constants",
+            "marshmallow.exceptions",
+            "marshmallow.schema",
+            "marshmallow.types",
+            "marshmallow.utils",
+            "marshmallow.validate"
+          ],
+          "marshmallow.orderedset": [],
+          "marshmallow.schema": [
+            "marshmallow",
+            "marshmallow.class_registry",
+            "marshmallow.constants",
+            "marshmallow.decorators",
+            "marshmallow.error_store",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.orderedset",
+            "marshmallow.types",
+            "marshmallow.utils"
+          ],
+          "marshmallow.types": [],
+          "marshmallow.utils": [
+            "marshmallow.constants"
+          ],
+          "marshmallow.validate": [
+            "marshmallow",
+            "marshmallow.exceptions",
+            "marshmallow.types"
+          ]
+        },
+        "exports": {
+          "marshmallow": [
+            "EXCLUDE",
+            "INCLUDE",
+            "RAISE",
+            "Schema",
+            "SchemaOpts",
+            "ValidationError",
+            "fields",
+            "missing",
+            "post_dump",
+            "post_load",
+            "pre_dump",
+            "pre_load",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.class_registry": [
+            "get_class",
+            "register"
+          ],
+          "marshmallow.constants": [],
+          "marshmallow.decorators": [
+            "MarshmallowHook",
+            "POST_DUMP",
+            "POST_LOAD",
+            "PRE_DUMP",
+            "PRE_LOAD",
+            "VALIDATES",
+            "VALIDATES_SCHEMA",
+            "post_dump",
+            "post_load",
+            "pre_dump",
+            "pre_load",
+            "set_hook",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.error_store": [
+            "ErrorStore",
+            "merge_errors"
+          ],
+          "marshmallow.exceptions": [
+            "MarshmallowError",
+            "RegistryError",
+            "SCHEMA",
+            "StringNotCollectionError",
+            "ValidationError"
+          ],
+          "marshmallow.experimental": [],
+          "marshmallow.experimental.context": [
+            "Context"
+          ],
+          "marshmallow.fields": [
+            "AwareDateTime",
+            "Bool",
+            "Boolean",
+            "Constant",
+            "Date",
+            "DateTime",
+            "Decimal",
+            "Dict",
+            "Email",
+            "Enum",
+            "Field",
+            "Float",
+            "Function",
+            "IP",
+            "IPInterface",
+            "IPv4",
+            "IPv4Interface",
+            "IPv6",
+            "IPv6Interface",
+            "Int",
+            "Integer",
+            "List",
+            "Mapping",
+            "Method",
+            "NaiveDateTime",
+            "Nested",
+            "Number",
+            "Pluck",
+            "Raw",
+            "Str",
+            "String",
+            "Time",
+            "TimeDelta",
+            "Tuple",
+            "URL",
+            "UUID",
+            "Url"
+          ],
+          "marshmallow.orderedset": [
+            "OrderedSet"
+          ],
+          "marshmallow.schema": [
+            "Schema",
+            "SchemaMeta",
+            "SchemaOpts"
+          ],
+          "marshmallow.types": [
+            "RenderModule",
+            "SchemaValidator"
+          ],
+          "marshmallow.utils": [
+            "callable_or_raise",
+            "ensure_text_type",
+            "from_timestamp",
+            "from_timestamp_ms",
+            "get_value",
+            "is_aware",
+            "is_collection",
+            "is_generator",
+            "is_iterable_but_not_string",
+            "is_sequence_but_not_string",
+            "pluck",
+            "set_value",
+            "timedelta_to_microseconds",
+            "timestamp",
+            "timestamp_ms"
+          ],
+          "marshmallow.validate": [
+            "And",
+            "ContainsNoneOf",
+            "ContainsOnly",
+            "Email",
+            "Equal",
+            "Length",
+            "NoneOf",
+            "OneOf",
+            "Predicate",
+            "Range",
+            "Regexp",
+            "URL",
+            "Validator",
+            "_T"
+          ]
+        }
+      },
+      {
+        "ref": "4.1.0",
+        "commit": "441213d310d1a6a2b47ef99c04ea9db65aee33ae",
+        "date": "2025-11-01T11:39:20-04:00",
+        "subject": "Bump version and update changelog",
+        "modules": 14,
+        "edges": 30,
+        "density": 0.164835,
+        "cycles": 1,
+        "module_names": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.constants",
+          "marshmallow.decorators",
+          "marshmallow.error_store",
+          "marshmallow.exceptions",
+          "marshmallow.experimental",
+          "marshmallow.experimental.context",
+          "marshmallow.fields",
+          "marshmallow.orderedset",
+          "marshmallow.schema",
+          "marshmallow.types",
+          "marshmallow.utils",
+          "marshmallow.validate"
+        ],
+        "outgoing": {
+          "marshmallow": [
+            "marshmallow.constants",
+            "marshmallow.decorators",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.schema"
+          ],
+          "marshmallow.class_registry": [
+            "marshmallow",
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.constants": [],
+          "marshmallow.decorators": [],
+          "marshmallow.error_store": [
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.exceptions": [],
+          "marshmallow.experimental": [],
+          "marshmallow.experimental.context": [],
+          "marshmallow.fields": [
+            "marshmallow",
+            "marshmallow.class_registry",
+            "marshmallow.constants",
+            "marshmallow.exceptions",
+            "marshmallow.schema",
+            "marshmallow.types",
+            "marshmallow.utils",
+            "marshmallow.validate"
+          ],
+          "marshmallow.orderedset": [],
+          "marshmallow.schema": [
+            "marshmallow",
+            "marshmallow.class_registry",
+            "marshmallow.constants",
+            "marshmallow.decorators",
+            "marshmallow.error_store",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.orderedset",
+            "marshmallow.types",
+            "marshmallow.utils"
+          ],
+          "marshmallow.types": [],
+          "marshmallow.utils": [
+            "marshmallow.constants"
+          ],
+          "marshmallow.validate": [
+            "marshmallow",
+            "marshmallow.exceptions",
+            "marshmallow.types"
+          ]
+        },
+        "exports": {
+          "marshmallow": [
+            "EXCLUDE",
+            "INCLUDE",
+            "RAISE",
+            "Schema",
+            "SchemaOpts",
+            "ValidationError",
+            "fields",
+            "missing",
+            "post_dump",
+            "post_load",
+            "pre_dump",
+            "pre_load",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.class_registry": [
+            "get_class",
+            "register"
+          ],
+          "marshmallow.constants": [],
+          "marshmallow.decorators": [
+            "MarshmallowHook",
+            "POST_DUMP",
+            "POST_LOAD",
+            "PRE_DUMP",
+            "PRE_LOAD",
+            "VALIDATES",
+            "VALIDATES_SCHEMA",
+            "post_dump",
+            "post_load",
+            "pre_dump",
+            "pre_load",
+            "set_hook",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.error_store": [
+            "ErrorStore",
+            "merge_errors"
+          ],
+          "marshmallow.exceptions": [
+            "MarshmallowError",
+            "RegistryError",
+            "SCHEMA",
+            "StringNotCollectionError",
+            "ValidationError"
+          ],
+          "marshmallow.experimental": [],
+          "marshmallow.experimental.context": [
+            "Context"
+          ],
+          "marshmallow.fields": [
+            "AwareDateTime",
+            "Bool",
+            "Boolean",
+            "Constant",
+            "Date",
+            "DateTime",
+            "Decimal",
+            "Dict",
+            "Email",
+            "Enum",
+            "Field",
+            "Float",
+            "Function",
+            "IP",
+            "IPInterface",
+            "IPv4",
+            "IPv4Interface",
+            "IPv6",
+            "IPv6Interface",
+            "Int",
+            "Integer",
+            "List",
+            "Mapping",
+            "Method",
+            "NaiveDateTime",
+            "Nested",
+            "Number",
+            "Pluck",
+            "Raw",
+            "Str",
+            "String",
+            "Time",
+            "TimeDelta",
+            "Tuple",
+            "URL",
+            "UUID",
+            "Url"
+          ],
+          "marshmallow.orderedset": [
+            "OrderedSet"
+          ],
+          "marshmallow.schema": [
+            "Schema",
+            "SchemaMeta",
+            "SchemaOpts"
+          ],
+          "marshmallow.types": [
+            "RenderModule",
+            "SchemaValidator"
+          ],
+          "marshmallow.utils": [
+            "callable_or_raise",
+            "ensure_text_type",
+            "from_timestamp",
+            "from_timestamp_ms",
+            "get_value",
+            "is_aware",
+            "is_collection",
+            "is_generator",
+            "is_iterable_but_not_string",
+            "is_sequence_but_not_string",
+            "pluck",
+            "set_value",
+            "timedelta_to_microseconds",
+            "timestamp",
+            "timestamp_ms"
+          ],
+          "marshmallow.validate": [
+            "And",
+            "ContainsNoneOf",
+            "ContainsOnly",
+            "Email",
+            "Equal",
+            "Length",
+            "NoneOf",
+            "OneOf",
+            "Predicate",
+            "Range",
+            "Regexp",
+            "URL",
+            "Validator",
+            "_T"
+          ]
+        }
+      },
+      {
+        "ref": "4.1.1",
+        "commit": "80f1110746a202e59ceedcbc78399feb1f48c257",
+        "date": "2025-12-05T23:54:38+01:00",
+        "subject": "Bump version and update changelog",
+        "modules": 14,
+        "edges": 30,
+        "density": 0.164835,
+        "cycles": 1,
+        "module_names": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.constants",
+          "marshmallow.decorators",
+          "marshmallow.error_store",
+          "marshmallow.exceptions",
+          "marshmallow.experimental",
+          "marshmallow.experimental.context",
+          "marshmallow.fields",
+          "marshmallow.orderedset",
+          "marshmallow.schema",
+          "marshmallow.types",
+          "marshmallow.utils",
+          "marshmallow.validate"
+        ],
+        "outgoing": {
+          "marshmallow": [
+            "marshmallow.constants",
+            "marshmallow.decorators",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.schema"
+          ],
+          "marshmallow.class_registry": [
+            "marshmallow",
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.constants": [],
+          "marshmallow.decorators": [],
+          "marshmallow.error_store": [
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.exceptions": [],
+          "marshmallow.experimental": [],
+          "marshmallow.experimental.context": [],
+          "marshmallow.fields": [
+            "marshmallow",
+            "marshmallow.class_registry",
+            "marshmallow.constants",
+            "marshmallow.exceptions",
+            "marshmallow.schema",
+            "marshmallow.types",
+            "marshmallow.utils",
+            "marshmallow.validate"
+          ],
+          "marshmallow.orderedset": [],
+          "marshmallow.schema": [
+            "marshmallow",
+            "marshmallow.class_registry",
+            "marshmallow.constants",
+            "marshmallow.decorators",
+            "marshmallow.error_store",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.orderedset",
+            "marshmallow.types",
+            "marshmallow.utils"
+          ],
+          "marshmallow.types": [],
+          "marshmallow.utils": [
+            "marshmallow.constants"
+          ],
+          "marshmallow.validate": [
+            "marshmallow",
+            "marshmallow.exceptions",
+            "marshmallow.types"
+          ]
+        },
+        "exports": {
+          "marshmallow": [
+            "EXCLUDE",
+            "INCLUDE",
+            "RAISE",
+            "Schema",
+            "SchemaOpts",
+            "ValidationError",
+            "fields",
+            "missing",
+            "post_dump",
+            "post_load",
+            "pre_dump",
+            "pre_load",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.class_registry": [
+            "get_class",
+            "register"
+          ],
+          "marshmallow.constants": [],
+          "marshmallow.decorators": [
+            "MarshmallowHook",
+            "POST_DUMP",
+            "POST_LOAD",
+            "PRE_DUMP",
+            "PRE_LOAD",
+            "VALIDATES",
+            "VALIDATES_SCHEMA",
+            "post_dump",
+            "post_load",
+            "pre_dump",
+            "pre_load",
+            "set_hook",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.error_store": [
+            "ErrorStore",
+            "merge_errors"
+          ],
+          "marshmallow.exceptions": [
+            "MarshmallowError",
+            "RegistryError",
+            "SCHEMA",
+            "StringNotCollectionError",
+            "ValidationError"
+          ],
+          "marshmallow.experimental": [],
+          "marshmallow.experimental.context": [
+            "Context"
+          ],
+          "marshmallow.fields": [
+            "AwareDateTime",
+            "Bool",
+            "Boolean",
+            "Constant",
+            "Date",
+            "DateTime",
+            "Decimal",
+            "Dict",
+            "Email",
+            "Enum",
+            "Field",
+            "Float",
+            "Function",
+            "IP",
+            "IPInterface",
+            "IPv4",
+            "IPv4Interface",
+            "IPv6",
+            "IPv6Interface",
+            "Int",
+            "Integer",
+            "List",
+            "Mapping",
+            "Method",
+            "NaiveDateTime",
+            "Nested",
+            "Number",
+            "Pluck",
+            "Raw",
+            "Str",
+            "String",
+            "Time",
+            "TimeDelta",
+            "Tuple",
+            "URL",
+            "UUID",
+            "Url"
+          ],
+          "marshmallow.orderedset": [
+            "OrderedSet"
+          ],
+          "marshmallow.schema": [
+            "Schema",
+            "SchemaMeta",
+            "SchemaOpts"
+          ],
+          "marshmallow.types": [
+            "RenderModule",
+            "SchemaValidator"
+          ],
+          "marshmallow.utils": [
+            "callable_or_raise",
+            "ensure_text_type",
+            "from_timestamp",
+            "from_timestamp_ms",
+            "get_value",
+            "is_aware",
+            "is_collection",
+            "is_generator",
+            "is_iterable_but_not_string",
+            "is_sequence_but_not_string",
+            "pluck",
+            "set_value",
+            "timedelta_to_microseconds",
+            "timestamp",
+            "timestamp_ms"
+          ],
+          "marshmallow.validate": [
+            "And",
+            "ContainsNoneOf",
+            "ContainsOnly",
+            "Email",
+            "Equal",
+            "Length",
+            "NoneOf",
+            "OneOf",
+            "Predicate",
+            "Range",
+            "Regexp",
+            "URL",
+            "Validator",
+            "_T"
+          ]
+        }
+      },
+      {
+        "ref": "4.1.2",
+        "commit": "692e79df9cb03458c0bd215b32ef83d92afb9a47",
+        "date": "2025-12-22T00:14:54-06:00",
+        "subject": "Merge pull request #2876 from marshmallow-code/delint",
+        "modules": 14,
+        "edges": 30,
+        "density": 0.164835,
+        "cycles": 1,
+        "module_names": [
+          "marshmallow",
+          "marshmallow.class_registry",
+          "marshmallow.constants",
+          "marshmallow.decorators",
+          "marshmallow.error_store",
+          "marshmallow.exceptions",
+          "marshmallow.experimental",
+          "marshmallow.experimental.context",
+          "marshmallow.fields",
+          "marshmallow.orderedset",
+          "marshmallow.schema",
+          "marshmallow.types",
+          "marshmallow.utils",
+          "marshmallow.validate"
+        ],
+        "outgoing": {
+          "marshmallow": [
+            "marshmallow.constants",
+            "marshmallow.decorators",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.schema"
+          ],
+          "marshmallow.class_registry": [
+            "marshmallow",
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.constants": [],
+          "marshmallow.decorators": [],
+          "marshmallow.error_store": [
+            "marshmallow.exceptions"
+          ],
+          "marshmallow.exceptions": [],
+          "marshmallow.experimental": [],
+          "marshmallow.experimental.context": [],
+          "marshmallow.fields": [
+            "marshmallow",
+            "marshmallow.class_registry",
+            "marshmallow.constants",
+            "marshmallow.exceptions",
+            "marshmallow.schema",
+            "marshmallow.types",
+            "marshmallow.utils",
+            "marshmallow.validate"
+          ],
+          "marshmallow.orderedset": [],
+          "marshmallow.schema": [
+            "marshmallow",
+            "marshmallow.class_registry",
+            "marshmallow.constants",
+            "marshmallow.decorators",
+            "marshmallow.error_store",
+            "marshmallow.exceptions",
+            "marshmallow.fields",
+            "marshmallow.orderedset",
+            "marshmallow.types",
+            "marshmallow.utils"
+          ],
+          "marshmallow.types": [],
+          "marshmallow.utils": [
+            "marshmallow.constants"
+          ],
+          "marshmallow.validate": [
+            "marshmallow",
+            "marshmallow.exceptions",
+            "marshmallow.types"
+          ]
+        },
+        "exports": {
+          "marshmallow": [
+            "EXCLUDE",
+            "INCLUDE",
+            "RAISE",
+            "Schema",
+            "SchemaOpts",
+            "ValidationError",
+            "fields",
+            "missing",
+            "post_dump",
+            "post_load",
+            "pre_dump",
+            "pre_load",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.class_registry": [
+            "get_class",
+            "register"
+          ],
+          "marshmallow.constants": [],
+          "marshmallow.decorators": [
+            "MarshmallowHook",
+            "POST_DUMP",
+            "POST_LOAD",
+            "PRE_DUMP",
+            "PRE_LOAD",
+            "VALIDATES",
+            "VALIDATES_SCHEMA",
+            "post_dump",
+            "post_load",
+            "pre_dump",
+            "pre_load",
+            "set_hook",
+            "validates",
+            "validates_schema"
+          ],
+          "marshmallow.error_store": [
+            "ErrorStore",
+            "copy_containers",
+            "merge_errors"
+          ],
+          "marshmallow.exceptions": [
+            "MarshmallowError",
+            "RegistryError",
+            "SCHEMA",
+            "StringNotCollectionError",
+            "ValidationError"
+          ],
+          "marshmallow.experimental": [],
+          "marshmallow.experimental.context": [
+            "Context"
+          ],
+          "marshmallow.fields": [
+            "AwareDateTime",
+            "Bool",
+            "Boolean",
+            "Constant",
+            "Date",
+            "DateTime",
+            "Decimal",
+            "Dict",
+            "Email",
+            "Enum",
+            "Field",
+            "Float",
+            "Function",
+            "IP",
+            "IPInterface",
+            "IPv4",
+            "IPv4Interface",
+            "IPv6",
+            "IPv6Interface",
+            "Int",
+            "Integer",
+            "List",
+            "Mapping",
+            "Method",
+            "NaiveDateTime",
+            "Nested",
+            "Number",
+            "Pluck",
+            "Raw",
+            "Str",
+            "String",
+            "Time",
+            "TimeDelta",
+            "Tuple",
+            "URL",
+            "UUID",
+            "Url"
+          ],
+          "marshmallow.orderedset": [
+            "OrderedSet"
+          ],
+          "marshmallow.schema": [
+            "Schema",
+            "SchemaMeta",
+            "SchemaOpts"
+          ],
+          "marshmallow.types": [
+            "RenderModule",
+            "SchemaValidator"
+          ],
+          "marshmallow.utils": [
+            "callable_or_raise",
+            "ensure_text_type",
+            "from_timestamp",
+            "from_timestamp_ms",
+            "get_value",
+            "is_aware",
+            "is_collection",
+            "is_generator",
+            "is_iterable_but_not_string",
+            "is_sequence_but_not_string",
+            "pluck",
+            "set_value",
+            "timedelta_to_microseconds",
+            "timestamp",
+            "timestamp_ms"
+          ],
+          "marshmallow.validate": [
+            "And",
+            "ContainsNoneOf",
+            "ContainsOnly",
+            "Email",
+            "Equal",
+            "Length",
+            "NoneOf",
+            "OneOf",
+            "Predicate",
+            "Range",
+            "Regexp",
+            "URL",
+            "Validator",
+            "_T"
+          ]
+        }
+      }
+    ],
+    "transitions": [
+      {
+        "from": "3.25.1",
+        "to": "3.26.0",
+        "from_date": "2025-01-11T18:35:20-05:00",
+        "to_date": "2025-01-22T22:18:51-05:00",
+        "added_modules": [],
+        "removed_modules": [],
+        "added_edges": [],
+        "removed_edges": [],
+        "edge_jaccard": 1.0,
+        "edge_churn": 0.0,
+        "api_added_count": 2,
+        "api_removed_count": 0,
+        "api_added": [
+          {
+            "module": "marshmallow.types",
+            "symbol": "RenderModule"
+          },
+          {
+            "module": "marshmallow.types",
+            "symbol": "SchemaValidator"
+          }
+        ],
+        "api_removed": [],
+        "api_changed_modules": [
+          "marshmallow.types"
+        ]
+      },
+      {
+        "from": "3.26.0",
+        "to": "3.26.1",
+        "from_date": "2025-01-22T22:18:51-05:00",
+        "to_date": "2025-02-03T10:31:14-05:00",
+        "added_modules": [],
+        "removed_modules": [],
+        "added_edges": [],
+        "removed_edges": [],
+        "edge_jaccard": 1.0,
+        "edge_churn": 0.0,
+        "api_added_count": 0,
+        "api_removed_count": 0,
+        "api_added": [],
+        "api_removed": [],
+        "api_changed_modules": []
+      },
+      {
+        "from": "3.26.1",
+        "to": "4.0.0",
+        "from_date": "2025-02-03T10:31:14-05:00",
+        "to_date": "2025-04-16T22:24:11-04:00",
+        "added_modules": [
+          "marshmallow.constants",
+          "marshmallow.experimental",
+          "marshmallow.experimental.context"
+        ],
+        "removed_modules": [
+          "marshmallow.base",
+          "marshmallow.warnings"
+        ],
+        "added_edges": [
+          [
+            "marshmallow",
+            "marshmallow.constants"
+          ],
+          [
+            "marshmallow.fields",
+            "marshmallow.constants"
+          ],
+          [
+            "marshmallow.schema",
+            "marshmallow.constants"
+          ],
+          [
+            "marshmallow.utils",
+            "marshmallow.constants"
+          ]
+        ],
+        "removed_edges": [
+          [
+            "marshmallow",
+            "marshmallow.utils"
+          ],
+          [
+            "marshmallow.fields",
+            "marshmallow.base"
+          ],
+          [
+            "marshmallow.fields",
+            "marshmallow.warnings"
+          ],
+          [
+            "marshmallow.schema",
+            "marshmallow.base"
+          ],
+          [
+            "marshmallow.schema",
+            "marshmallow.warnings"
+          ],
+          [
+            "marshmallow.utils",
+            "marshmallow.base"
+          ],
+          [
+            "marshmallow.utils",
+            "marshmallow.exceptions"
+          ],
+          [
+            "marshmallow.utils",
+            "marshmallow.fields"
+          ],
+          [
+            "marshmallow.utils",
+            "marshmallow.warnings"
+          ],
+          [
+            "marshmallow.validate",
+            "marshmallow.warnings"
+          ]
+        ],
+        "edge_jaccard": 0.65,
+        "edge_churn": 0.35,
+        "api_added_count": 1,
+        "api_removed_count": 20,
+        "api_added": [
+          {
+            "module": "marshmallow.utils",
+            "symbol": "is_sequence_but_not_string"
+          }
+        ],
+        "api_removed": [
+          {
+            "module": "marshmallow.exceptions",
+            "symbol": "FieldInstanceResolutionError"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "EXCLUDE"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "INCLUDE"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "RAISE"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "_UNKNOWN_VALUES"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "from_iso_date"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "from_iso_datetime"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "from_iso_time"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "from_rfc"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "get_fixed_timezone"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "get_func_args"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "is_instance_or_subclass"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "is_keyed_tuple"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "isoformat"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "pprint"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "resolve_field_instance"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "rfcformat"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "to_iso_date"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "to_iso_time"
+          },
+          {
+            "module": "marshmallow.utils",
+            "symbol": "validate_unknown_parameter_value"
+          }
+        ],
+        "api_changed_modules": [
+          "marshmallow.exceptions",
+          "marshmallow.utils"
+        ]
+      },
+      {
+        "from": "4.0.0",
+        "to": "4.0.1",
+        "from_date": "2025-04-16T22:24:11-04:00",
+        "to_date": "2025-08-28T11:00:10-04:00",
+        "added_modules": [],
+        "removed_modules": [],
+        "added_edges": [],
+        "removed_edges": [],
+        "edge_jaccard": 1.0,
+        "edge_churn": 0.0,
+        "api_added_count": 0,
+        "api_removed_count": 1,
+        "api_added": [],
+        "api_removed": [
+          {
+            "module": "marshmallow",
+            "symbol": "pprint"
+          }
+        ],
+        "api_changed_modules": [
+          "marshmallow"
+        ]
+      },
+      {
+        "from": "4.0.1",
+        "to": "4.1.0",
+        "from_date": "2025-08-28T11:00:10-04:00",
+        "to_date": "2025-11-01T11:39:20-04:00",
+        "added_modules": [],
+        "removed_modules": [],
+        "added_edges": [],
+        "removed_edges": [],
+        "edge_jaccard": 1.0,
+        "edge_churn": 0.0,
+        "api_added_count": 0,
+        "api_removed_count": 0,
+        "api_added": [],
+        "api_removed": [],
+        "api_changed_modules": []
+      },
+      {
+        "from": "4.1.0",
+        "to": "4.1.1",
+        "from_date": "2025-11-01T11:39:20-04:00",
+        "to_date": "2025-12-05T23:54:38+01:00",
+        "added_modules": [],
+        "removed_modules": [],
+        "added_edges": [],
+        "removed_edges": [],
+        "edge_jaccard": 1.0,
+        "edge_churn": 0.0,
+        "api_added_count": 0,
+        "api_removed_count": 0,
+        "api_added": [],
+        "api_removed": [],
+        "api_changed_modules": []
+      },
+      {
+        "from": "4.1.1",
+        "to": "4.1.2",
+        "from_date": "2025-12-05T23:54:38+01:00",
+        "to_date": "2025-12-22T00:14:54-06:00",
+        "added_modules": [],
+        "removed_modules": [],
+        "added_edges": [],
+        "removed_edges": [],
+        "edge_jaccard": 1.0,
+        "edge_churn": 0.0,
+        "api_added_count": 1,
+        "api_removed_count": 0,
+        "api_added": [
+          {
+            "module": "marshmallow.error_store",
+            "symbol": "copy_containers"
+          }
+        ],
+        "api_removed": [],
+        "api_changed_modules": [
+          "marshmallow.error_store"
+        ]
+      }
+    ],
+    "module_volatility": {
+      "marshmallow": {
+        "appearances": 8,
+        "dependency_volatility": 0.047619,
+        "api_volatility": 0.009524
+      },
+      "marshmallow.base": {
+        "appearances": 3,
+        "dependency_volatility": 0.333333,
+        "api_volatility": 0.333333
+      },
+      "marshmallow.class_registry": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.0
+      },
+      "marshmallow.decorators": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.0
+      },
+      "marshmallow.error_store": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.047619
+      },
+      "marshmallow.exceptions": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.02381
+      },
+      "marshmallow.fields": {
+        "appearances": 8,
+        "dependency_volatility": 0.042857,
+        "api_volatility": 0.0
+      },
+      "marshmallow.orderedset": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.0
+      },
+      "marshmallow.schema": {
+        "appearances": 8,
+        "dependency_volatility": 0.035714,
+        "api_volatility": 0.0
+      },
+      "marshmallow.types": {
+        "appearances": 8,
+        "dependency_volatility": 0.0,
+        "api_volatility": 0.142857
+      },
+      "marshmallow.utils": {
+        "appearances": 8,
+        "dependency_volatility": 0.142857,
+        "api_volatility": 0.084034
+      },
+      "marshmallow.validate": {
+        "appearances": 8,
+        "dependency_volatility": 0.035714,
+        "api_volatility": 0.0
+      },
+      "marshmallow.warnings": {
+        "appearances": 3,
+        "dependency_volatility": 0.333333,
+        "api_volatility": 0.333333
+      },
+      "marshmallow.constants": {
+        "appearances": 5,
+        "dependency_volatility": 0.2,
+        "api_volatility": 0.2
+      },
+      "marshmallow.experimental": {
+        "appearances": 5,
+        "dependency_volatility": 0.2,
+        "api_volatility": 0.2
+      },
+      "marshmallow.experimental.context": {
+        "appearances": 5,
+        "dependency_volatility": 0.2,
+        "api_volatility": 0.2
+      }
+    },
+    "summary": {
+      "edge_churn_mean": 0.05,
+      "api_added": 4,
+      "api_removed": 21,
+      "modules_added": 3,
+      "modules_removed": 2
+    },
+    "skipped_tags": [],
+    "requested_tags": 8,
+    "until": "2025-12-22T00:14:54-06:00"
+  },
+  "provenance": {
+    "corpus_metadata": "data/corpus.json",
+    "cutoff": "2025-12-31T23:59:59+00:00",
+    "pinned_commit": "692e79df9cb03458c0bd215b32ef83d92afb9a47"
+  }
+}

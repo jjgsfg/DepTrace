@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-12-30T05:55:15+00:00",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "deptrace": "1.0.0"
+  },
+  "max_tags": 8,
+  "history_days": 1095,
+  "rows": [
+    {
+      "name": "httpx",
+      "ref": "0.28.1",
+      "modules": 23,
+      "edges": 87,
+      "tags": 8,
+      "seconds": 8.22
+    },
+    {
+      "name": "click",
+      "ref": "8.3.1",
+      "modules": 17,
+      "edges": 60,
+      "tags": 8,
+      "seconds": 6.835
+    },
+    {
+      "name": "rich",
+      "ref": "v14.2.0",
+      "modules": 78,
+      "edges": 398,
+      "tags": 8,
+      "seconds": 18.94
+    },
+    {
+      "name": "starlette",
+      "ref": "0.50.0",
+      "modules": 34,
+      "edges": 116,
+      "tags": 8,
+      "seconds": 13.981
+    },
+    {
+      "name": "marshmallow",
+      "ref": "4.1.2",
+      "modules": 14,
+      "edges": 30,
+      "tags": 8,
+      "seconds": 10.081
+    },
+    {
+      "name": "urllib3",
+      "ref": "2.6.2",
+      "modules": 35,
+      "edges": 142,
+      "tags": 8,
+      "seconds": 11.417
+    }
+  ],
+  "total_seconds": 69.474,
+  "mean_seconds": 11.579
+}
