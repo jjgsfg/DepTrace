@@ -549,10 +549,10 @@ def add_cover(doc: Document) -> None:
     rows = [
         ("学  院（系）：", "软件学院"),
         ("专        业：", "软件工程"),
-        ("学生姓名：", "陈同学"),
-        ("学        号：", "待填写"),
-        ("指导教师：", "待填写"),
-        ("评阅教师：", "待填写"),
+        ("学生姓名：", "陈子杨"),
+        ("学        号：", "20242081336"),
+        ("指导教师：", "任志磊"),
+        ("评阅教师：", ""),
         ("完成日期：", "2026年12月30日"),
         ("组员信息：", "1 人（独立完成）"),
     ]
@@ -1002,7 +1002,7 @@ def main() -> int:
 
     document.core_properties.title = assets.TITLE_ZH
     document.core_properties.subject = "大连理工大学本科毕业设计（论文）"
-    document.core_properties.author = "陈同学"
+    document.core_properties.author = "陈子杨"
     document.core_properties.keywords = "开源软件演化；Python AST；Git；依赖分析；风险传播"
     document.core_properties.comments = "DepTrace course project, individual work."
     output = Path(args.output)
